@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Women of Heracles</title>
+<style>
+  :root{--bg:#14110f;--card:#221c18;--gold:#d4a84b;--text:#efe6d8;--muted:#b3a58f}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Georgia,serif;background:var(--bg);color:var(--text);line-height:1.5}
+  header{text-align:center;padding:2.5rem 1rem 1rem}
+  h1{color:var(--gold);margin:0;font-size:2.2rem;letter-spacing:.05em}
+  header p{color:var(--muted);max-width:640px;margin:.5rem auto}
+  .controls{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+  input,button{font:inherit;padding:.5rem .9rem;border-radius:6px;border:1px solid #4a3d30;background:var(--card);color:var(--text)}
+  button.active{background:var(--gold);color:#14110f;border-color:var(--gold)}
+  button{cursor:pointer}
+  main{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem;max-width:1200px;margin:0 auto;padding:1rem}
+  .card{background:var(--card);border:1px solid #3a3027;border-radius:10px;padding:1.2rem}
+  .card h2{margin:0 0 .2rem;color:var(--gold)}
+  .tag{display:inline-block;font-size:.75rem;padding:.1rem .6rem;border-radius:99px;background:#3a3027;color:var(--gold);margin-bottom:.6rem}
+  .tag.wife{background:var(--gold);color:#14110f}
+  dt{font-weight:bold;color:var(--muted);font-size:.8rem;text-transform:uppercase;margin-top:.6rem}
+  dd{margin:0}
+  footer{text-align:center;color:var(--muted);padding:2rem;font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>The Women of Heracles</h1>
+  <p>Wives and consorts of Heracles (Hercules): how and where each relationship began. Versions differ between ancient authors.</p>
+</header>
+<div class="controls">
+  <input id="q" type="search" placeholder="Search name, place, story...">
+  <button data-f="all" class="active">All</button>
+  <button data-f="wife">Wives</button>
+  <button data-f="consort">Consorts</button>
+</div>
+<main id="grid"></main>
+<footer>Sources: Apollodorus, Diodorus Siculus, Sophocles (<em>Trachiniae</em>), and modern summaries. Accounts vary.</footer>
+
+<script>
+const people = [
+  {name:"Megara", type:"wife", order:"1st wife", where:"Thebes",
+   how:"Her father, King Creon of Thebes, gave her to Heracles as a reward for defeating the Minyans of Orchomenus, who had been taxing Thebes.",
+   outcome:"Hera drove Heracles mad and he killed their children. Some versions say he later gave Megara to Iolaus.",
+   variants:"Some sources count only 2–3 wives and treat the marriages differently."},
+  {name:"Omphale", type:"wife", order:"Wife or lover (sources differ)", where:"Lydia (Asia Minor)",
+   how:"After killing Iphitus, Heracles was sold into slavery for a period of penance. Omphale, queen of Lydia, bought him, and they became lovers during his service.",
+   outcome:"A son is attributed to them (Agelaus or Lamus, depending on the source). The two famously swapped clothing.",
+   variants:"Listed as a wife in many summaries, but described as a consort in others."},
+  {name:"Deianira", type:"wife", order:"Wife", where:"Calydon (Aetolia)",
+   how:"Heracles wrestled the river god Achelous for her hand. He tore off one of Achelous' horns, which became the cornucopia.",
+   outcome:"Jealous of Iole, Deianira gave him the shirt soaked in the centaur Nessus' blood. It poisoned him and led to his death.",
+   variants:"Mother of Hyllus, Ctesippus, Glenus, Oneites and Macaria in various accounts."},
+  {name:"Hebe", type:"wife", order:"Last wife", where:"Mount Olympus",
+   how:"After Heracles' death and apotheosis, Hera reconciled with him and he married her daughter Hebe, goddess of youth.",
+   outcome:"Their union is the divine ending of his story. Their children were Alexiares and Anicetus.",
+   variants:"Some sources count her as his fourth and last wife."},
+  {name:"Iole", type:"consort", order:"Captive / beloved", where:"Oechalia (Euboea or Thessaly)",
+   how:"Her father Eurytus promised her to whoever beat his sons at archery. Heracles won but was refused. He later sacked Oechalia and took her captive.",
+   outcome:"Deianira's jealousy over Iole triggered his fatal poisoning. Heracles reportedly told Hyllus to marry Iole.",
+   variants:"Sometimes treated as a wife-to-be rather than a true consort."},
+  {name:"Auge", type:"consort", order:"Consort", where:"Tegea (Arcadia)",
+   how:"A priestess of Athena. Heracles, stopping at Tegea, lay with her, either while drunk or by deceit.",
+   outcome:"She bore Telephus, who later became king of Mysia.",
+   variants:"Details of how the encounter happened vary."},
+  {name:"Astydameia", type:"consort", order:"Consort", where:"Ormenium (Thessaly)",
+   how:"Heracles attacked her father's city (Ormenus or Amyntor, by different accounts). He took her as part of the spoils.",
+   outcome:"She bore Ctesippus (Tlepolemus in some versions).",
+   variants:"Her father's name differs between authors."},
+  {name:"Epicaste", type:"consort", order:"Consort", where:"Elis",
+   how:"Daughter of King Augeas of Elis, linked to Heracles after the Augean stables episode and its aftermath.",
+   outcome:"She bore Thessalus.",
+   variants:"Thessalus is attributed to several mothers in different traditions."},
+  {name:"Xenodice", type:"consort", order:"Consort", where:"Lydia",
+   how:"Heracles became involved with her during his servitude to Omphale.",
+   outcome:"Little more is recorded about this relationship.",
+   variants:"Appears mainly in lists of Heracles' lovers."},
+  {name:"The Thespiades (50 daughters of Thespius)", type:"consort", order:"Collective consorts", where:"Thespiae (Boeotia)",
+   how:"King Thespius wanted grandchildren from the hero. Heracles was hosted in his palace while hunting the Cithaeronian lion. In most versions he lay with all fifty daughters in one night or over fifty days.",
+   outcome:"Fifty sons (or forty-nine, in some versions) were born, the Thespiadae.",
+   variants:"Numbers and timing vary. One daughter reputedly refused and became a priestess."},
+  {name:"Myrto", type:"consort", order:"Consort", where:"Greece (traditions vary)",
+   how:"A minor consort named in genealogical lists.",
+   outcome:"Mother of Eucleia in the lists you asked about earlier.",
+   variants:"Little narrative survives."},
+  {name:"Psophis", type:"consort", order:"Consort", where:"Arcadia",
+   how:"Linked to Heracles in Arcadian local tradition.",
+   outcome:"Mother of Echephron and Promachus in some accounts.",
+   variants:"Her father is Xanthus or Eryx, depending on the source."}
+];
+
+const grid = document.getElementById('grid');
+const q = document.getElementById('q');
+let filter = 'all';
+
+function render(){
+  const term = q.value.toLowerCase();
+  grid.innerHTML = people
+    .filter(p => (filter==='all' || p.type===filter) && JSON.stringify(p).toLowerCase().includes(term))
+    .map(p => `
+      <article class="card">
+        <span class="tag ${p.type==='wife'?'wife':''}">${p.type==='wife'?'Wife':'Consort'}</span>
+        <h2>${p.name}</h2>
+        <dl>
+          <dt>Status</dt><dd>${p.order}</dd>
+          <dt>Where they met</dt><dd>${p.where}</dd>
+          <dt>How they met</dt><dd>${p.how}</dd>
+          <dt>Outcome</dt><dd>${p.outcome}</dd>
+          <dt>Variants</dt><dd>${p.variants}</dd>
+        </dl>
+      </article>`).join('') || '<p style="text-align:center;grid-column:1/-1">No matches.</p>';
+}
+q.addEventListener('input', render);
+document.querySelectorAll('button[data-f]').forEach(b => b.onclick = () => {
+  document.querySelectorAll('button[data-f]').forEach(x => x.classList.remove('active'));
+  b.classList.add('active'); filter = b.dataset.f; render();
+});
+render();
+</script>
+</body>
+</html>
