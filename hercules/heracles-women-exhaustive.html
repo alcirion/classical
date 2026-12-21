@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Women of Heracles – Exhaustive List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f0e0c;
+      --card: #1a1814;
+      --card-hover: #221f19;
+      --border: #3a3428;
+      --gold: #c9a227;
+      --gold-dim: #8a7120;
+      --text: #e8e0d0;
+      --muted: #a89a7e;
+      --accent: #d4af37;
+      --font-display: "Bellefair", Georgia, serif;
+      --font-body: "EB Garamond", "Palatino Linotype", "Book Antiqua", serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem 4rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      font-size: 1.08rem;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: 2.55rem;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      font-weight: normal;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      font-family: var(--font-body);
+      color: var(--muted);
+      font-size: 1.08rem;
+      margin-top: 0.75rem;
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+      font-style: italic;
+    }
+
+    .note {
+      background: #15130f;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold-dim);
+      padding: 0.95rem 1.15rem;
+      margin: 1.5rem 0 2rem;
+      font-size: 0.98rem;
+      color: var(--muted);
+      font-family: var(--font-body);
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+
+    .filter-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.45rem 1.1rem;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-transform: uppercase;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: rgba(201, 162, 39, 0.08);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      color: var(--gold);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin: 2.5rem 0 1rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 1.25rem 1.35rem;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      background: var(--card-hover);
+      border-color: var(--gold-dim);
+    }
+
+    .card.wife { border-top: 3px solid var(--gold); }
+    .card.consort { border-top: 3px solid #4a6a8a; }
+    .card.collective { border-top: 3px solid #6b4c8a; }
+    .card.minor { border-top: 3px solid #555; }
+
+    .name {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      color: var(--accent);
+      margin-bottom: 0.15rem;
+      letter-spacing: 0.03em;
+    }
+
+    .status {
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 0.7rem;
+    }
+
+    .meta {
+      font-size: 0.98rem;
+      margin-bottom: 0.35rem;
+      font-family: var(--font-body);
+    }
+
+    .meta strong {
+      color: var(--gold-dim);
+      font-weight: 500;
+      min-width: 6.4rem;
+      display: inline-block;
+      font-family: var(--font-body);
+    }
+
+    .etym {
+      font-size: 0.95rem;
+      color: #c4b48a;
+      margin: 0.5rem 0 0.55rem;
+      padding: 0.4rem 0.55rem;
+      background: rgba(201, 162, 39, 0.06);
+      border-left: 2px solid var(--gold-dim);
+      font-family: var(--font-body);
+      font-style: italic;
+    }
+
+    .etym strong {
+      color: var(--gold-dim);
+      font-weight: 500;
+      font-style: normal;
+    }
+
+    .children {
+      margin-top: 0.6rem;
+      font-size: 0.98rem;
+      font-family: var(--font-body);
+    }
+
+    .children strong {
+      color: var(--gold-dim);
+      font-weight: 500;
+    }
+
+    .variants {
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-style: italic;
+      font-family: var(--font-body);
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+      text-align: center;
+      font-family: var(--font-body);
+      font-style: italic;
+    }
+
+    .count {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+      font-family: var(--font-display);
+      letter-spacing: 0.06em;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.85rem; }
+      .grid { grid-template-columns: 1fr; }
+      .name { font-size: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>The Women of Heracles</h1>
+  <p class="subtitle">
+    Exhaustive catalogue of wives and consorts of Heracles (Hercules).<br>
+    Each entry includes a root-based etymology and the labour or life-stage of the meeting.
+  </p>
+</header>
+
+<div class="note">
+  Primary narrative sources: Apollodorus (<em>Library</em> 2.4–2.7), Diodorus Siculus Book 4, Pausanias, Herodotus 4.8–10, Hyginus.<br>
+  Etymologies explore Greek roots freely; they are not scholarly claims. Many encounters fall outside the Twelve Labours proper (pre-madness, post-labours penance, or after apotheosis).
+</div>
+
+<div class="filters">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="wife">Wives</button>
+  <button class="filter-btn" data-filter="consort">Consorts</button>
+  <button class="filter-btn" data-filter="collective">Thespiades</button>
+  <button class="filter-btn" data-filter="minor">Minor / Local</button>
+</div>
+
+<p class="count" id="count"></p>
+
+<!-- ===================== WIVES ===================== -->
+<h2 class="section-title" data-section="wife">Wives</h2>
+<div class="grid" data-section="wife">
+
+  <article class="card wife" data-type="wife">
+    <div class="name">Megara</div>
+    <div class="status">1st wife</div>
+    <div class="etym"><strong>Etymology</strong> From μέγας / μεγα- (“great, large”) + possible -ρα suffix → “the great one” or “she of greatness.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Pre-labours (after the war against the Minyans of Orchomenus).</div>
+    <div class="meta"><strong>Circumstances</strong> King Creon of Thebes gave his eldest daughter to Heracles as a prize of valour for freeing Thebes from tribute. They lived as a princely couple until Hera’s madness.</div>
+    <div class="meta"><strong>Outcome</strong> Heracles killed their children in a fit of madness. In some versions he later gave Megara to Iolaus.</div>
+    <div class="children"><strong>Children</strong> Therimachus, Creontiades, Deicoon (Apollodorus); sometimes Ophitus added.</div>
+  </article>
+
+  <article class="card wife" data-type="wife">
+    <div class="name">Omphale</div>
+    <div class="status">Wife or high-status lover</div>
+    <div class="etym"><strong>Etymology</strong> From ὀμφαλός (“navel, centre, hub”) → “she of the navel / the central one,” suggesting the hub of power or the world’s middle.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Post-labours penance (after the murder of Iphitus).</div>
+    <div class="meta"><strong>Circumstances</strong> Sold into slavery as purification; Omphale, queen of Lydia, bought him. During the year of service they became lovers; the famous clothing-swap belongs here.</div>
+    <div class="meta"><strong>Outcome</strong> Freed and, in many accounts, married. Linked the Lydian royal line to Heracles.</div>
+    <div class="children"><strong>Children</strong> Agelaus (or Lamus); sometimes Tyrsenus.</div>
+  </article>
+
+  <article class="card wife" data-type="wife">
+    <div class="name">Deianira</div>
+    <div class="status">Wife</div>
+    <div class="etym"><strong>Etymology</strong> From δηϊο- / δήϊος (“hostile, destructive”) + ἀνήρ / ἀνδρός (“man, husband”) → “man-destroyer” or “husband-slayer.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Post-labours (after the recovery of Alcestis or the period following the Twelve).</div>
+    <div class="meta"><strong>Circumstances</strong> Heracles wrestled the river-god Achelous for her hand at Calydon; he tore off one of the god’s horns (later the cornucopia). Nessus the centaur later tried to rape her while carrying her across the Evenus.</div>
+    <div class="meta"><strong>Outcome</strong> Jealous of Iole, she sent the shirt soaked in Nessus’ blood, causing Heracles’ death.</div>
+    <div class="children"><strong>Children</strong> Hyllus, Ctesippus, Glenus, Onites; daughter Macaria in some accounts.</div>
+  </article>
+
+  <article class="card wife" data-type="wife">
+    <div class="name">Hebe</div>
+    <div class="status">Last (divine) wife</div>
+    <div class="etym"><strong>Etymology</strong> From ἥβη (“youth, youthful prime, puberty”) → “Youth” itself personified.</div>
+    <div class="meta"><strong>Labour / Stage</strong> After apotheosis (post-death).</div>
+    <div class="meta"><strong>Circumstances</strong> Once Heracles was received on Olympus and reconciled with Hera, he married her daughter, the cup-bearer and goddess of youth.</div>
+    <div class="meta"><strong>Outcome</strong> Eternal marriage on Olympus; the conventional happy ending of the hero’s story.</div>
+    <div class="children"><strong>Children</strong> Alexiares and Anicetus.</div>
+  </article>
+
+</div>
+
+<!-- ===================== MAJOR CONSORTS ===================== -->
+<h2 class="section-title" data-section="consort">Major Consorts</h2>
+<div class="grid" data-section="consort">
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Iole</div>
+    <div class="status">Captive / beloved</div>
+    <div class="etym"><strong>Etymology</strong> From ἰός (“arrow, poison, rust”) or related to ἴον (“violet”) → “arrow-girl” or “violet one”; the arrow sense fits the archery contest.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Post-labours (after the period of Omphale).</div>
+    <div class="meta"><strong>Circumstances</strong> Eurytus of Oechalia offered her to whoever beat his sons at archery. Heracles won but was refused the prize. He later returned, sacked the city, and took Iole captive.</div>
+    <div class="meta"><strong>Outcome</strong> Deianira’s jealousy over her triggered the poisoned shirt. On the pyre Heracles asked Hyllus to marry Iole.</div>
+    <div class="children"><strong>Children</strong> None securely attributed in the main tradition.</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Auge</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From αὐγή (“sunlight, radiance, dawn-beam”) → “Radiance” or “she of the bright light.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> During the period of the labours or early travels (Tegea, Arcadia).</div>
+    <div class="meta"><strong>Circumstances</strong> Priestess of Athena at Tegea. Heracles lay with her (versions differ: while drunk, by force, or by deceit). She later exposed or abandoned the child.</div>
+    <div class="children"><strong>Children</strong> Telephus (future king of Mysia).</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Astyoche</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From ἄστυ (“city, town”) + ἔχω (“to hold, possess”) → “she who holds the city” or “city-holder.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> During or shortly after the labours (campaign against Phylas).</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter of Phylas. Heracles attacked her father’s territory and took her among the spoils.</div>
+    <div class="children"><strong>Children</strong> Tlepolemus (Rhodian leader at Troy).</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Astydameia</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From ἄστυ (“city”) + δαμάζω (“to tame, subdue”) → “city-tamer” or “she who subdues the city.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Post-labours or late campaigning (Ormenium / Amyntor’s land).</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter of Amyntor (or Ormenus). Heracles took the city and the woman as spoils of war.</div>
+    <div class="children"><strong>Children</strong> Ctesippus.</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Chalciope</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From χαλκός (“bronze, copper”) + ὄψ / ὤψ (“face, eye, appearance”) → “bronze-faced” or “she of the bronze countenance.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> During the labours or the Cos episode (linked to the period around the Amazon labour or later travels).</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter of Eurypylus, king of Cos. Heracles took her after fighting on the island.</div>
+    <div class="children"><strong>Children</strong> Thessalus (Thettalus).</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Epicaste</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From ἐπί (“upon, over”) + κάζομαι / καστός (related to “adorned” or “excel”) or simply “she who stands out / is chosen.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Fifth Labour (Augean Stables) and its aftermath.</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter of King Augeas of Elis. Encountered in the context of the cleaning of the stables and the subsequent quarrel with Augeas.</div>
+    <div class="children"><strong>Children</strong> Thestalus.</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Parthenope</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From παρθένος (“maiden, virgin”) + ὄψ (“face, voice”) → “maiden-faced” or “maiden-voiced.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> During Arcadian travels (often linked to the Stymphalian or other Peloponnesian labours).</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter of Stymphalus. Local Arcadian tradition places the union in that region.</div>
+    <div class="children"><strong>Children</strong> Everes.</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Autonoë</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From αὐτός (“self”) + νόος / νοῦς (“mind, thought”) → “she of her own mind” or “independent in thought.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Uncertain; placed among the secondary encounters of the labour years or shortly after.</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter of Pireus. Sometimes conflated with Iphinoë connected to Antaeus.</div>
+    <div class="children"><strong>Children</strong> Palaemon.</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Meda (Mede)</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From μήδομαι (“to plan, devise, be mindful”) or related to μῆδος (“counsel, plan”) → “the thoughtful one” or “she of plans.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> During or after the labours (Ephyra / Phylas episode).</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter of Phylas of Ephyra. Taken in the same campaigning context that produced other spoils-unions.</div>
+    <div class="children"><strong>Children</strong> Antiochus.</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Malis</div>
+    <div class="status">Slave-consort in Omphale’s household</div>
+    <div class="etym"><strong>Etymology</strong> From μῆλον (“apple, fruit, sheep”) or a soft-root related to “honey / mild” → “apple-girl” or “the mild one.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Post-labours (during the Omphale servitude).</div>
+    <div class="meta"><strong>Circumstances</strong> A slave or attendant of Omphale; Heracles lay with her while serving the Lydian queen.</div>
+    <div class="children"><strong>Children</strong> Acelus.</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">The Scythian Echidna / Dracaena</div>
+    <div class="status">Consort (aetiological)</div>
+    <div class="etym"><strong>Etymology</strong> Ἔχιδνα = “viper, she-viper”; δράκαινα = “she-dragon.” Both roots point to a serpentine, chthonic female.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Tenth Labour (Cattle of Geryon) – the long western return journey.</div>
+    <div class="meta"><strong>Circumstances</strong> On the way back from Geryon’s island Heracles reached Scythia. A half-woman, half-serpent creature detained him and required union before returning his horses (Herodotus 4.8–10).</div>
+    <div class="children"><strong>Children</strong> Agathyrsus, Gelonus, Scythes (eponym of the Scythians).</div>
+  </article>
+
+  <article class="card consort" data-type="consort">
+    <div class="name">Celtine</div>
+    <div class="status">Consort (aetiological)</div>
+    <div class="etym"><strong>Etymology</strong> From the root that yields Κελτοί (“Celts”) → “the Celtic woman” or “she of the Celts.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Tenth Labour (Cattle of Geryon) – western return.</div>
+    <div class="meta"><strong>Circumstances</strong> She hid the cattle of Geryon and would return them only if Heracles lay with her.</div>
+    <div class="children"><strong>Children</strong> Celtus (eponym of the Celts).</div>
+  </article>
+
+</div>
+
+<!-- ===================== THESPIADES ===================== -->
+<h2 class="section-title" data-section="collective">The Fifty Daughters of Thespius</h2>
+<div class="grid" data-section="collective">
+
+  <article class="card collective" data-type="collective">
+    <div class="name">The Thespiades</div>
+    <div class="status">Collective consorts – 50 daughters of King Thespius</div>
+    <div class="etym"><strong>Etymology</strong> Θεσπιάδες = “daughters of Thespius.” Thespius itself from θέσπις / θεσπέσιος (“divinely sounding, inspired, wondrous”) → “the wondrous / inspired ones.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Pre-labours (or very early) – the hunt for the Cithaeronian lion, before the official Twelve.</div>
+    <div class="meta"><strong>Circumstances</strong> Thespius hosted Heracles for fifty nights while he hunted the lion of Cithaeron. Each night the king sent a different daughter, wishing for grandsons from the hero. (Some versions compress the unions into a single night.)</div>
+    <div class="meta"><strong>Outcome</strong> Fifty (or forty-nine) sons, the Thespiadae. One daughter is sometimes said to have refused and become a priestess.</div>
+    <div class="children"><strong>Sample named sons (Apollodorus)</strong> Antileon &amp; Hippeus (Procris), Threpsippas (Panope), Eumedes (Lyse), Astyanax (Epilais), Iobes (Certhe), Polylaus (Eurybia), Archemachus (Patro), Laomedon (Meline), and dozens more.</div>
+  </article>
+
+</div>
+
+<!-- ===================== MINOR ===================== -->
+<h2 class="section-title" data-section="minor">Minor, Local &amp; Later Traditions</h2>
+<div class="grid" data-section="minor">
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Myrto</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From μύρτος (“myrtle”) → “Myrtle-girl” or “she of the myrtle.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Uncertain; appears in genealogical lists without a fixed labour context.</div>
+    <div class="meta"><strong>Circumstances</strong> Named mainly as mother in Boeotian or local lists.</div>
+    <div class="children"><strong>Children</strong> Eucleia.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Psophis</div>
+    <div class="status">Consort (Arcadian)</div>
+    <div class="etym"><strong>Etymology</strong> From ψόφος (“noise, sound, crash”) → “the noisy one” or “she of the sound.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Arcadian travels (often associated with the Erymanthian Boar or Stymphalian Birds period).</div>
+    <div class="meta"><strong>Circumstances</strong> Local Arcadian tradition; daughter of Eryx or Xanthus according to variant genealogies.</div>
+    <div class="children"><strong>Children</strong> Echephron and Promachus.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Phialo</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From φιάλη (“bowl, saucer, libation dish”) → “Bowl-girl” or “she of the libation-bowl.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Arcadian period.</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter of Alcimedon; local Arcadian story recorded by Pausanias.</div>
+    <div class="children"><strong>Children</strong> Aechmagoras.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Bolbe</div>
+    <div class="status">Nymph</div>
+    <div class="etym"><strong>Etymology</strong> From the lake/name Βόλβη; possibly related to a root for “swelling” or simply the local hydronym → “she of Lake Bolbe.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Uncertain northern Greek travels.</div>
+    <div class="meta"><strong>Circumstances</strong> Water-nymph of the lake that later bore her name.</div>
+    <div class="children"><strong>Children</strong> Olynthus.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Baletia</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> Possibly from βάλλω (“to throw, strike”) or a local name → “the striker” or simply the daughter of Baletus.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Uncertain.</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter of Baletus; known almost only from the genealogical entry.</div>
+    <div class="children"><strong>Children</strong> Brettus.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Barge</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> Unclear; possibly related to a root for “heavy / weighty” or a local name.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Uncertain.</div>
+    <div class="children"><strong>Children</strong> Bargasus.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Melite</div>
+    <div class="status">Naiad / heroine (two figures sometimes distinguished)</div>
+    <div class="etym"><strong>Etymology</strong> From μέλι (“honey”) → “Honey-girl” or “the sweet one.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Early exile period after the madness (one tradition places a union while Heracles was still polluted).</div>
+    <div class="meta"><strong>Circumstances</strong> A naiad of Corcyra or a heroine; alternative mother of a Hyllus in some accounts.</div>
+    <div class="children"><strong>Children</strong> Possibly a Hyllus (alternative to Deianira).</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Tinge</div>
+    <div class="status">Wife of Antaeus</div>
+    <div class="etym"><strong>Etymology</strong> Possibly from a root related to “touch / contact” (θιγγάνω) or simply a local Libyan name.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Linked to the African adventures (sometimes connected with the Hesperides labour or the Antaeus combat).</div>
+    <div class="meta"><strong>Circumstances</strong> After Heracles killed Antaeus, he lay with the giant’s widow.</div>
+    <div class="children"><strong>Children</strong> Sophax.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Lavinia</div>
+    <div class="status">Consort (Romanising tradition)</div>
+    <div class="etym"><strong>Etymology</strong> Latin name; possible link to lavare (“to wash”) or simply the Italian royal name later famous from the Aeneid.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Italian travels (post-labours or legendary western journeys).</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter of Evander; Roman tradition places a union during Heracles’ time in Italy.</div>
+    <div class="children"><strong>Children</strong> Pallas.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Palantho of Hyperborea</div>
+    <div class="status">Consort (Italian aetiology)</div>
+    <div class="etym"><strong>Etymology</strong> Possibly from πάλλω (“to brandish, shake”) or a Hyperborean name; later linked to Latin foundations.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Legendary western / Hyperborean travels.</div>
+    <div class="children"><strong>Children</strong> Latinus.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Rhea (Italian priestess)</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> Ῥέα – the Titaness name, from a root possibly meaning “flow” or “ease”; here a mortal priestess bearing the same name.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Italian sojourn.</div>
+    <div class="children"><strong>Children</strong> Aventinus.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Unnamed slave of Omphale / Iardanus</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> Nameless; the tradition preserves only the status “slave-woman of Omphale’s house.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Post-labours (Omphale servitude).</div>
+    <div class="meta"><strong>Circumstances</strong> Another woman of the Lydian household during the year of service.</div>
+    <div class="children"><strong>Children</strong> Alcaeus / Cleodaeus (linked by some to the Lydian royal line).</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Xenodice (or unnamed daughter of Syleus)</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From ξένος (“stranger, guest”) + δίκη (“justice, custom”) → “guest-justice” or “she who deals justly with strangers.”</div>
+    <div class="meta"><strong>Labour / Stage</strong> Sometimes placed near the Omphale episode or after the killing of Syleus (a local labour-like exploit).</div>
+    <div class="meta"><strong>Circumstances</strong> Daughter (or associated woman) of the vine-grower Syleus whom Heracles killed.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Pyrene</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From πῦρ (“fire”) → “Fiery one” or “she of the fire”; also the name of the mountain range.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Western travels (linked by some to the Geryon return).</div>
+    <div class="meta"><strong>Circumstances</strong> Local Pyrenean tradition; little narrative survives beyond the eponym.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Chania (nymph)</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> Possibly from χαίνω (“to gape, open”) or a local Cretan / island name.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Uncertain.</div>
+    <div class="children"><strong>Children</strong> Gelon (in some lists).</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Thebe (daughter of Adramys)</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> From the city-name Θῆβαι → “the Theban woman” or simply the eponym of a Thebes.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Uncertain.</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Unnamed Celtic woman</div>
+    <div class="status">Consort</div>
+    <div class="etym"><strong>Etymology</strong> Nameless; the tradition preserves only the ethnic label.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Western / Celtic travels (sometimes linked to Geryon).</div>
+    <div class="children"><strong>Children</strong> Galates (eponym of the Galatians in late accounts).</div>
+  </article>
+
+  <article class="card minor" data-type="minor">
+    <div class="name">Various unnamed or barely attested figures</div>
+    <div class="status">Consorts</div>
+    <div class="etym"><strong>Etymology</strong> Names such as Agylleus, Amathous, Azon, Cyrnus, Leucites, Manto, Pandaie, Phaestus/Rhopalus survive only as eponyms or single-line entries; their roots are usually the place or people they name.</div>
+    <div class="meta"><strong>Labour / Stage</strong> Scattered local traditions, mostly post-labours or legendary foundation stories.</div>
+    <div class="children"><strong>Attributed sons</strong> Agylleus, Amathous, Azon, Cyrnus, Leucites, Manto, Pandaie, Phaestus / Rhopalus, and others.</div>
+  </article>
+
+</div>
+
+<footer>
+  Root etymologies are exploratory, not scholarly. Labour attributions follow the most common narrative placements; many encounters sit outside the strict Twelve Labours (pre-madness, Omphale year, or after apotheosis).
+</footer>
+
+<script>
+  const buttons = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.card');
+  const countEl = document.getElementById('count');
+
+  function updateCount() {
+    const visible = document.querySelectorAll('.card:not([style*="display: none"])').length;
+    countEl.textContent = visible + ' entries shown';
+  }
+
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+
+      cards.forEach(card => {
+        if (filter === 'all' || card.dataset.type === filter) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      document.querySelectorAll('h2.section-title').forEach(h2 => {
+        const sectionType = h2.dataset.section;
+        const hasVisible = Array.from(document.querySelectorAll(`.card[data-type="${sectionType}"]`))
+          .some(c => c.style.display !== 'none');
+        h2.style.display = (filter === 'all' || filter === sectionType) && hasVisible ? '' : 'none';
+      });
+
+      updateCount();
+    });
+  });
+
+  updateCount();
+</script>
+
+</body>
+</html>
