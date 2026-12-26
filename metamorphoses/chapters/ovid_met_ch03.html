@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Metamorphoses 3 — Parallel Latin / English</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; }
+* { box-sizing: border-box; }
+body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+h1 { font-size: 1.8rem; font-weight: 400; margin: 0 0 0.3rem; }
+.subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; margin: 0; }
+.note { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; text-align: center; max-width: 760px; margin: 0.6rem auto; }
+nav { text-align: center; margin: 1rem 0 0.2rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+nav a:hover { text-decoration: underline; }
+nav + .note { margin-top: 0.2rem; margin-bottom: 1.6rem; }
+a { color: var(--accent); }
+.verse { display: grid; grid-template-columns: 4.6rem 1fr; column-gap: 0.6rem; row-gap: 0.55rem; margin: 0 0 1.3rem; padding-bottom: 1.3rem; border-bottom: 1px solid var(--border); }
+.verse .num { grid-column: 1; grid-row: 1 / span 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 600; color: var(--muted); font-size: 0.85em; padding-top: 0.7rem; text-align: right; }
+.verse .latin { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.55; background: var(--latin-bg); padding: 0.6rem 1rem; border-radius: 6px; white-space: pre-line; }
+.verse .eng { grid-column: 2; font-size: 1.3rem; line-height: 1.65; color: var(--text); padding: 0 0.25rem; }
+@media (max-width: 700px) { .verse { grid-template-columns: 3rem 1fr; } }
+nav.chs { margin: 1.5rem 0 2rem; }
+nav.chs a { display: inline-block; margin: 0.4rem 0.8rem; font-size: 1.3rem; }
+nav.chs span.todo { display: inline-block; margin: 0.4rem 0.8rem; font-size: 1.3rem; color: #b5b1a8; }
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%236b2d2d'/%3E%3Ctext%20x='32'%20y='46'%20font-size='40'%20font-family='Georgia,serif'%20text-anchor='middle'%20fill='%23f4ecd8'%3EO%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header>
+  <h1>Ovid — Metamorphoses, Book 3</h1>
+  <p class="subtitle">Literal translation from the Latin · Parallel edition</p>
+</header>
+<nav><a href="ovid_met_ch02.html">← Previous</a><a href="../index.html">Index</a><a href="ovid_met_ch04.html">Next →</a></nav>
+<p class='note'>733 lines.</p>
+<p class='note'>Literal translation, with the enclitic -que parsed as an ablative ("by", "through", "with"), adjusted in word endings and order for English flow. Latin text: The Latin Library, reconciled for lines 1–610 with the Gadsden Classics edition (variants listed in the text file).</p>
+<main>
+      <p class="verse"><span class="num">1–25</span><span class="latin" lang="la">Iamque deus posita fallacis imagine tauri
+se confessus erat Dictaeaque rura tenebat,
+cum pater ignarus Cadmo perquirere raptam
+imperat et poenam, si non invenerit, addit
+exilium, facto pius et sceleratus eodem.
+orbe pererrato (quis enim deprendere possit
+furta Iovis?) profugus patriamque iramque parentis
+vitat Agenorides Phoebique oracula supplex
+consulit et, quae sit tellus habitanda, requirit.
+&#x27;bos tibi&#x27; Phoebus ait &#x27;solis occurret in arvis,
+nullum passa iugum curvique inmunis aratri.
+hac duce carpe vias et, qua requieverit herba,
+moenia fac condas Boeotiaque illa vocato.&#x27;
+vix bene Castalio Cadmus descenderat antro,
+incustoditam lente videt ire iuvencam
+nullum servitii signum cervice gerentem.
+subsequitur pressoque legit vestigia gressu
+auctoremque viae Phoebum taciturnus adorat.
+iam vada Cephisi Panopesque evaserat arva:
+bos stetit et tollens speciosam cornibus altis
+ad caelum frontem mugitibus inpulit auras
+atque ita respiciens comites sua terga sequentis
+procubuit teneraque latus submisit in herba.
+Cadmus agit grates peregrinaeque oscula terrae
+figit et ignotos montes agrosque salutat.</span><span class="eng">And now the god, having laid aside the image of the deceiving bull, had confessed himself and held the Dictaean fields, when the father, not knowing, commands Cadmus to search for the carried-off girl, and adds exile as punishment if he should not find her, pious and wicked by the same deed. The world having been wandered through (for who could catch the thefts of Jove?), the son of Agenor, a fugitive, avoids his country and his father&#x27;s anger, and as a suppliant consults the oracles of Phoebus, and asks what land should be inhabited. "A heifer will meet you in lonely fields," says Phoebus, "which has suffered no yoke and is free of the curved plow. With her as leader take your ways, and where the grass shall have rested her, have the walls founded, and call that land Boeotian." Scarcely had Cadmus well descended from the Castalian cave when he sees a heifer going slowly, unguarded, bearing on her neck no sign of servitude. He follows behind and, by a quiet step, traces her footprints, and silent adores Phoebus, the author of the road. Already he had crossed the fords of the Cephisus and the fields of Panope: the heifer stood and, raising her handsome brow with its high horns toward the sky, struck the breezes with her lowing, and then, looking back at her companions following her rear, lay down and let her flank sink into the tender grass. Cadmus gives thanks, and plants kisses on the foreign land, and greets the unknown mountains and fields.</span></p>
+      <p class="verse"><span class="num">26–49</span><span class="latin" lang="la">Sacra Iovi facturus erat: iubet ire ministros
+et petere e vivis libandas fontibus undas.
+silva vetus stabat nulla violata securi,
+et specus in media virgis ac vimine densus
+efficiens humilem lapidum conpagibus arcum
+uberibus fecundus aquis; ubi conditus antro
+Martius anguis erat, cristis praesignis et auro;
+igne micant oculi, corpus tumet omne venenis,
+tresque vibrant linguae, triplici stant ordine dentes.
+quem postquam Tyria lucum de gente profecti
+infausto tetigere gradu, demissaque in undas
+urna dedit sonitum, longo caput extulit antro
+caeruleus serpens horrendaque sibila misit.
+effluxere urnae manibus sanguisque reliquit
+corpus et attonitos subitus tremor occupat artus.
+ille volubilibus squamosos nexibus orbes
+torquet et inmensos saltu sinuatur in arcus
+ac media plus parte leves erectus in auras
+despicit omne nemus tantoque est corpore, quanto,
+si totum spectes, geminas qui separat arctos.
+nec mora, Phoenicas, sive illi tela parabant
+sive fugam, sive ipse timor prohibebat utrumque,
+occupat: hos morsu, longis conplexibus illos,
+hos necat adflati funesta tabe veneni.</span><span class="eng">He was about to make sacrifice to Jove. He orders the servants to go and seek, from living springs, waters to be poured. There stood an old wood, violated by no ax, and in its middle a cave, dense with rods and wicker, forming a low arch by the joinings of stones, rich with abundant waters, where, hidden in the cavern, was a serpent sacred to Mars, conspicuous with crests and gold. Fire glitters from his eyes, his whole body swells with poisons, three tongues quiver, his teeth stand in a triple row. When those who had set out from the Tyrian race touched the grove with ill-omened step, and the lowered urn gave a sound in the waters, the dark-blue serpent lifted his head from the long cavern and sent forth dreadful hisses. The urns slipped from their hands, and the blood left their bodies, and a sudden trembling seized their stunned limbs. He twists his scaly coils in rolling knots, and by a leap bends himself into huge arcs, and, raised more than half his length into the light air, looks down on the whole grove, and is of such a body as, if you looked at the whole of it, the one that separates the twin Bears. No delay: he seizes the Phoenicians, whether they were preparing weapons or flight, or fear itself prevented both: he kills these by a bite, those by long embraces, those by the deadly corruption of his breathed poison.</span></p>
+      <p class="verse"><span class="num">50–94</span><span class="latin" lang="la">Fecerat exiguas iam sol altissimus umbras:
+quae mora sit sociis, miratur Agenore natus
+vestigatque viros. tegumen derepta leoni
+pellis erat, telum splendenti lancea ferro
+et iaculum teloque animus praestantior omni.
+ut nemus intravit letataque corpora vidit
+victoremque supra spatiosi tergoris hostem
+tristia sanguinea lambentem vulnera lingua,
+&#x27;aut ultor vestrae, fidissima pectora, mortis,
+aut comes&#x27; inquit &#x27;ero.&#x27; dixit dextraque molarem
+sustulit et magnum magno conamine misit.
+illius inpulsu cum turribus ardua celsis
+moenia mota forent, serpens sine vulnere mansit
+loricaeque modo squamis defensus et atrae
+duritia pellis validos cute reppulit ictus;
+at non duritia iaculum quoque vicit eadem,
+quod medio lentae spinae curvamine fixum
+constitit et totum descendit in ilia ferrum.
+ille dolore ferox caput in sua terga retorsit
+vulneraque adspexit fixumque hastile momordit,
+idque ubi vi multa partem labefecit in omnem,
+vix tergo eripuit; ferrum tamen ossibus haesit.
+tum vero postquam solitas accessit ad iras
+causa recens, plenis tumuerunt guttura venis,
+spumaque pestiferos circumfluit albida rictus,
+terraque rasa sonat squamis, quique halitus exit
+ore niger Stygio, vitiatas inficit auras.
+ipse modo inmensum spiris facientibus orbem
+cingitur, interdum longa trabe rectior adstat,
+inpete nunc vasto ceu concitus imbribus amnis
+fertur et obstantis proturbat pectore silvas.
+cedit Agenorides paulum spolioque leonis
+sustinet incursus instantiaque ora retardat
+cuspide praetenta: furit ille et inania duro
+vulnera dat ferro figitque in acumine dentes.
+iamque venenifero sanguis manare palato
+coeperat et virides adspergine tinxerat herbas;
+sed leve vulnus erat, quia se retrahebat ab ictu
+laesaque colla dabat retro plagamque sedere
+cedendo arcebat nec longius ire sinebat,
+donec Agenorides coniectum in guttura ferrum
+usque sequens pressit, dum retro quercus eunti
+obstitit et fixa est pariter cum robore cervix.
+pondere serpentis curvata est arbor et ima
+parte flagellari gemuit sua robora caudae.</span><span class="eng">The sun, now highest, had made the shadows small. The son of Agenor wonders what delay holds his companions, and searches for the men. His covering was a pelt stripped from a lion, his weapon a lance with shining iron, and a javelin, and a spirit better than every weapon. When he entered the grove and saw the slain bodies, and over them the victor, the enemy of vast back, licking their sad wounds with a bloody tongue, &#x27;Either avenger of your death, most faithful hearts, or companion I shall be,&#x27; he said. He spoke, and with his right hand lifted a millstone-sized rock and with great effort hurled it. By its impact, though lofty walls with high towers would have been shaken, the serpent remained without a wound, and, defended like a cuirass by his scales and the hardness of his black hide, repelled the strong blows with his skin. But the same hardness did not also conquer the javelin, which, fixed in the middle of the curve of his pliant spine, stood, and the whole iron went down into his flanks. He, fierce with pain, twisted his head back onto his own back and looked at the wounds and bit the fixed shaft, and when he had loosened it in every direction by much force, scarcely tore it from his back. Yet the iron stuck in his bones. Then indeed, after a fresh cause came to his usual rages, his throats swelled with full veins, and white foam flows around his pestilent jaws, and the scraped earth sounds with his scales, and the breath that goes out, black, from his Stygian mouth, taints the spoiled air. Now he is wound into an immense circle by his coiling spirals, at times he stands straighter than a long beam, now with a vast rush he is borne like a river swollen by rains and overthrows the obstructing woods with his breast. The son of Agenor gives way a little and by the lion&#x27;s spoil sustains his attacks and holds back the pressing mouth with his spear extended. He rages and gives empty wounds to the hard iron and fixes his teeth in the point. And now blood had begun to flow from his poison-bearing palate and had stained the green herbs by its spatter. But the wound was light, because he drew himself back from the blow, and gave his wounded neck backward, and by yielding warded off the stroke and did not let it go deeper, until the son of Agenor, following always, pressed the iron thrown into his throat, until an oak stood in the way of him as he went back, and his neck was pinned together with the wood. The tree was bent by the serpent&#x27;s weight and groaned that its trunk was lashed at the lowest part by his tail.</span></p>
+      <p class="verse"><span class="num">95–130</span><span class="latin" lang="la">Dum spatium victor victi considerat hostis,
+vox subito audita est; neque erat cognoscere promptum,
+unde, sed audita est: &#x27;quid, Agenore nate, peremptum
+serpentem spectas? et tu spectabere serpens.&#x27;
+ille diu pavidus pariter cum mente colorem
+perdiderat, gelidoque comae terrore rigebant:
+ecce viri fautrix superas delapsa per auras
+Pallas adest motaeque iubet supponere terrae
+vipereos dentes, populi incrementa futuri.
+paret et, ut presso sulcum patefecit aratro,
+spargit humi iussos, mortalia semina, dentes.
+inde (fide maius) glaebae coepere moveri,
+primaque de sulcis acies adparuit hastae,
+tegmina mox capitum picto nutantia cono,
+mox umeri pectusque onerataque bracchia telis
+exsistunt, crescitque seges clipeata virorum:
+sic, ubi tolluntur festis aulaea theatris,
+surgere signa solent primumque ostendere vultus,
+cetera paulatim, placidoque educta tenore
+tota patent imoque pedes in margine ponunt.
+Territus hoste novo Cadmus capere arma parabat:
+&#x27;ne cape!&#x27; de populo, quem terra creaverat, unus
+exclamat &#x27;nec te civilibus insere bellis!&#x27;
+atque ita terrigenis rigido de fratribus unum
+comminus ense ferit, iaculo cadit eminus ipse;
+hunc quoque qui leto dederat, non longius illo
+vivit et exspirat, modo quas acceperat auras,
+exemploque pari furit omnis turba, suoque
+Marte cadunt subiti per mutua vulnera fratres.
+iamque brevis vitae spatium sortita iuventus
+sanguineam tepido plangebat pectore matrem,
+quinque superstitibus, quorum fuit unus Echion.
+is sua iecit humo monitu Tritonidis arma
+fraternaeque fidem pacis petiitque deditque:
+hos operis comites habuit Sidonius hospes,
+cum posuit iussus Phoebeis sortibus urbem.</span><span class="eng">While the victor considers the size of the conquered enemy, a voice was suddenly heard (nor was it easy to know whence, yet it was heard): "Why, son of Agenor, do you look at the slain serpent? You too will be looked at as a serpent." He, long afraid, had lost his color together with his mind, and his hair stood stiff with cold terror. Look: Pallas, favorer of the man, slipping down through the upper air, is present, and bids him lay in the loosened earth the viper&#x27;s teeth, the seeds of a people to come. He obeys and, when with the pressed plow he had opened a furrow, scatters on the ground the teeth as ordered, mortal seeds. Then (beyond belief) the clods began to move, and first from the furrows appeared the point of a spear, soon the helmets nodding with painted crest, soon the shoulders and breast and arms laden with weapons arise, and a harvest of shielded men grows. So, when the curtains are raised in festal theaters, the figures are wont to rise up and first show their faces, the rest little by little, and, drawn out in a calm course, they lie open entire and set their feet on the lowest edge.<br><br>Frightened by the new enemy, Cadmus prepared to take arms: "Do not take them!" one of the people whom the earth had created cries out, "and do not mix yourself in civil wars!" And so, of his earth-born brothers, he strikes one hand to hand with his stiff sword. He himself falls from afar by a javelin. And he who had given the other to death lives no longer than he, and breathes out the breezes he had just received. And by the same example all the crowd rages, and the sudden brothers fall, by their own Mars, through mutual wounds. And now the youth, allotted the span of a short life, were beating their bloody mother with warm breasts, five surviving, of whom Echion was one. He, by the warning of Tritonis, cast his arms on the ground, and asked and gave pledge of fraternal peace. These were the companions in work that the Sidonian guest had, when, ordered by Phoebus&#x27; oracles, he established his city.</span></p>
+      <p class="verse"><span class="num">131–142</span><span class="latin" lang="la">Iam stabant Thebae, poteras iam, Cadme, videri
+exilio felix: soceri tibi Marsque Venusque
+contigerant; huc adde genus de coniuge tanta,
+tot natos natasque et, pignora cara, nepotes,
+hos quoque iam iuvenes; sed scilicet ultima semper
+exspectanda dies hominis, dicique beatus
+ante obitum nemo supremaque funera debet.
+Prima nepos inter tot res tibi, Cadme, secundas
+causa fuit luctus, alienaque cornua fronti
+addita, vosque, canes satiatae sanguine erili.
+at bene si quaeras, Fortunae crimen in illo,
+non scelus invenies; quod enim scelus error habebat?</span><span class="eng">Thebes now stood, and you could now seem, Cadmus, happy in exile. Mars and Venus had befallen you as parents-in-law; add to this the offspring from so great a wife, so many sons and daughters, and, dear pledges, grandsons, these too now young men. But surely the last day of a man must always be awaited, and no one ought to be called happy before his death and last funeral. The first cause of grief to you, Cadmus, among so many favorable things, was a grandson, and horns not his own added to his brow, and you, dogs, sated with your master&#x27;s blood. But if you ask well, you will find in him the fault of Fortune, not a crime. For what crime did error have?</span></p>
+      <p class="verse"><span class="num">143–164</span><span class="latin" lang="la">Mons erat infectus variarum caede ferarum,
+iamque dies medius rerum contraxerat umbras
+et sol ex aequo meta distabat utraque,
+cum iuvenis placido per devia lustra vagantes
+participes operum conpellat Hyantius ore:
+&#x27;lina madent, comites, ferrumque cruore ferarum,
+fortunaeque dies habuit satis; altera lucem
+cum croceis invecta rotis Aurora reducet,
+propositum repetemus opus: nunc Phoebus utraque
+distat idem meta finditque vaporibus arva.
+sistite opus praesens nodosaque tollite lina!&#x27;
+iussa viri faciunt intermittuntque laborem.
+Vallis erat piceis et acuta densa cupressu,
+nomine Gargaphie succinctae sacra Dianae,
+cuius in extremo est antrum nemorale recessu
+arte laboratum nulla: simulaverat artem
+ingenio natura suo; nam pumice vivo
+et levibus tofis nativum duxerat arcum;
+fons sonat a dextra tenui perlucidus unda,
+margine gramineo patulos incinctus hiatus.
+hic dea silvarum venatu fessa solebat
+virgineos artus liquido perfundere rore.</span><span class="eng">There was a mountain stained with the slaughter of various beasts, and now midday had drawn the shadows of things together, and the sun stood at equal distance from each goal, when the Hyantian youth with a gentle mouth addresses his companions in work, as they wandered through the trackless haunts: "The nets are wet, comrades, and the iron with the blood of beasts, and the day has had enough fortune. When Aurora, carried on her saffron wheels, brings back the light a second time, we shall resume the work set for us. Now Phoebus is at equal distance from both goals and splits the fields with his heats. Stop the present work and take up the knotted nets!" The men do what was ordered and interrupt their labor.<br><br>There was a valley dense with pitch pines and sharp cypress, by name Gargaphie, sacred to girded Diana, at the far recess of which is a woodland cave, worked by no art. Nature had imitated art by her own genius, for from living pumice and light tufa she had drawn a native arch. A spring sounds on the right, shining with thin wave, girded by a grassy margin around its wide opening.</span></p>
+      <p class="verse"><span class="num">165–205</span><span class="latin" lang="la">quo postquam subiit, nympharum tradidit uni
+armigerae iaculum pharetramque arcusque retentos,
+altera depositae subiecit bracchia pallae,
+vincla duae pedibus demunt; nam doctior illis
+Ismenis Crocale sparsos per colla capillos
+colligit in nodum, quamvis erat ipsa solutis.
+excipiunt laticem Nepheleque Hyaleque Rhanisque
+et Psecas et Phiale funduntque capacibus urnis.
+dumque ibi perluitur solita Titania lympha,
+ecce nepos Cadmi dilata parte laborum
+per nemus ignotum non certis passibus errans
+pervenit in lucum: sic illum fata ferebant.
+qui simul intravit rorantia fontibus antra,
+sicut erant, nudae viso sua pectora nymphae
+percussere viro subitisque ululatibus omne
+inplevere nemus circumfusaeque Dianam
+corporibus texere suis; tamen altior illis
+ipsa dea est colloque tenus supereminet omnis.
+qui color infectis adversi solis ab ictu
+nubibus esse solet aut purpureae Aurorae,
+is fuit in vultu visae sine veste Dianae.
+quae, quamquam comitum turba est stipata suarum,
+in latus obliquum tamen adstitit oraque retro
+flexit et, ut vellet promptas habuisse sagittas,
+quas habuit sic hausit aquas vultumque virilem
+perfudit spargensque comas ultricibus undis
+addidit haec cladis praenuntia verba futurae:
+&#x27;nunc tibi me posito visam velamine narres,
+si poteris narrare, licet!&#x27; nec plura minata
+dat sparso capiti vivacis cornua cervi,
+dat spatium collo summasque cacuminat aures
+cum pedibusque manus, cum longis bracchia mutat
+cruribus et velat maculoso vellere corpus;
+additus et pavor est: fugit Autonoeius heros
+et se tam celerem cursu miratur in ipso.
+ut vero vultus et cornua vidit in unda,
+&#x27;me miserum!&#x27; dicturus erat: vox nulla secuta est!
+ingemuit: vox illa fuit, lacrimaeque per ora
+non sua fluxerunt; mens tantum pristina mansit.
+quid faciat? repetatne domum et regalia tecta
+an lateat silvis? pudor hoc, timor inpedit illud.</span><span class="eng">Here the goddess of the woods, weary from hunting, used to bathe her virgin limbs in liquid dew. When she had entered it, she handed to one of the armor-bearing nymphs her javelin, quiver and unstrung bow; another put her arms under the laid-aside robe; two take the bands from her feet. For Crocale, daughter of Ismenus, more skilled than they, gathers into a knot the hair scattered over her neck, though she herself had hers loose. Nephele and Hyale and Rhanis and Psecas and Phiale take up water and pour it from capacious urns. And while the Titanian is washed there by her accustomed wave, look: the grandson of Cadmus, with part of his labors put off, wandering with uncertain steps through the unknown grove, came into the wood: so the fates carried him. As soon as he entered the caves dripping with springs, the naked nymphs, as they were, at the sight of the man, struck their breasts, and with sudden cries filled the whole grove, and, poured around Diana, covered her with their bodies. Yet the goddess herself is taller than they, and stands out above them all as far as the neck. The color that clouds, struck by the opposing sun, are wont to have, or that of purple Dawn, was in the face of Diana seen without her garment. Though she is pressed about by a crowd of her companions, she stood to the side, slantwise, and turned her face back, and, as she would have wished to have had her arrows ready, she took up what she had, the waters, and drenched the man&#x27;s face, and, sprinkling his hair with avenging waves, added these words, forerunners of coming disaster: "Now you may tell that you saw me with my veil laid aside, if you can tell it!" And without threatening more, she gives to the sprinkled head the horns of a lively stag, gives length to the neck, and makes the tips of the ears pointed, and changes hands to feet, arms to long legs, and covers his body with a spotted fleece. Fear was added too. The hero, son of Autonoe, flees, and wonders at himself so swift in the very course. But when he saw his face and horns in the water, "Wretched me!" he was about to say: no voice followed! He groaned: that was his voice, and tears flowed over a face not his own. Only his former mind remained. What should he do? Return home and the royal roof, or hide in the woods? Shame hinders this, fear that.</span></p>
+      <p class="verse"><span class="num">206–252</span><span class="latin" lang="la">Dum dubitat, videre canes, primique Melampus
+Ichnobatesque sagax latratu signa dedere,
+Cnosius Ichnobates, Spartana gente Melampus.
+inde ruunt alii rapida velocius aura,
+Pamphagos et Dorceus et Oribasos, Arcades omnes,
+Nebrophonosque valens et trux cum Laelape Theron
+et pedibus Pterelas et naribus utilis Agre
+Hylaeusque ferox nuper percussus ab apro
+deque lupo concepta Nape pecudesque secuta
+Poemenis et natis comitata Harpyia duobus
+et substricta gerens Sicyonius ilia Ladon
+et Dromas et Canache Sticteque et Tigris et Alce
+et niveis Leucon et villis Asbolos atris
+praevalidusque Lacon et cursu fortis Aello
+et Thoos et Cyprio velox cum fratre Lycisce
+et nigram medio frontem distinctus ab albo
+Harpalos et Melaneus hirsutaque corpore Lachne
+et patre Dictaeo, sed matre Laconide nati
+Labros et Argiodus et acutae vocis Hylactor
+quosque referre mora est: ea turba cupidine praedae
+per rupes scopulosque adituque carentia saxa,
+quaque est difficilis quaque est via nulla, sequuntur.
+ille fugit per quae fuerat loca saepe secutus,
+heu! famulos fugit ipse suos. clamare libebat:
+&#x27;Actaeon ego sum: dominum cognoscite vestrum!&#x27;
+verba animo desunt; resonat latratibus aether.
+prima Melanchaetes in tergo vulnera fecit,
+proxima Theridamas, Oresitrophos haesit in armo:
+tardius exierant, sed per conpendia montis
+anticipata via est; dominum retinentibus illis,
+cetera turba coit confertque in corpore dentes.
+iam loca vulneribus desunt; gemit ille sonumque,
+etsi non hominis, quem non tamen edere possit
+cervus, habet maestisque replet iuga nota querellis
+et genibus pronis supplex similisque roganti
+circumfert tacitos tamquam sua bracchia vultus.
+at comites rapidum solitis hortatibus agmen
+ignari instigant oculisque Actaeona quaerunt
+et velut absentem certatim Actaeona clamant
+(ad nomen caput ille refert) et abesse queruntur
+nec capere oblatae segnem spectacula praedae.
+vellet abesse quidem, sed adest; velletque videre,
+non etiam sentire canum fera facta suorum.
+undique circumstant, mersisque in corpore rostris
+dilacerant falsi dominum sub imagine cervi,
+nec nisi finita per plurima vulnera vita
+ira pharetratae fertur satiata Dianae.</span><span class="eng">While he doubts, the dogs saw him, and first Melampus and keen Ichnobates gave the signal by barking, Ichnobates of Cnossos, Melampus of Spartan race. Then others rush, swifter than the rapid wind: Pamphagos and Dorceus and Oribasos, all Arcadians, and strong Nebrophonos and fierce Theron with Laelaps, and Pterelas, by his feet, and Agre, useful by her nose, and fierce Hylaeus, lately struck by a boar, and Nape, conceived of a wolf, and Poemenis, who followed the flocks, and Harpyia, accompanied by her two offspring, and Ladon of Sicyon, with flanks drawn in, and Dromas and Canache and Stictē and Tigris and Alce, and Leucon with his snowy coat, and Asbolos with his black hair, and strong Lacon, and Aello, brave in the race, and Thoos, and swift Lycisce with her Cyprian brother, and Harpalos, marked on his black forehead by white in the middle, and Melaneus, and Lachne, shaggy in body, and the two born of a Dictaean father but a Laconian mother, Labros and Argiodus, and Hylactor of the sharp voice, and the others whom it takes too long to name. That pack, in desire for prey, follows through rocks and crags and cliffs that lack approach, where the way is hard and where there is no way. He flees through the places where he had often been the pursuer. Alas, he flees his own servants! He wished to cry: "I am Actaeon! Know your master!" Words fail his mind. The aether resounds with barking. First Melanchaetes made wounds on his back, next Theridamas, Oresitrophos clung to his shoulder. They had gone out later, but by shortcuts of the mountain the way was cut off. While those hold the master, the rest of the pack comes together and brings its teeth together on his body. Now places lack for wounds. He groans, and has a sound which, though not a man&#x27;s, a stag could not yet utter, and fills the known ridges with his sad complaints, and, on bent knees, suppliant and like one begging, he turns his silent face around, as if it were his arms. But his companions, unknowing, with their usual exhortations urge the swift pack on, and look with their eyes for Actaeon, and as if he were absent they shout "Actaeon" in rivalry (at the name he turns his head), and complain that he is absent and that, in his sloth, he does not take the sight of the offered prey. He would wish to be absent, indeed, but he is there. And he would wish to see, not also to feel, the savage deeds of his own dogs. They stand all around, and, their muzzles plunged in his body, they tear apart their master under the image of a false stag. And not until his life was ended by very many wounds is the anger of quivered Diana said to have been sated.</span></p>
+      <p class="verse"><span class="num">253–272</span><span class="latin" lang="la">Rumor in ambiguo est; aliis violentior aequo
+visa dea est, alii laudant dignamque severa
+virginitate vocant: pars invenit utraque causas.
+sola Iovis coniunx non tam, culpetne probetne,
+eloquitur, quam clade domus ab Agenore ductae
+gaudet et a Tyria collectum paelice transfert
+in generis socios odium; subit ecce priori
+causa recens, gravidamque dolet de semine magni
+esse Iovis Semelen; dum linguam ad iurgia solvit,
+&#x27;profeci quid enim totiens per iurgia?&#x27; dixit,
+&#x27;ipsa petenda mihi est; ipsam, si maxima Iuno
+rite vocor, perdam, si me gemmantia dextra
+sceptra tenere decet, si sum regina Iovisque
+et soror et coniunx, certe soror. at, puto, furto est
+contenta, et thalami brevis est iniuria nostri.
+concipit++id derat++manifestaque crimina pleno
+fert utero et mater, quod vix mihi contigit, uno
+de Iove vult fieri: tanta est fiducia formae.
+fallat eam faxo; nec sum Saturnia, si non
+ab Iove mersa suo Stygias penetrabit in undas.&#x27;</span><span class="eng">Rumor is in doubt. To some the goddess seemed more violent than was fair; others praise her and call her worthy of her severe virginity: each side finds reasons. Only the wife of Jove does not say so much whether she blames or approves, as she rejoices in the disaster of the house descended from Agenor, and transfers the hatred, gathered against the Tyrian concubine, to her kin. Look, a fresh cause is added to the former: she grieves that Semele is pregnant by the seed of great Jove. While she looses her tongue to quarrels, "For what have I gained by so many quarrels?" she said. "She herself must be attacked by me. Her I will destroy, if I am rightly called greatest Juno, if it befits me to hold in my right hand the jeweled scepter, if I am queen and sister and wife of Jove, certainly sister. But, I think, she is content with theft, and the injury to our bed is short. She conceives (that was lacking!), and bears her manifest crimes in a full womb, and wishes to become a mother, which has scarcely befallen me, from Jove alone: so great is her trust in her beauty. I will make her be deceived. I am not Saturn&#x27;s daughter, if she, sunk by her own Jove, does not enter the Stygian waters."</span></p>
+      <p class="verse"><span class="num">273–315</span><span class="latin" lang="la">Surgit ab his solio fulvaque recondita nube
+limen adit Semeles nec nubes ante removit
+quam simulavit anum posuitque ad tempora canos
+sulcavitque cutem rugis et curva trementi
+membra tulit passu; vocem quoque fecit anilem,
+ipsaque erat Beroe, Semeles Epidauria nutrix.
+ergo ubi captato sermone diuque loquendo
+ad nomen venere Iovis, suspirat et &#x27;opto,
+Iuppiter ut sit&#x27; ait; &#x27;metuo tamen omnia: multi
+nomine divorum thalamos iniere pudicos.
+nec tamen esse Iovem satis est: det pignus amoris,
+si modo verus is est; quantusque et qualis ab alta
+Iunone excipitur, tantus talisque, rogato,
+det tibi conplexus suaque ante insignia sumat!&#x27;
+Talibus ignaram Iuno Cadmeida dictis
+formarat: rogat illa Iovem sine nomine munus.
+cui deus &#x27;elige!&#x27; ait &#x27;nullam patiere repulsam,
+quoque magis credas, Stygii quoque conscia sunto
+numina torrentis: timor et deus ille deorum est.&#x27;
+laeta malo nimiumque potens perituraque amantis
+obsequio Semele &#x27;qualem Saturnia&#x27; dixit
+&#x27;te solet amplecti, Veneris cum foedus initis,
+da mihi te talem!&#x27; voluit deus ora loquentis
+opprimere: exierat iam vox properata sub auras.
+ingemuit; neque enim non haec optasse, neque ille
+non iurasse potest. ergo maestissimus altum
+aethera conscendit vultuque sequentia traxit
+nubila, quis nimbos inmixtaque fulgura ventis
+addidit et tonitrus et inevitabile fulmen;
+qua tamen usque potest, vires sibi demere temptat
+nec, quo centimanum deiecerat igne Typhoea,
+nunc armatur eo: nimium feritatis in illo est.
+est aliud levius fulmen, cui dextra cyclopum
+saevitiae flammaeque minus, minus addidit irae:
+tela secunda vocant superi; capit illa domumque
+intrat Agenoream. corpus mortale tumultus
+non tulit aetherios donisque iugalibus arsit.
+inperfectus adhuc infans genetricis ab alvo
+eripitur patrioque tener (si credere dignum est)
+insuitur femori maternaque tempora conplet.
+furtim illum primis Ino matertera cunis
+educat, inde datum nymphae Nyseides antris
+occuluere suis lactisque alimenta dedere.</span><span class="eng">She rises from her throne after these words and, hidden in a tawny cloud, comes to Semele&#x27;s threshold. Nor did she remove the cloud before she had pretended to be an old woman, and put gray hairs at her temples, and furrowed her skin with wrinkles, and carried bent limbs with a trembling step. She also made her voice an old woman&#x27;s, and she herself was Beroe, Semele&#x27;s Epidaurian nurse. So when, with talk begun and long conversation, they came to the name of Jove, she sighs and says, "I wish that he is Jupiter. Yet I fear all things: many have entered chaste chambers in the name of gods. And it is not enough to be Jove. Let him give a pledge of love, if he is truly he, and, as great and of such a kind as he is received by lofty Juno, so great and of such a kind, ask, let him give you embraces and first take up his own insignia." By such words Juno had shaped the unknowing Cadmean girl. She asks Jove for a gift without naming it. The god said to her, "Choose! You will suffer no refusal. And so that you may believe more, let the divinity of the Stygian torrent also be witness: it is the fear and the god of the gods." Glad in her ill, and too powerful, and about to perish by her lover&#x27;s compliance, Semele said, "Such as Saturn&#x27;s daughter is wont to embrace you, when you enter the pact of Venus, give yourself to me such!" The god wished to stop the mouth of the speaker: the hurried voice had already gone out into the air. He groaned, for neither could she not have wished this, nor he not have sworn. So, most sad, he climbs to high aether and by his look drew the following clouds, to which he added rains and lightnings mixed with winds and thunders and the unavoidable thunderbolt. Yet as far as he can he tries to take strength from himself. Nor is he now armed with that fire by which he had cast down hundred-handed Typhoeus: there is too much savagery in it. There is another, lighter bolt, to which the right hand of the Cyclopes added less of cruelty and flame, less of anger. The gods above call it his second weapon. He takes it and enters the house of Agenor. Her mortal body could not bear the aetherial tumult, and she burned by the marriage gifts. The infant, still unfinished, is snatched from his mother&#x27;s womb and, tender, is sewn (if it is worthy to believe) into his father&#x27;s thigh and fills out his mother&#x27;s time. Secretly, his aunt Ino nursed him in his first cradle. Then, given over, the Nysean nymphs hid him in their caves and gave him food of milk.</span></p>
+      <p class="verse"><span class="num">316–338</span><span class="latin" lang="la">Dumque ea per terras fatali lege geruntur
+tutaque bis geniti sunt incunabula Bacchi,
+forte Iovem memorant diffusum nectare curas
+seposuisse graves vacuaque agitasse remissos
+cum Iunone iocos et &#x27;maior vestra profecto est,
+quam quae contingit maribus&#x27; dixisse &#x27;voluptas.&#x27;
+illa negat. placuit quae sit sententia docti
+quaerere Tiresiae: Venus huic erat utraque nota.
+nam duo magnorum viridi coeuntia silva
+corpora serpentum baculi violaverat ictu
+deque viro factus (mirabile) femina septem
+egerat autumnos; octavo rursus eosdem
+vidit, et &#x27;est vestrae si tanta potentia plagae&#x27;
+dixit, &#x27;ut auctoris sortem in contraria mutet,
+nunc quoque vos feriam.&#x27; percussis anguibus isdem
+forma prior rediit, genetivaque venit imago.
+arbiter hic igitur sumptus de lite iocosa
+dicta Iovis firmat: gravius Saturnia iusto
+nec pro materia fertur doluisse suique
+iudicis aeterna damnavit lumina nocte;
+at pater omnipotens (neque enim licet inrita cuiquam
+facta dei fecisse deo) pro lumine adempto
+scire futura dedit poenamque levavit honore.</span><span class="eng">And while these things are done through the lands by fatal law, and the cradle of twice-born Bacchus is safe, it chances, they recall, that Jove, loosened by nectar, laid aside heavy cares and exchanged relaxed jests with idle Juno, and said, "Your pleasure is greater, surely, than that which falls to males." She denies it. They resolved to ask what the opinion of learned Tiresias is: Venus in both forms was known to him. For he had once, with a blow of his staff, violated the bodies of two great serpents joined in a green wood, and, having been made (wonderful) a woman from a man, had spent seven autumns. In the eighth he saw the same again and said, "If so great is the power of your blow that it changes the lot of its author to the contrary, I shall strike you now too." The same snakes being struck, his former form returned, and his born image came. Chosen as arbiter, therefore, from the jesting dispute, he confirms Jove&#x27;s words. Saturn&#x27;s daughter is said to have grieved more heavily than was just, and not in proportion to the matter, and condemned the eyes of her judge to eternal night. But the almighty father (for it is not allowed to a god to undo the deeds of a god) gave him, in place of the taken light, to know the future, and lightened the punishment with honor.</span></p>
+      <p class="verse"><span class="num">339–401</span><span class="latin" lang="la">Ille per Aonias fama celeberrimus urbes
+inreprehensa dabat populo responsa petenti;
+prima fide vocisque ratae temptamina sumpsit
+caerula Liriope, quam quondam flumine curvo
+inplicuit clausaeque suis Cephisos in undis
+vim tulit: enixa est utero pulcherrima pleno
+infantem nymphe, iam tunc qui posset amari,
+Narcissumque vocat. de quo consultus, an esset
+tempora maturae visurus longa senectae,
+fatidicus vates &#x27;si se non noverit&#x27; inquit.
+vana diu visa est vox auguris: exitus illam
+resque probat letique genus novitasque furoris.
+namque ter ad quinos unum Cephisius annum
+addiderat poteratque puer iuvenisque videri:
+multi illum iuvenes, multae cupiere puellae;
+sed fuit in tenera tam dura superbia forma,
+nulli illum iuvenes, nullae tetigere puellae.
+adspicit hunc trepidos agitantem in retia cervos
+vocalis nymphe, quae nec reticere loquenti
+nec prior ipsa loqui didicit, resonabilis Echo.
+Corpus adhuc Echo, non vox erat et tamen usum
+garrula non alium, quam nunc habet, oris habebat,
+reddere de multis ut verba novissima posset.
+fecerat hoc Iuno, quia, cum deprendere posset
+sub Iove saepe suo nymphas in monte iacentis,
+illa deam longo prudens sermone tenebat,
+dum fugerent nymphae. postquam hoc Saturnia sensit,
+&#x27;huius&#x27; ait &#x27;linguae, qua sum delusa, potestas
+parva tibi dabitur vocisque brevissimus usus,&#x27;
+reque minas firmat. tantum haec in fine loquendi
+ingeminat voces auditaque verba reportat.
+ergo ubi Narcissum per devia rura vagantem
+vidit et incaluit, sequitur vestigia furtim,
+quoque magis sequitur, flamma propiore calescit,
+non aliter quam cum summis circumlita taedis
+admotas rapiunt vivacia sulphura flammas.
+o quotiens voluit blandis accedere dictis
+et mollis adhibere preces! natura repugnat
+nec sinit, incipiat, sed, quod sinit, illa parata est
+exspectare sonos, ad quos sua verba remittat.
+forte puer comitum seductus ab agmine fido
+dixerat: &#x27;ecquis adest?&#x27; et &#x27;adest&#x27; responderat Echo.
+hic stupet, utque aciem partes dimittit in omnis,
+voce &#x27;veni!&#x27; magna clamat: vocat illa vocantem.
+respicit et rursus nullo veniente &#x27;quid&#x27; inquit
+&#x27;me fugis?&#x27; et totidem, quot dixit, verba recepit.
+perstat et alternae deceptus imagine vocis
+&#x27;huc coeamus&#x27; ait, nullique libentius umquam
+responsura sono &#x27;coeamus&#x27; rettulit Echo
+et verbis favet ipsa suis egressaque silva
+ibat, ut iniceret sperato bracchia collo;
+ille fugit fugiensque &#x27;manus conplexibus aufer!
+ante&#x27; ait &#x27;emoriar, quam sit tibi copia nostri&#x27;;
+rettulit illa nihil nisi &#x27;sit tibi copia nostri!&#x27;
+spreta latet silvis pudibundaque frondibus ora
+protegit et solis ex illo vivit in antris;
+sed tamen haeret amor crescitque dolore repulsae;
+extenuant vigiles corpus miserabile curae
+adducitque cutem macies et in aera sucus
+corporis omnis abit; vox tantum atque ossa supersunt:
+vox manet, ossa ferunt lapidis traxisse figuram.
+inde latet silvis nulloque in monte videtur,
+omnibus auditur: sonus est, qui vivit in illa.</span><span class="eng">He, most famous through the Aonian cities, gave unreproached answers to the people who sought them. The first to take trials of his trusted and reliable voice was blue Liriope, whom once Cephisus, in his curving stream, had enfolded, and, enclosed in his own waves, did violence. The most beautiful nymph, her womb full, bore an infant who even then could be loved, and calls him Narcissus. Asked about him, whether he would see the long times of ripe old age, the seer, the prophet, said, "If he does not come to know himself." For long the augur&#x27;s word seemed empty. The outcome proves it, and the matter, and the manner of his death and the novelty of his madness. For Cephisus&#x27; son had added one year to three times five and could seem both boy and youth. Many youths, many girls desired him. But in that tender form was so hard a pride that no youths, no girls touched him. A talking nymph, resonant Echo, who had learned neither to keep silent when spoken to nor to speak first herself, sees him driving trembling deer into the nets.<br><br>Echo was still a body, not a voice, and yet, talkative, she had no other use of her mouth than she has now, that she could give back, from many words, the last ones. Juno had done this, because, when she could have caught the nymphs lying often on the mountain with her Jove, she, wise, held the goddess by long speech, while the nymphs fled. After Saturn&#x27;s daughter perceived this, she said, "The power of this tongue, by which I was tricked, will be given to you small, and the briefest use of voice," and confirms the threats by the deed. Yet she doubles the voices at the end of speaking and carries back the words she has heard. So when she saw Narcissus wandering through trackless fields and grew warm, she follows his footsteps by stealth, and the more she follows, the nearer she warms by the flame, no differently than when sulfur, smeared on the tops of torches, quickly seizes the flames brought close. O how often she wished to approach with coaxing words and to apply soft prayers! Nature resists and does not let her begin. But what it does let her, she is ready for: to wait for sounds to which she may send back her own words. By chance the boy, drawn away from the band of his faithful companions, had said, "Is anyone here?" and Echo had answered, "Here!" He is stunned, and, as he sends his gaze in all directions, cries with a great voice, "Come!" She calls the one calling. He looks back and, as again no one comes, "Why," he says, "do you flee me?" and received as many words as he said. He persists, and, deceived by the image of the alternate voice, says, "Let us come together here!" And Echo, who would never more gladly respond to any sound, said back, "Let us come together," and favors her own words, and, gone out of the wood, went to throw her arms around the neck she hoped for. He flees, and, fleeing, says, "Take your hands from my embraces! I would die before you could have power over me." She gave back nothing but "Have power over me." Scorned, she hides in the woods, and covers her ashamed face with leaves, and from then lives in lonely caves. Yet love sticks and grows by the pain of rejection. Wakeful cares waste her wretched body, and leanness draws her skin together and all the sap of her body goes into the air. Only voice and bones remain: the voice stays, the bones, they say, took the shape of stone. Thence she hides in the woods and is seen on no mountain, but is heard by all: it is sound that lives in her.</span></p>
+      <p class="verse"><span class="num">402–436</span><span class="latin" lang="la">Sic hanc, sic alias undis aut montibus ortas
+luserat hic nymphas, sic coetus ante viriles;
+inde manus aliquis despectus ad aethera tollens
+&#x27;sic amet ipse licet, sic non potiatur amato!&#x27;
+dixerat: adsensit precibus Rhamnusia iustis.
+fons erat inlimis, nitidis argenteus undis,
+quem neque pastores neque pastae monte capellae
+contigerant aliudve pecus, quem nulla volucris
+nec fera turbarat nec lapsus ab arbore ramus;
+gramen erat circa, quod proximus umor alebat,
+silvaque sole locum passura tepescere nullo.
+hic puer et studio venandi lassus et aestu
+procubuit faciemque loci fontemque secutus,
+dumque sitim sedare cupit, sitis altera crevit,
+dumque bibit, visae correptus imagine formae
+spem sine corpore amat, corpus putat esse, quod umbra est.
+adstupet ipse sibi vultuque inmotus eodem
+haeret, ut e Pario formatum marmore signum;
+spectat humi positus geminum, sua lumina, sidus
+et dignos Baccho, dignos et Apolline crines
+inpubesque genas et eburnea colla decusque
+oris et in niveo mixtum candore ruborem,
+cunctaque miratur, quibus est mirabilis ipse:
+se cupit inprudens et, qui probat, ipse probatur,
+dumque petit, petitur, pariterque accendit et ardet.
+inrita fallaci quotiens dedit oscula fonti,
+in mediis quotiens visum captantia collum
+bracchia mersit aquis nec se deprendit in illis!
+quid videat, nescit; sed quod videt, uritur illo,
+atque oculos idem, qui decipit, incitat error.
+credule, quid frustra simulacra fugacia captas?
+quod petis, est nusquam; quod amas, avertere, perdes!
+ista repercussae, quam cernis, imaginis umbra est:
+nil habet ista sui; tecum venitque manetque;
+tecum discedet, si tu discedere possis!</span><span class="eng">So he had mocked her, so other nymphs sprung from waves or mountains, so earlier gatherings of men. Then one, scorned, lifting his hands to the aether, said, "So may he love himself, so may he not possess what he loves!" Rhamnusia assented to the just prayers. There was an unmuddied spring, silvery with shining waters, which neither shepherds nor goats pastured on the mountain, nor any other flock, had touched, which no bird, nor beast, nor branch fallen from a tree had disturbed. Grass was around it, which the nearby moisture nourished, and a wood that would allow the place to grow warm by no sun. Here the boy, weary from the zeal of hunting and from the heat, lay down, drawn by the appearance of the place and the spring. And while he desires to quench his thirst, another thirst grew; and while he drinks, seized by the image of the form he saw, he loves a hope without a body: he thinks it a body which is a shadow. He is stunned at himself and clings, motionless, with the same face, like a statue formed of Parian marble. Lying on the ground, he gazes at the two stars, his own eyes, and his hair, worthy of Bacchus, worthy also of Apollo, and his beardless cheeks and ivory neck and the grace of his mouth and the blush mixed in snowy whiteness, and admires everything for which he himself is admirable. Unknowing, he desires himself, and, he who approves is himself approved, and, while he seeks, he is sought, and equally kindles and burns. How often he gave vain kisses to the deceiving spring! How often he plunged into the middle of the waters his arms, trying to catch the neck he saw, and did not catch himself in them! What he sees he does not know; but he burns for what he sees, and the same error that deceives his eyes incites them. Credulous one, why do you vainly catch at fleeing images? What you seek is nowhere. What you love, turn away, and you will lose it! That which you see is the shadow of a reflected image. It has nothing of its own. It comes and stays with you; it will go away with you, if you could go away!</span></p>
+      <p class="verse"><span class="num">437–510</span><span class="latin" lang="la">Non illum Cereris, non illum cura quietis
+abstrahere inde potest, sed opaca fusus in herba
+spectat inexpleto mendacem lumine formam
+perque oculos perit ipse suos; paulumque levatus
+ad circumstantes tendens sua bracchia silvas
+&#x27;ecquis, io silvae, crudelius&#x27; inquit &#x27;amavit?
+scitis enim et multis latebra opportuna fuistis.
+ecquem, cum vestrae tot agantur saecula vitae,
+qui sic tabuerit, longo meministis in aevo?
+et placet et video; sed quod videoque placetque,
+non tamen invenio&#x27;++tantus tenet error amantem++
+&#x27;quoque magis doleam, nec nos mare separat ingens
+nec via nec montes nec clausis moenia portis;
+exigua prohibemur aqua! cupit ipse teneri:
+nam quotiens liquidis porreximus oscula lymphis,
+hic totiens ad me resupino nititur ore.
+posse putes tangi: minimum est, quod amantibus obstat.
+quisquis es, huc exi! quid me, puer unice, fallis
+quove petitus abis? certe nec forma nec aetas
+est mea, quam fugias, et amarunt me quoque nymphae!
+spem mihi nescio quam vultu promittis amico,
+cumque ego porrexi tibi bracchia, porrigis ultro,
+cum risi, adrides; lacrimas quoque saepe notavi
+me lacrimante tuas; nutu quoque signa remittis
+et, quantum motu formosi suspicor oris,
+verba refers aures non pervenientia nostras!
+iste ego sum: sensi, nec me mea fallit imago;
+uror amore mei: flammas moveoque feroque.
+quid faciam? roger anne rogem? quid deinde rogabo?
+quod cupio mecum est: inopem me copia fecit.
+o utinam a nostro secedere corpore possem!
+votum in amante novum, vellem, quod amamus, abesset.
+iamque dolor vires adimit, nec tempora vitae
+longa meae superant, primoque exstinguor in aevo.
+nec mihi mors gravis est posituro morte dolores,
+hic, qui diligitur, vellem diuturnior esset;
+nunc duo concordes anima moriemur in una.&#x27;
+Dixit et ad faciem rediit male sanus eandem
+et lacrimis turbavit aquas, obscuraque moto
+reddita forma lacu est; quam cum vidisset abire,
+&#x27;quo refugis? remane nec me, crudelis, amantem
+desere!&#x27; clamavit; &#x27;liceat, quod tangere non est,
+adspicere et misero praebere alimenta furori!&#x27;
+dumque dolet, summa vestem deduxit ab ora
+nudaque marmoreis percussit pectora palmis.
+pectora traxerunt roseum percussa ruborem,
+non aliter quam poma solent, quae candida parte,
+parte rubent, aut ut variis solet uva racemis
+ducere purpureum nondum matura colorem.
+quae simul adspexit liquefacta rursus in unda,
+non tulit ulterius, sed ut intabescere flavae
+igne levi cerae matutinaeque pruinae
+sole tepente solent, sic attenuatus amore
+liquitur et tecto paulatim carpitur igni;
+et neque iam color est mixto candore rubori,
+nec vigor et vires et quae modo visa placebant,
+nec corpus remanet, quondam quod amaverat Echo.
+quae tamen ut vidit, quamvis irata memorque,
+indoluit, quotiensque puer miserabilis &#x27;eheu&#x27;
+dixerat, haec resonis iterabat vocibus &#x27;eheu&#x27;;
+cumque suos manibus percusserat ille lacertos,
+haec quoque reddebat sonitum plangoris eundem.
+ultima vox solitam fuit haec spectantis in undam:
+&#x27;heu frustra dilecte puer!&#x27; totidemque remisit
+verba locus, dictoque vale &#x27;vale&#x27; inquit et Echo.
+ille caput viridi fessum submisit in herba,
+lumina mors clausit domini mirantia formam:
+tum quoque se, postquam est inferna sede receptus,
+in Stygia spectabat aqua. planxere sorores
+naides et sectos fratri posuere capillos,
+planxerunt dryades; plangentibus adsonat Echo.
+iamque rogum quassasque faces feretrumque parabant:
+nusquam corpus erat; croceum pro corpore florem
+inveniunt foliis medium cingentibus albis.</span><span class="eng">No care for Ceres, no care for rest can draw him away from there, but, stretched out on the shaded grass, he gazes on the false form with insatiate eye, and perishes by his own eyes. And, raised a little, stretching his arms to the surrounding woods, he says, "Has anyone, O woods, loved more cruelly? For you know, and have been a convenient hiding place to many. Do you remember anyone, though so many ages of your life go by, who has wasted away so, in the long time? It pleases and I see: but what I see and what pleases me I do not yet find. So great an error holds the lover. And so that I may grieve more, neither a huge sea separates us, nor a road, nor mountains, nor walls with closed gates: we are kept apart by a little water! He himself desires to be held. For as often as we have stretched out kisses to the liquid waves, so often he strives toward me with face turned up. You would think he could be touched: it is very little that stands in the way of lovers. Whoever you are, come out here! Why do you cheat me, unique boy, or where do you go when sought? Surely neither my form nor my age is such that you should flee, and nymphs also have loved me! You promise me some hope, I know not what, by your friendly face, and when I stretched out my arms to you, you stretch yours out in return. When I laughed, you laugh back. I have often noticed your tears too when I wept. By a nod too you send back signs, and, as much as I suspect from the motion of your beautiful mouth, you return words that do not reach my ears. I am that one! I have felt it, and my image does not deceive me. I burn with love for myself, I both move and bear the flames. What shall I do? Shall I be asked or ask? What then shall I ask? What I desire is with me: abundance has made me poor. O would that I could secede from my body! A new wish in a lover: I would wish that what we love were away! And now grief takes my strength, nor do the long times of my life remain, and I am extinguished in my early age. Nor is death heavy for me, who am to lay down my griefs by death. I would wish this one, who is loved, to be longer-lived. Now we two, of one accord, shall die in one breath."<br><br>He spoke, and, ill in mind, went back to the same face, and by tears disturbed the waters, and the form, returned dim in the moved pool. When he saw it going away, "Where do you flee?" he cried. "Stay, and do not desert me, cruel one, who love you! Let it be allowed to look at what it is not allowed to touch, and to give nourishment to my wretched madness!" And while he grieves, he drew his garment down from the top edge and struck his bare breast with marble palms. His breast, struck, took on a rosy blush, no differently than apples, which are white in part and in part red, or as a grape, in varied clusters, is wont to draw a purple color when not yet ripe. As soon as he saw this in the water again liquefied, he could bear it no longer, but as yellow wax is wont to melt by a gentle fire, and morning frost by the warm sun, so, wasted by love, he dissolves, and is consumed little by little by a hidden fire. And now the color of the white mixed with red is not there, nor vigor and strength and what just now, seen, pleased, nor the body remains, which Echo once loved. Seeing it, though angry and mindful, she grieved, and as often as the wretched boy said "Alas," she repeated "Alas" with resounding voices, and when he struck his arms with his hands, she too gave back the same sound of lamenting. His last voice, as he gazed into the accustomed water, was this: "Alas, in vain beloved boy!" and the place sent back as many words, and, "Farewell" being said, Echo says "Farewell." He let his weary head sink on the green grass. Death closed the eyes that marveled at their master&#x27;s beauty. Even then, after he was received in the infernal seat, he gazed at himself in the Stygian water. His sisters the Naiads mourned and laid their cut hair for their brother; the dryads mourned; Echo sounds in answer to the mourners. And now they were preparing the pyre and the shaken torches and the bier: nowhere was the body. In place of the body they find a saffron flower, its middle surrounded by white petals.</span></p>
+      <p class="verse"><span class="num">511–527</span><span class="latin" lang="la">Cognita res meritam vati per Achaidas urbes
+attulerat famam, nomenque erat auguris ingens;
+spernit Echionides tamen hunc ex omnibus unus
+contemptor superum Pentheus praesagaque ridet
+verba senis tenebrasque et cladem lucis ademptae
+obicit. ille movens albentia tempora canis
+&#x27;quam felix esses, si tu quoque luminis huius
+orbus&#x27; ait &#x27;fieres, ne Bacchica sacra videres!
+namque dies aderit, quam non procul auguror esse,
+qua novus huc veniat, proles Semeleia, Liber,
+quem nisi templorum fueris dignatus honore,
+mille lacer spargere locis et sanguine silvas
+foedabis matremque tuam matrisque sorores.
+eveniet! neque enim dignabere numen honore,
+meque sub his tenebris nimium vidisse quereris.&#x27;
+talia dicentem proturbat Echione natus;
+dicta fides sequitur, responsaque vatis aguntur.</span><span class="eng">The matter, once known, had brought deserved fame to the seer through the cities of Achaia, and great was the augur&#x27;s name. Yet Pentheus, son of Echion, alone of all scorns him, the despiser of the gods above, and laughs at the old man&#x27;s prophetic words, and throws in his teeth his darkness and the disaster of his lost light. He, moving his temples white with gray, said, "How happy you would be, if you too were bereaved of this light, so as not to see the Bacchic rites! For a day will come, which I foretell is not far, on which a new god will come here, the offspring of Semele, Liber. Unless you deem him worthy of the honor of temples, you will be torn, scattered in a thousand places, and will defile the woods with blood, and your mother and your mother&#x27;s sisters. It will happen! For you will not deign the divinity with honor, and you will complain that I saw too much in this darkness." While he spoke such things, the son of Echion drives him away. Faith follows his words, and the seer&#x27;s responses are fulfilled.</span></p>
+      <p class="verse"><span class="num">528–571</span><span class="latin" lang="la">Liber adest, festisque fremunt ululatibus agri:
+turba ruit, mixtaeque viris matresque nurusque
+vulgusque proceresque ignota ad sacra feruntur.
+&#x27;Quis furor, anguigenae, proles Mavortia, vestras
+attonuit mentes?&#x27; Pentheus ait; &#x27;aerane tantum
+aere repulsa valent et adunco tibia cornu
+et magicae fraudes, ut, quos non bellicus ensis,
+non tuba terruerit, non strictis agmina telis,
+femineae voces et mota insania vino
+obscenique greges et inania tympana vincant?
+vosne, senes, mirer, qui longa per aequora vecti
+hac Tyron, hac profugos posuistis sede penates,
+nunc sinitis sine Marte capi? vosne, acrior aetas,
+o iuvenes, propiorque meae, quos arma tenere,
+non thyrsos, galeaque tegi, non fronde decebat?
+este, precor, memores, qua sitis stirpe creati,
+illiusque animos, qui multos perdidit unus,
+sumite serpentis! pro fontibus ille lacuque
+interiit: at vos pro fama vincite vestra!
+ille dedit leto fortes: vos pellite molles
+et patrium retinete decus! si fata vetabant
+stare diu Thebas, utinam tormenta virique
+moenia diruerent, ferrumque ignisque sonarent!
+essemus miseri sine crimine, sorsque querenda,
+non celanda foret, lacrimaeque pudore carerent;
+at nunc a puero Thebae capientur inermi,
+quem neque bella iuvant nec tela nec usus equorum,
+sed madidus murra crinis mollesque coronae
+purpuraque et pictis intextum vestibus aurum,
+quem quidem ego actutum (modo vos absistite) cogam
+adsumptumque patrem commentaque sacra fateri.
+an satis Acrisio est animi, contemnere vanum
+numen et Argolicas venienti claudere portas:
+Penthea terrebit cum totis advena Thebis?
+ite citi&#x27; (famulis hoc imperat), &#x27;ite ducemque
+attrahite huc vinctum! iussis mora segnis abesto!&#x27;
+hunc avus, hunc Athamas, hunc cetera turba suorum
+corripiunt dictis frustraque inhibere laborant.
+acrior admonitu est inritaturque retenta
+et crescit rabies remoraminaque ipsa nocebant:
+sic ego torrentem, qua nil obstabat eunti,
+lenius et modico strepitu decurrere vidi;
+at quacumque trabes obstructaque saxa tenebant,
+spumeus et fervens et ab obice saevior ibat.</span><span class="eng">Liber is here, and the fields roar with festal howlings. The crowd rushes, and mothers and brides, mixed with men, and common people and nobles are carried to the unknown rites. "What madness, serpent-born, offspring of Mars, has stunned your minds?" says Pentheus. "Can bronze struck by bronze be so strong, and the pipe with its curved horn, and magic frauds, that those whom the warlike sword did not terrify, nor the trumpet, nor ranks with drawn weapons, women&#x27;s voices and a madness stirred by wine and obscene herds and empty drums may conquer? Should I marvel at you, old men, who, carried over long seas, here set up Tyre, here your exiled household gods, and now allow yourselves to be captured without war? Or at you, keener age, O young men, nearer to my own, whom it befitted to hold arms, not thyrsi, and to be covered with a helmet, not leaves? Be, I pray, mindful of the stock from which you are created, and take up the spirit of that serpent who, one, destroyed many. He died for springs and a pool: but you, conquer for your own fame! He gave brave men to death: you, drive off the soft, and keep your father&#x27;s honor! If the fates forbade Thebes to stand long, would that machines and men might overthrow its walls, and iron and fires resound! We would be wretched without guilt, and our lot would be to be lamented, not hidden, and our tears would lack shame. But now Thebes will be taken by an unarmed boy, whom neither wars delight, nor weapons, nor the use of horses, but hair wet with myrrh, and soft garlands, and purple, and gold woven into painted garments. Him I, indeed, will at once (only do you stand aside) compel to confess that his father is assumed and his rites invented. Is Acrisius&#x27; spirit enough to despise a vain divinity and shut the Argive gates on his coming, and shall Pentheus be terrified by a stranger with all Thebes? Go quickly" (he commands his servants), "go, and bring the leader here, bound! Let slow delay be absent from my orders!" His grandfather, Athamas, and the rest of the crowd of his kin take hold of him with words and labor in vain to restrain him. He is more fierce by the warning, and is irritated by being held back, and his rage grows, and the very hindrances harm him. So I have seen a torrent, where nothing stood in its way, run down more gently and with moderate noise, but wherever beams and heaped rocks held it, it went foaming and boiling and fiercer from the obstacle.</span></p>
+      <p class="verse"><span class="num">572–604</span><span class="latin" lang="la">Ecce cruentati redeunt et, Bacchus ubi esset,
+quaerenti domino Bacchum vidisse negarunt;
+&#x27;hunc&#x27; dixere &#x27;tamen comitem famulumque sacrorum
+cepimus&#x27; et tradunt manibus post terga ligatis
+sacra dei quendam Tyrrhena gente secutum.
+adspicit hunc Pentheus oculis, quos ira tremendos
+fecerat, et quamquam poenae vix tempora differt,
+&#x27;o periture tuaque aliis documenta dature
+morte,&#x27; ait, &#x27;ede tuum nomen nomenque parentum
+et patriam, morisque novi cur sacra frequentes!&#x27;
+ille metu vacuus &#x27;nomen mihi&#x27; dixit &#x27;Acoetes,
+patria Maeonia est, humili de plebe parentes.
+non mihi quae duri colerent pater arva iuvenci,
+lanigerosve greges, non ulla armenta reliquit;
+pauper et ipse fuit linoque solebat et hamis
+decipere et calamo salientis ducere pisces.
+ars illi sua census erat; cum traderet artem,
+"accipe, quas habeo, studii successor et heres,"
+dixit "opes," moriensque mihi nihil ille reliquit
+praeter aquas: unum hoc possum adpellare paternum.
+mox ego, ne scopulis haererem semper in isdem,
+addidici regimen dextra moderante carinae
+flectere et Oleniae sidus pluviale capellae
+Taygetenque Hyadasque oculis Arctonque notavi
+ventorumque domos et portus puppibus aptos.
+forte petens Delum Chiae telluris ad oras
+adplicor et dextris adducor litora remis
+doque levis saltus udaeque inmittor harenae:
+nox ibi consumpta est; aurora rubescere primo
+coeperat: exsurgo laticesque inferre recentis
+admoneo monstroque viam, quae ducat ad undas;
+ipse quid aura mihi tumulo promittat ab alto
+prospicio comitesque voco repetoque carinam.</span><span class="eng">Look, they return bloodied, and, to their master asking where Bacchus was, they denied having seen Bacchus. "This man, however," they said, "his companion and servant of the rites, we have seized," and they hand over, his hands tied behind his back, a certain man of Tyrrhenian race, who had followed the god&#x27;s rites. Pentheus looks at him with eyes which anger had made terrible, and, though he scarcely defers the time of punishment, "O you who are about to perish and to give to others lessons by your death," he says, "tell your name and the name of your parents and your country, and why you frequent the rites of a new custom!" He, free of fear, said, "My name is Acoetes. My country is Maeonia, my parents of humble people. My father left me no fields for hard bullocks to till, nor woolly flocks, nor any herds. He too was poor, and used to deceive leaping fish with line and hooks, and to draw them with a rod. His art was his property. When he handed down the art, &#x27;Take,&#x27; he said, &#x27;the wealth I have, successor and heir of my pursuit,&#x27; and, dying, he left me nothing but waters: this alone I can call paternal. Soon, so as not to cling always to the same rocks, I learned to turn the steering of the ship with a guiding right hand, and I marked with my eyes the rainy star of the Olenian She-goat, and Taygete and the Hyades and the Bear, and the houses of the winds and harbors fit for ships. By chance, making for Delos, I put in at the shores of the Chian land and am brought to the shore by the right-hand oars, and I leap lightly and am put into the wet sand.</span></p>
+      <p class="verse"><span class="num">605–637</span><span class="latin" lang="la">"adsumus en" inquit sociorum primus Opheltes,
+utque putat, praedam deserto nactus in agro,
+virginea puerum ducit per litora forma.
+ille mero somnoque gravis titubare videtur
+vixque sequi; specto cultum faciemque gradumque:
+nil ibi, quod credi posset mortale, videbam.
+et sensi et dixi sociis: "quod numen in isto
+corpore sit, dubito; sed corpore numen in isto est!
+quisquis es, o faveas nostrisque laboribus adsis;
+his quoque des veniam!" "pro nobis mitte precari!"
+Dictys ait, quo non alius conscendere summas
+ocior antemnas prensoque rudente relabi.
+hoc Libys, hoc flavus, prorae tutela, Melanthus,
+hoc probat Alcimedon et, qui requiemque modumque
+voce dabat remis, animorum hortator, Epopeus,
+hoc omnes alii: praedae tam caeca cupido est.
+"non tamen hanc sacro violari pondere pinum
+perpetiar" dixi: "pars hic mihi maxima iuris"
+inque aditu obsisto: furit audacissimus omni
+de numero Lycabas, qui Tusca pulsus ab urbe
+exilium dira poenam pro caede luebat;
+is mihi, dum resto, iuvenali guttura pugno
+rupit et excussum misisset in aequora, si non
+haesissem, quamvis amens, in fune retentus.
+inpia turba probat factum; tum denique Bacchus
+(Bacchus enim fuerat), veluti clamore solutus
+sit sopor aque mero redeant in pectora sensus,
+"quid facitis? quis clamor?" ait "qua, dicite, nautae,
+huc ope perveni? quo me deferre paratis?"
+"pone metum" Proreus, "et quos contingere portus
+ede velis!" dixit; "terra sistere petita."
+"Naxon" ait Liber "cursus advertite vestros!
+illa mihi domus est, vobis erit hospita tellus."</span><span class="eng">"The night there was spent. As Dawn had begun to redden, I rise, and bid my men bring fresh waters, and show the way that leads to the waves. I myself look out from a high mound at what the breeze promises me, and call my companions and return to the ship. &#x27;We are here!&#x27; says the first of my companions, Opheltes, and, as he thinks, having found prey in a deserted field, he leads a boy, with maiden beauty, along the shore. He seems to totter, heavy with wine and sleep, and scarcely to follow. I look at his dress and face and gait: there I saw nothing that could be believed mortal. I both felt it and said to my companions: &#x27;What divinity is in that body, I doubt, but a divinity is in that body! Whoever you are, O favor us and be present at our labors! Grant pardon to these men too!&#x27; &#x27;Do not pray for us!&#x27; says Dictys, than whom no one was more quick to climb to the top of the yardarms and to slide back down, having seized a rope. Libys approves this, and yellow-haired Melanthus, guardian of the prow, Alcimedon approves, and Epopeus, who gave rest and measure to the oars by voice, an encourager of spirits, and all the rest: so blind is the desire for prey. &#x27;Yet I will not allow this pine to be violated by a sacred weight,&#x27; I said. &#x27;Here the greatest part of the right is mine.&#x27; And I stand in the way at the entrance. Lycabas rages, boldest of all the number, who, driven from a Tuscan city, was paying exile as penalty for a dire murder. He, while I resist, broke my throat with a youthful fist, and would have thrown me, shaken off, into the sea, if I had not, though senseless, stuck, held by a rope. The impious crowd approves the deed. Then at last Bacchus (for it was Bacchus), as if sleep were loosed by the clamor, and the senses returned to his breast from the wine, says, &#x27;What are you doing? What is this noise? Tell me, sailors, by what means have I come here? Where are you preparing to carry me?&#x27; &#x27;Put away fear,&#x27; said Proreus, &#x27;and tell what harbors you wish to reach: you will stand in the land you seek.&#x27; &#x27;Turn your courses to Naxos,&#x27; says Liber. &#x27;That is my home, and it will be a hospitable land to you.&#x27;</span></p>
+      <p class="verse"><span class="num">638–691</span><span class="latin" lang="la">per mare fallaces perque omnia numina iurant
+sic fore meque iubent pictae dare vela carinae.
+dextera Naxos erat: dextra mihi lintea danti
+"quid facis, o demens? quis te furor," inquit "Acoete,"
+pro se quisque, "tenet? laevam pete!" maxima nutu
+pars mihi significat, pars quid velit ore susurro.
+obstipui "capiat" que "aliquis moderamina!" dixi
+meque ministerio scelerisque artisque removi.
+increpor a cunctis, totumque inmurmurat agmen;
+e quibus Aethalion "te scilicet omnis in uno
+nostra salus posita est!" ait et subit ipse meumque
+explet opus Naxoque petit diversa relicta.
+tum deus inludens, tamquam modo denique fraudem
+senserit, e puppi pontum prospectat adunca
+et flenti similis "non haec mihi litora, nautae,
+promisistis" ait, "non haec mihi terra rogata est!
+quo merui poenam facto? quae gloria vestra est,
+si puerum iuvenes, si multi fallitis unum?"
+iamdudum flebam: lacrimas manus inpia nostras
+ridet et inpellit properantibus aequora remis.
+per tibi nunc ipsum (nec enim praesentior illo
+est deus) adiuro, tam me tibi vera referre
+quam veri maiora fide: stetit aequore puppis
+haud aliter, quam si siccam navale teneret.
+illi admirantes remorum in verbere perstant
+velaque deducunt geminaque ope currere temptant:
+inpediunt hederae remos nexuque recurvo
+serpunt et gravidis distinguunt vela corymbis.
+ipse racemiferis frontem circumdatus uvis
+pampineis agitat velatam frondibus hastam;
+quem circa tigres simulacraque inania lyncum
+pictarumque iacent fera corpora pantherarum.
+exsiluere viri, sive hoc insania fecit
+sive timor, primusque Medon nigrescere toto
+corpore et expresso spinae curvamine flecti
+incipit. huic Lycabas "in quae miracula" dixit
+"verteris?" et lati rictus et panda loquenti
+naris erat, squamamque cutis durata trahebat.
+at Libys obstantis dum vult obvertere remos,
+in spatium resilire manus breve vidit et illas
+iam non esse manus, iam pinnas posse vocari.
+alter ad intortos cupiens dare bracchia funes
+bracchia non habuit truncoque repandus in undas
+corpore desiluit: falcata novissima cauda est,
+qualia dividuae sinuantur cornua lunae.
+undique dant saltus multaque adspergine rorant
+emerguntque iterum redeuntque sub aequora rursus
+inque chori ludunt speciem lascivaque iactant
+corpora et acceptum patulis mare naribus efflant.
+de modo viginti (tot enim ratis illa ferebat)
+restabam solus: pavidum gelidumque trementi
+corpore vixque meum firmat deus "excute" dicens
+"corde metum Diamque tene!" delatus in illam
+accessi sacris Baccheaque sacra frequento.&#x27;</span><span class="eng">"By the sea and by all the divinities they swear, deceivers, that it will be so, and bid me give sail to the painted ship. Naxos was on the right. As I set the sails to the right, &#x27;What are you doing, O madman? What frenzy holds you, Acoetes?&#x27; each said for himself. &#x27;Make for the left!&#x27; The greatest part signals it to me by nod, some tell me in a whisper what they want. I was stunned and said, &#x27;Let someone else take the helm!&#x27; and withdrew myself from the service of both crime and art. I am rebuked by all, and the whole company murmurs. Of these, Aethalion says, &#x27;It seems that all our safety is placed in you alone!&#x27; and takes my place himself and fills my work, and, leaving Naxos, seeks other directions. Then the god, mocking, as if only now at last he had perceived the fraud, looks out from the curved stern at the sea, and, like one weeping, says, &#x27;Not this shore, sailors, did you promise me. Not this land was asked by me. By what deed have I deserved punishment? What glory is yours, if you, young men, many, deceive one boy?&#x27; I had long been weeping. The impious band laughs at my tears and drives the waves with hurrying oars. By him now himself (for there is no more present god than he) I swear to you, that I tell you things as true as they are beyond belief: the ship stood in the sea no differently than if it were held dry in a dockyard. They, marveling, persist in the stroke of the oars, and draw down the sails, and try to run by a double effort. Ivy hinders the oars and creeps with curving twist and decorates the sails with heavy clusters. He himself, his brow circled with grape-bearing bunches, shakes a spear veiled in vine leaves. Around him lie tigers and empty images of lynxes and the wild bodies of painted panthers. The men leapt out, whether madness did this or fear. And first Medon begins to blacken over his whole body and to be bent by the pressed curve of his spine. To him Lycabas said, &#x27;Into what marvels are you changed?&#x27; and he had broad jaws and a flat nose as he spoke, and his hardened skin drew scale. And Libys, while he wants to turn the opposing oars, saw his hands shrink into a short space and that those were no longer hands, now could be called fins. Another, wishing to throw his arms to the twisted ropes, had no arms, and leapt, bent, with truncated body, into the waves: the last of him was a sickle tail, like the horns of the divided moon curve. On all sides they leap, and sprinkle with much spray, and emerge again and return beneath the waves, and play in the manner of a chorus, and toss their wanton bodies, and breathe out the sea they had taken in through wide nostrils. Of twenty, just now (for that ship carried so many) I alone remained, fearful and cold, with trembling body, and scarcely was I strengthened by the god, who said, &#x27;Shake fear from your heart and hold your course to Dia.&#x27; Brought to it, I approached the rites and I frequent the Bacchic rites."</span></p>
+      <p class="verse"><span class="num">692–733</span><span class="latin" lang="la">&#x27;Praebuimus longis&#x27; Pentheus &#x27;ambagibus aures,&#x27;
+inquit &#x27;ut ira mora vires absumere posset.
+praecipitem, famuli, rapite hunc cruciataque diris
+corpora tormentis Stygiae demittite nocti!&#x27;
+protinus abstractus solidis Tyrrhenus Acoetes
+clauditur in tectis; et dum crudelia iussae
+instrumenta necis ferrumque ignesque parantur,
+sponte sua patuisse fores lapsasque lacertis
+sponte sua fama est nullo solvente catenas.
+Perstat Echionides, nec iam iubet ire, sed ipse
+vadit, ubi electus facienda ad sacra Cithaeron
+cantibus et clara bacchantum voce sonabat.
+ut fremit acer equus, cum bellicus aere canoro
+signa dedit tubicen pugnaeque adsumit amorem,
+Penthea sic ictus longis ululatibus aether
+movit, et audito clamore recanduit ira.
+Monte fere medio est, cingentibus ultima silvis,
+purus ab arboribus, spectabilis undique, campus:
+hic oculis illum cernentem sacra profanis
+prima videt, prima est insano concita cursu,
+prima suum misso violavit Penthea thyrso
+mater et &#x27;o geminae&#x27; clamavit &#x27;adeste sorores!
+ille aper, in nostris errat qui maximus agris,
+ille mihi feriendus aper.&#x27; ruit omnis in unum
+turba furens; cunctae coeunt trepidumque sequuntur,
+iam trepidum, iam verba minus violenta loquentem,
+iam se damnantem, iam se peccasse fatentem.
+saucius ille tamen &#x27;fer opem, matertera&#x27; dixit
+&#x27;Autonoe! moveant animos Actaeonis umbrae!&#x27;
+illa, quis Actaeon, nescit dextramque precanti
+abstulit, Inoo lacerata est altera raptu.
+non habet infelix quae matri bracchia tendat,
+trunca sed ostendens dereptis vulnera membris
+&#x27;adspice, mater!&#x27; ait. visis ululavit Agaue
+collaque iactavit movitque per aera crinem
+avulsumque caput digitis conplexa cruentis
+clamat: &#x27;io comites, opus hoc victoria nostra est!&#x27;
+non citius frondes autumni frigore tactas
+iamque male haerentes alta rapit arbore ventus,
+quam sunt membra viri manibus direpta nefandis.
+talibus exemplis monitae nova sacra frequentant
+turaque dant sanctasque colunt Ismenides aras.</span><span class="eng">"We have lent our ears to long digressions," says Pentheus, "so that anger might be able to consume its strength by delay. Servants, seize him headlong, and send his body, tortured by dire torments, down to Stygian night!" At once Tyrrhenian Acoetes, dragged away, is shut in a solid building. And while the cruel instruments of the ordered death and the iron and fires are prepared, the doors, it is said, opened of their own accord, and the chains, of their own accord, slipped from his arms, with no one loosing them.<br><br>The son of Echion persists, and now does not order others to go, but goes himself where Cithaeron, chosen for the rites to be done, resounded with songs and the clear voice of the bacchants. As a spirited horse snorts when a warlike trumpeter has given the signals with sounding bronze and takes up love of battle, so the aether, struck by long howlings, moved Pentheus, and at the heard clamor his anger glowed again. About the middle of the mountain, with woods surrounding its edges, is a plain, clear of trees, visible from every side. Here, as he looks at the rites with profane eyes, his mother first sees him, first is driven by insane running, first violated her own Pentheus with a thrown thyrsus, and cried, &#x27;O twin sisters, be here! That boar, the greatest that wanders in our fields, that boar must be struck by me.&#x27; The whole raging crowd rushes on one. All come together and pursue the trembling man, now trembling, now speaking words less violent, now condemning himself, now confessing he had sinned. Yet, wounded, he said, &#x27;Bring help, aunt Autonoe! Let the shades of Actaeon move your minds!&#x27; She does not know who Actaeon is, and takes away the right hand of the one praying, and the other was torn off by Ino&#x27;s seizure. The unhappy man has no arms to stretch out to his mother, but, showing the mutilated wounds of his torn-off limbs, says, &#x27;Look, mother!&#x27; At the sight, Agave howled, and tossed her neck, and moved her hair through the air, and, embracing the torn head with bloody fingers, cries, &#x27;Io, companions, this work is our victory!&#x27; Not faster does wind snatch from a high tree leaves touched by autumn&#x27;s cold and now clinging ill, than the man&#x27;s limbs were torn apart by impious hands. Warned by such examples, the Ismenian women frequent the new rites, give incense, and honor the holy altars.</span></p>
+</main>
+</body>
+</html>
