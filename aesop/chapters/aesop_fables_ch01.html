@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aesop, Fables 1–10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --greek-bg: #f4f2ee; }
+* { box-sizing: border-box; }
+body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+h1 { font-size: 1.8rem; font-weight: 400; margin: 0 0 0.3rem; }
+h2 { font-size: 1.35rem; font-weight: 400; margin: 0 0 0.3rem; }
+.subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; margin: 0; }
+.note { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; text-align: center; max-width: 760px; margin: 0.6rem auto; }
+nav { text-align: center; margin: 1rem 0 0.2rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+nav a:hover { text-decoration: underline; }
+nav + .note { margin-top: 0.2rem; margin-bottom: 1.6rem; }
+a { color: var(--accent); }
+.fable { display: grid; grid-template-columns: 2.6rem 1fr; column-gap: 0.4rem; row-gap: 0.55rem; margin: 0 0 1.8rem; padding-bottom: 1.6rem; border-bottom: 1px solid var(--border); }
+.fable .num { grid-column: 1; grid-row: 1 / span 3; font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 600; color: var(--muted); font-size: 0.85em; padding-top: 0.5rem; text-align: right; }
+.fable .head { grid-column: 2; }
+.fable .ref { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.75rem; color: var(--muted); margin-left: 0.6rem; }
+.fable .greek { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.55; background: var(--greek-bg); padding: 0.6rem 1rem; border-radius: 6px; }
+.fable .eng { grid-column: 2; font-size: 1.3rem; line-height: 1.65; padding: 0 0.25rem; }
+.fable p { margin: 0 0 0.6rem; }
+.fable p.moral { font-style: italic; }
+.notes { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; }
+.notes h2 { font-family: 'Bellefair', Georgia, serif; color: var(--text); }
+nav.chs { margin: 1.5rem 0 2rem; }
+nav.chs a { display: inline-block; margin: 0.4rem 0.8rem; font-size: 1.3rem; }
+@media (max-width: 700px) { .fable { grid-template-columns: 2rem 1fr; } }
+.variant { grid-column: 2; border-left: 3px solid #b08d57; padding-left: 0.9rem; margin-top: 0.4rem; }
+.variant .vlabel { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #8a6a35; margin: 0 0 0.4rem; }
+.variant .greek { font-size: 0.9rem; margin-bottom: 0.5rem; }
+.variant .eng { font-size: 1.15rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Aesop — Fables, Book 1</h1>
+  <p class="subtitle">Literal translation from the Greek · Parallel edition · Fables 1–10</p>
+</header>
+<nav><a href="../index.html">Index</a><a href="aesop_fables_ch02.html">Next →</a></nav>
+<p class='note'>10 fables. Literal translation, adjusted in word endings and order for English flow. Greek text: Chambry edition (1925–26). Variant versions are marked VARIANT.</p>
+<main>
+<section class="fable" id="f1"><span class="num">1</span><div class="head"><h2>Goods and Evils</h2><span class="ref" lang="grc">Ἀγαθὰ καὶ κακά · Chambry 1 = Perry 274</span></div>
+<div class="greek" lang="grc">
+<p>Ὑπὸ τῶν κακῶν τὰ ἀγαθὰ ἐδιώχθη ὡς ἀσθενῆ ὄντα· εἰς οὐρανὸν δὲ ἀνῆλθεν. Τὰ δὲ ἀγαθὰ ἠρώτησαν τὸν Δία πῶς εἶναι μετ᾿ ἀνθρώπων. Ὁ δὲ εἶπεν ⟨μὴ⟩ μετ᾿ ἀλλήλων πάντα, ἓν δὲ καθ᾿ ἓν τοῖς ἀνθρώποις ἐπέρχεσθαι. Διὰ τοῦτο τὰ μὲν κακὰ συνεχῆ τοῖς ἀνθρώποις, ὡς πλησίον ὄντα, ἐπέρχεται, τὰ δὲ ἀγαθὰ βράδιον, ἐξ οὐρανοῦ κατιόντα.</p>
+<p>Ὅτι ἀγαθῶν μὲν οὐδεὶς ταχέως ἐπιτυγχάνει, ὑπὸ δὲ τῶν κακῶν ἕκαστος καθ᾿ ἑκάστην πλήττεται.</p>
+</div>
+<div class="eng">
+<p>The goods were driven out by the evils, since they were weak, and went up to heaven. And the goods asked Zeus how they should be among humans. He said they should not come all together with one another, but one by one upon humans. Because of this the evils come upon humans continually, since they are close by, while the goods come more slowly, descending from heaven.</p>
+<p class="moral">Because no one obtains goods quickly, whereas each person is struck by evils every day.</p>
+</div></section>
+<section class="fable" id="f2"><span class="num">2</span><div class="head"><h2>The Statue-Seller</h2><span class="ref" lang="grc">Ἀγαλματοπώλης · Chambry 2 = Perry 99</span></div>
+<div class="greek" lang="grc">
+<p>Ξύλινόν τις Ἑρμῆν κατασκευάσας καὶ προσενεγκὼν εἰς ἀγορὰν ἐπώλει· μηδενὸς δὲ ὠνητοῦ προσιόντος, ἐκκαλέσασθαί τινας βουλόμενος, ἐβόα ὡς ἀγαθοποιὸν δαίμονα καὶ κέρδους δωρητικὸν πιπράσκει. Τῶν δὲ παρατυχόντων τινὸς εἰπόντος πρὸς αὐτόν· «Ὦ οὗτος, καὶ τί τοῦτον τοιοῦτον ὄντα πωλεῖς, δέον τῶν παρ᾿ αὐτοῦ ὠφελειῶν ἀπολαύειν;» ἀπεκρίνατο ὅτι ἐγὼ μὲν ταχείας ὠφελείας τινὸς δέομαι, αὐτὸς δὲ βραδέως εἴωθε τὰ κέρδη περιποιεῖν.</p>
+<p>Πρὸς ἄνδρα αἰσχροκερδῆ μηδὲ θεῶν πεφροντικότα ὁ λόγος εὔκαιρος.</p>
+</div>
+<div class="eng">
+<p>A man who had made a wooden Hermes and brought it to the marketplace was selling it; and when no buyer approached, wishing to call some out, he shouted that he was selling a spirit that works good and is a giver of profit. When one of those who happened to be present said to him, “Hey you, why do you sell such a god as this, when you ought to be enjoying the benefits from him?” he answered that he himself needed some quick benefit, whereas the god is accustomed to procure his gains slowly.</p>
+<p class="moral">The tale is fitting for a man who loves shameful gain and has no care even for gods.</p>
+</div></section>
+<section class="fable" id="f3"><span class="num">3</span><div class="head"><h2>The Eagle and the Fox</h2><span class="ref" lang="grc">Ἀετὸς καὶ ἀλώπηξ · Chambry 3 = Perry 1</span></div>
+<div class="greek" lang="grc">
+<p>Ἀετὸς καὶ ἀλώπηξ φιλίαν πρὸς ἀλλήλους ποιησάμενοι πλησίον ἑαυτῶν οἰκεῖν διέγνωσαν, βεβαίωσιν φιλίας τὴν συνήθειαν ποιούμενοι. Καὶ δὴ ὁ μὲν ἀναβὰς ἐπί τι περίμηκες δένδρον ἐνεοττοποιήσατο· ἡ δὲ εἰσελθοῦσα εἰς τὸν ὑποκείμενον θάμνον ἔτεκεν. Ἐξελθούσης δὲ αὐτῆς ποτε ἐπὶ νομήν, ὁ ἀετός, ἀπορῶν τροφῆς, καταπτὰς εἰς τὸν θάμνον καὶ τὰ γενήματα ἀναρπάσας, μετὰ τῶν ἑαυτοῦ νεοττῶν κατεθοινήσατο. Ἡ δὲ ἀλώπηξ ἐπανελθοῦσα, ὡς ἔγνω τὸ πραχθέν, οὐ τοσοῦτον ἐπὶ τῷ τῶν νεοττῶν θανάτῳ ἐλυπήθη ὅσον ἐπὶ τῇ ἀμύνῃ· χερσαία γὰρ οὖσα πετεινὸν διώκειν ἠδυνάτει. Διόπερ πόρρωθεν στᾶσα, ὃ μόνον τοῖς ἀδυνάτοις καὶ ἀσθενέσιν ὑπολείπεται, τῷ ἐχθρῷ κατηρᾶτο. Συνέβη δ᾿ αὐτῷ τῆς εἰς τὴν φιλίαν ἀσεβείας οὐκ εἰς μακρὰν δίκην ὑποσχεῖν· θυόντων γάρ τινων αἶγα ἐπ᾿ ἀγροῦ, καταπτὰς ἀπὸ τοῦ βωμοῦ σπλάγχνον ἔμπυρον ἀνήνεγκεν· οὗ κομισθέντος ἐπὶ τὴν καλιάν, σφοδρὸς ἐμπεσὼν ἄνεμος ἐκ λεπτοῦ καὶ παλαιοῦ κάρφους λαμπρὰν φλόγα ἀνῆψε. Καὶ διὰ τοῦτο καταφλεχθέντες οἱ νεοττοί — καὶ γὰρ ἦσαν ἔτι ἀτελεῖς οἱ πτηνοί — ἐπὶ τὴν γῆν κατέπεσον. Καὶ ἡ ἀλώπηξ προσδραμοῦσα ἐν ὄψει τοῦ ἀετοῦ πάντας αὐτοὺς κατέφαγεν.</p>
+<p>Ὁ λόγος δηλοῖ ὅτι οἱ φιλίαν παρασπονδοῦντες, κἂν τὴν τῶν ἠδικημένων ἐκφύγωσι κόλασιν δι᾿ ἀσθένειαν, ἀλλ᾿ οὖν γε τὴν ἐκ θεοῦ τιμωρίαν οὐ διακρούονται.</p>
+</div>
+<div class="eng">
+<p>An eagle and a fox, having made friendship with one another, decided to live near each other, making their intimacy a confirmation of the friendship. So the one, going up into a very tall tree, built its nest; and the other, going into the thicket beneath, gave birth. Once, when she had gone out to pasture, the eagle, at a loss for food, swooped down into the thicket, snatched up the young, and feasted on them together with its own nestlings. When the fox came back and learned what had been done, she grieved not so much at the death of her young as at the lack of vengeance; for, being a creature of the land, she was unable to pursue a winged thing. Therefore, standing far off, she did the one thing left to the powerless and weak: she cursed her enemy. And it befell the eagle, not long after, to pay the penalty for its impiety against friendship. For when some people were sacrificing a goat in a field, it swooped down and carried off from the altar a burning piece of entrail; and when this was brought to the nest, a violent wind falling upon it kindled a bright flame from the thin, old twigs. And because of this the nestlings were burned up — for the winged ones were still unfledged — and fell to the ground. And the fox, running up, devoured them all in the sight of the eagle.</p>
+<p class="moral">The tale shows that those who break faith in friendship, even if through weakness they escape the punishment of those they have wronged, still do not ward off the vengeance that comes from god.</p>
+</div></section>
+<section class="fable" id="f4"><span class="num">4</span><div class="head"><h2>The Eagle and the Dung-Beetle</h2><span class="ref" lang="grc">Ἀετὸς καὶ κάνθαρος · Chambry 4 = Perry 3</span></div>
+<div class="greek" lang="grc">
+<p>Ἀετὸς λαγωὸν ἐδίωκεν. ὁ δὲ ἐν ἐρημίᾳ τῶν βοηθησόντων ὑπάρχων, ὃν μόνον ὁ καιρὸς παρέσχε, κάνθαρον ἰδών, τοῦτον ἱκέτευεν. ὁ δὲ παραθαρσύνας αὐτόν, ὡς ἐγγὺς ἐλθόντα τὸν ἀετὸν ἐθεάσατο, παρεκάλει μὴ ἀπάγειν αὐτοῦ τὸν ἱκέτην. κἀκεῖνος ὑπεριδὼν τὴν μικρότητα ἐν ὄψει τοῦ κανθάρου τὸν λαγωὸν κατεθοινήσατο. ὁ δὲ ἀπ᾿ ἐκείνου μνησικακῶν διετέλει παρατηρούμενος τοῦ ἀετοῦ τὰς καλιὰς καί, εἴ ποτε ἐκεῖνος ἔτικτε, μετάρσιος αἰρόμενος ἐκύλιε τὰ ὠὰ καὶ κατέασσε, μέχρις οὗ πανταχόθεν ἐλαυνόμενος ὁ ἀετὸς ἐπὶ τὸν Δία κατέφυγεν (ἔστι δὲ τοῦ θεοῦ ἱερὸς ὁ ὄρνις) καὶ αὐτοῦ ἐδεήθη τόπον αὐτῷ πρὸς νεοττοποιίαν ἀσφαλῆ παρασχεῖν. τοῦ δὲ Διὸς ἐν τοῖς ἑαυτοῦ κόλποις τίκτειν ἐπιτρέψαντος αὐτῷ, ὁ κάνθαρος τοῦτο ἑωρακώς, κόπρου σφαῖραν ποιήσας ἀνέπτη καὶ γενόμενος κατὰ τοὺς τοῦ Διὸς κόλπους ἐνταῦθα καθῆκεν. ὁ δὲ Ζεὺς ἀποσείσασθαι τὴν κόπρον βουλόμενος, ὡς διανέστη ἔλαθεν τὰ ὠὰ ἀπορρίψας. ἀπ᾿ ἐκείνου τέ φασι περὶ ὃν καιρὸν οἱ κάνθαροι γίνονται μὴ νεοττεύειν τοὺς ἀετούς.</p>
+<p>Ὁ λόγος διδάσκει μηδενὸς καταφρονεῖν, λογιζομένους ὅτι οὐδεὶς οὕτως ἐστὶν ἀδύνατος ὡς προπηλακισθεὶς μὴ δύνασθαί ποτε ἑαυτὸν ἐκδικῆσαι.</p>
+</div>
+<div class="eng">
+<p>An eagle was chasing a hare. The hare, being in a desolation of helpers, saw a dung-beetle, the only one the moment provided, and begged it for help. The beetle encouraged him, and when it saw the eagle coming near, it urged it not to carry off its suppliant. But the eagle, looking down on the beetle’s smallness, devoured the hare in the beetle’s sight. From then on the beetle, nursing the grievance, kept watching the eagle’s nests, and whenever the eagle laid, lifting itself aloft it would roll the eggs out and break them, until the eagle, driven from every side, fled to Zeus (for the bird is sacred to the god) and asked him to provide a safe place for it to nest. When Zeus allowed it to lay in his own lap, the beetle, having seen this, made a ball of dung, flew up, and, coming to Zeus’ lap, dropped it there. And Zeus, wanting to shake off the dung, stood up and unawares threw off the eggs. And they say that from that time, around the season when the beetles appear, the eagles do not nest.</p>
+<p class="moral">The tale teaches us to despise no one, reasoning that no one is so powerless that, when treated with contempt, he cannot some day avenge himself.</p>
+</div></section>
+<section class="fable" id="f5"><span class="num">5</span><div class="head"><h2>The Eagle, the Jackdaw and the Shepherd</h2><span class="ref" lang="grc">Ἀετὸς καὶ κολοιὸς καὶ ποιμήν · Chambry 5 = Perry 2</span></div>
+<div class="greek" lang="grc">
+<p>Ἀετὸς καταπτὰς ἀπό τινος ὑψηλῆς πέτρας ἄρνα ἥρπασε· κολοιὸς δὲ τοῦτο θεασάμενος διὰ ζῆλον τοῦτον μιμήσασθαι ἠθέλησε· καὶ δὴ καθεὶς ἑαυτὸν μετὰ πολλοῦ ῥοίζου ἐπὶ κριὸν ἠνέχθη. Ἐμπαρέντων δὲ αὐτοῦ τῶν ὀνύχων τοῖς μάλλοις, ἐξαρθῆναι μὴ δυνάμενος ἐπτερύσσετο ἕως ὁ ποιμήν, τὸ γεγονὸς αἰσθόμενος, προσδραμὼν συνέλαβεν αὐτὸν καὶ περικόψας αὐτοῦ τὰ ὀξυπτερά, ὡς ἑσπέρα κατέλαβε, τοῖς ἑαυτοῦ παισὶν ἐκόμισε. Τῶν δὲ πυνθανομένων τί εἴη τὸ ὄρνεον, ἔφη· «Ὡς μὲν ἐγὼ σαφῶς οἶδα, κολοιός, ὡς δὲ αὐτὸς βούλεται, ἀετός.»</p>
+<p>Οὕτως ἡ πρὸς τοὺς ὑπερέχοντας ἅμιλλα, πρὸς τῷ μηδὲν ἀνύειν, καὶ ἐπὶ συμφοραῖς προσκτᾶται γέλωτα.</p>
+</div>
+<div class="eng">
+<p>An eagle, swooping down from a high rock, snatched a lamb; and a jackdaw, seeing this, out of envy wanted to imitate it; so, letting itself down with a great rushing noise, it was borne onto a ram. When its claws got tangled in the fleece, being unable to lift itself out, it beat its wings until the shepherd, perceiving what had happened, ran up and seized it, and, clipping its pinion-feathers, as evening overtook him carried it to his own children. When they asked what sort of bird it was, he said, “As I know clearly, a jackdaw; but as it wishes itself, an eagle.”</p>
+<p class="moral">Thus rivalry with one’s betters, besides accomplishing nothing, also wins laughter on top of misfortune.</p>
+</div>
+<div class="variant"><p class="vlabel">Variant — [RECOVERED — Perseus, Chambry ed. (1925), Fab. 5 §2; absent from supplied text]</p><div class="greek" lang="grc"><p>Ὄνυξιν ἄρας ἀετὸς ἄρνα ἤγαγε τοῖς παισὶ δεῖπνον. Τοῦτο δὲ ζηλώσας ὡρμήθη καὶ δὴ καταπτὰς ἐπὶ ἄρνα ἐνεπάρη τοῖς μαλλοῖς. Οἱ δὲ παῖδες τοῦτον κρατήσαντες ᾔκιζον. Ὁ δὲ κολοιὸς ἔφη· Δίκαια πάσχω· τί γὰρ κολοιὸς ὢν ἀετὸν ἐμιμούμην;</p>
+<p>Ὅτι τὰ κατὰ σὲ καὶ πρὸς δύναμιν ποίει, τὰ ὑπὲρ σὲ δὲ μὴ ζηλοῦ.</p></div><div class="eng"><p>An eagle, lifting a lamb in its talons, brought it to its children as a meal. [The jackdaw], envying this, set out, and swooping down upon a lamb, was caught fast in the fleece. The children, seizing it, maltreated it. And the jackdaw said, “I suffer justly; for why, being a jackdaw, was I imitating an eagle?”</p>
+<p class="moral">Because: do what is in line with yourself and according to your power, and do not envy what is above you.</p></div></div></section>
+<section class="fable" id="f6"><span class="num">6</span><div class="head"><h2>The Plucked Eagle and the Fox</h2><span class="ref" lang="grc">Ἀετὸς τὰ πτερὰ τιλθεὶς καὶ ἀλώπηξ · Chambry 6 = Perry 275</span></div>
+<div class="greek" lang="grc">
+<p>Ποτὲ ἀετὸς ἑάλω ὑπ᾿ ἀνθρώπου. Τούτου δὲ τὰ πτερὰ ὁ ἄνθρωπος κόψας ἀφῆκε μετὰ τῶν ὀρνίθων ἐν οἴκῳ εἶναι. Ὁ δὲ ἦν κατηφὴς καὶ οὐδὲν ἤσθιεν ἐκ τῆς λύπης· ὅμοιος δὲ ἦν βασιλεῖ δεσμώτῃ. Ἕτερος δέ τις τοῦτον ὠνησάμενος καὶ τὰ πτερὰ ἀνασπάσας καὶ μύρῳ χρίσας ἐποίησε πτερῶσαι. Ὁ δὲ πετασθεὶς καὶ τοῖς ὄνυξι λαγωὸν ἁρπάσας ἤνεγκεν αὐτῷ δῶρον. Ἀλώπηξ δὲ ἰδοῦσα εἶπεν· «Μὴ τούτῳ δίδου, ἀλλὰ τῷ πρώτῳ, ὅτι ὁ μὲν φύσει ἀγαθός ἐστιν· ἐκεῖνον δὲ μᾶλλον ἐξευμενίζου, μή πως πάλιν λαβών σε τῶν πτερῶν ἐρημώσῃ.»</p>
+<p>Ὅτι δεῖ χρηστὰς ἀμοιβὰς τοῖς εὐεργέταις παρέχειν, τοὺς πονηροὺς δὲ φρονίμως τροποῦσθαι.</p>
+</div>
+<div class="eng">
+<p>Once an eagle was caught by a man. The man cut its wings and let it be in the house among the fowls. It was downcast and ate nothing out of grief; and it was like a king in bonds. But another man bought it, pulled out the clipped feathers, anointed it with ointment, and made it grow wings. It flew off, and, seizing a hare in its talons, brought it to him as a gift. A fox, seeing this, said, “Do not give to this one, but to the first, because this one is good by nature; appease that other rather, lest he take you again and strip you of your wings.”</p>
+<p class="moral">Because one ought to offer good returns to benefactors, and to turn aside the wicked with prudence.</p>
+</div>
+<div class="variant"><p class="vlabel">Variant — First-edition version (verse)</p><div class="greek" lang="grc"><p>Ἀετὸς τὰ πτερὰ τιλθεὶς καὶ ἀλώπηξ.</p>
+<p>Ἀετός ποτε ἑάλω ὑπ᾿ ἀνθρώπου, ὅστις τὰ πτερὰ αὐτοῦ εὐθέως τίλας εἴασεν αὐτὸν ἐν οἴκῳ σὺν ὀρνίθοις. Ὁ δὲ κατηφὴς ἐκ τῆς λύπης ὑπῆρχεν. Ἕτερος δέ τις τοῦτον ἐξαγοράσας ἀνεπτέρωσε τὸν ἀετὸν αὐτίκα. Ὁ δὲ πετασθεὶς καὶ λαγωὸν ἁρπάσας, ἤνεγκεν εὐθὺς δῶρον τῷ εὐεργέτῃ. Τοῦτο ἀλώπηξ κατιδοῦσα ἐβόα· Μὴ τοῦτον σὺ ξένιζε, ἀλλὰ τὸν πρῶτον, μήπως ὁ αὐτός σε πάλιν κυνηγήσας αὖθις τὰ πτερὰ τὰ σὰ κατερημώσῃ.</p>
+<p>Ὁ μῦθος δηλοῖ ὅτι δεῖ χρηστὰς ἀμοιβὰς τοῖς εὐεργέταις παρέχειν, τοὺς δὲ κακοὺς ἐκφεύγειν.</p></div><div class="eng"><p>The Eagle plucked of its feathers, and the Fox.</p>
+<p class="moral">An eagle was once caught by a man, who at once plucked its feathers and left it in the house with the fowls. It was downcast from grief. But another man, having bought it out, straightway gave the eagle wings again. And it, flown off and having seized a hare, brought it at once as a gift to its benefactor. A fox, catching sight of this, cried out: “Do not entertain this one, but the first, lest the same man hunt you again and once more strip your wings bare.”</p>
+<p class="moral">The tale shows that one must give good returns to benefactors, but flee the bad.</p></div></div></section>
+<section class="fable" id="f7"><span class="num">7</span><div class="head"><h2>The Eagle Shot by an Arrow</h2><span class="ref" lang="grc">Ἀετὸς τοξευθείς · Chambry 7 = Perry 276</span></div>
+<div class="greek" lang="grc">
+<p>Ὑπεράνωθεν πέτρας ἀετὸς ἐκαθέζετο λαγωοὺς θηρεῦσαι ζητῶν. Τοῦτον δέ τις ἔβαλε τοξεύσας, καὶ τὸ μὲν βέλος ἔσω εἰσῆλθεν· ἡ δὲ γλυφὶς σὺν τοῖς πτεροῖς πρὸ τῶν ὀφθαλμῶν εἱστήκει. Ὁ δὲ ἰδὼν ἔφη· «Καὶ τοῦτό μοι ἑτέρα λύπη, τὸ τοῖς ἐμοῖς πτεροῖς ἀποθνῄσκειν.»</p>
+<p>Ὅτι τὸ κέντρον τῆς λύπης δεινότερόν ἐστιν, ὅταν τις ἐκ τῶν οἰκείων κινδυνεύσῃ.</p>
+</div>
+<div class="eng">
+<p>An eagle sat on top of a rock, seeking to hunt hares. Someone shot at it with a bow and struck it, and the shaft went deep inside; but the notch with its feathers stood before its eyes. Seeing it, it said, “And this is a further grief for me, to die by my own feathers.”</p>
+<p class="moral">Because the sting of grief is more terrible when one is endangered by what is one’s own.</p>
+</div>
+<div class="variant"><p class="vlabel">Variant — [RECOVERED — Perseus, Chambry ed. (1925), Fab. 7 §2; absent from supplied text]</p><div class="greek" lang="grc"><p>Ἀετὸς εἰς ὕψος ἐκάθητο θηρεῦσαι λαγωούς. Τοῦτον τοξότης ἰδὼν ἔβαλεν εὐστοχήσας. Στραφεὶς δέ, ἰδὼν τὴν γλυφίδα τῶν πτερῶν ἐξ αὐτοῦ οὖσαν, ἔφη· Οὐ τοσοῦτον τὸν πέμψαντά σε μέμφομαι ὅσον τὰ ἐξ ἐμοῦ φυέντα πτερά.</p>
+<p>Ὅτι τοῦτον κρεῖσσον λύπη καθέστηκεν, ὅταν τις ὑπὸ τῶν ἰδίων συγγενῶν πάθος κακὸν ⟨πάσχῃ⟩ ὅσον τῶν ἀλλοτρίων καὶ ξένων.</p></div><div class="eng"><p>An eagle sat on high to hunt hares. An archer, seeing him, shot and hit the mark. Turning and seeing the notch, with its feathers, that was from himself, he said, “I do not blame so much the one who sent you as the feathers grown from myself.”</p>
+<p class="moral">Because grief proves stronger when one suffers evil from his own kin than from strangers and foreigners. [Moral corrupt in the source: the Greek wording is garbled and a verb ⟨πάσχῃ⟩ is supplied; rendering tentative.]</p></div></div></section>
+<section class="fable" id="f8"><span class="num">8</span><div class="head"><h2>The Nightingale and the Hawk</h2><span class="ref" lang="grc">Ἀηδὼν καὶ ἱέραξ · Chambry 8 = Perry 4</span></div>
+<div class="greek" lang="grc">
+<p>Ἀηδὼν ἐπί τινος ὑψηλῆς δρυὸς καθημένη κατὰ τὸ σύνηθες ᾖδεν. Ἱέραξ δὲ αὐτὴν θεασάμενος, ὡς ἠπόρει τροφῆς, ἐπιπτὰς συνέλαβεν. Ἡ δὲ μέλλουσα ἀναιρεῖσθαι ἐδέετο αὐτοῦ μεθεῖναι αὐτήν, λέγουσα ὡς οὐχ ἱκανή ἐστιν ἱέρακος αὐτὴ γαστέρα πληρῶσαι· δεῖ δὲ αὐτόν, εἰ τροφῆς ἀπορεῖ, ἐπὶ τὰ μείζονα τῶν ὀρνέων τρέπεσθαι. Καὶ ὃς ὑποτυχὼν εἶπεν· «Ἀλλ᾿ ἔγωγε ἀπόπληκτος ἂν εἴην, εἰ τὴν ἐν χερσὶν ἑτοίμην βορὰν παρεὶς τὰ μηδέπω φαινόμενα διώκοιμι.»</p>
+<p>Οὕτως καὶ τῶν ἀνθρώπων ἀλόγιστοί εἰσιν οἳ δι᾿ ἐλπίδα μειζόνων [πραγμάτων] τὰ ἐν χερσὶν ὄντα προΐενται.</p>
+</div>
+<div class="eng">
+<p>A nightingale, sitting on a high oak, was singing as usual. A hawk, seeing her, since it was at a loss for food, swooped and seized her. About to be killed, she begged it to let her go, saying that she was not enough to fill a hawk’s belly; it should, if it lacked food, turn to the larger birds. And the hawk, answering, said, “But I would be out of my wits if, letting go the food ready in my hands, I should chase what is not yet even in sight.”</p>
+<p class="moral">So also among humans, those are unreasoning who, through hope of greater things, let go what is in their hands.</p>
+</div></section>
+<section class="fable" id="f9"><span class="num">9</span><div class="head"><h2>The Nightingale and the Swallow</h2><span class="ref" lang="grc">Ἀηδὼν καὶ χελιδών · Chambry 9 = Perry 277</span></div>
+<div class="greek" lang="grc">
+<p>Ἀηδόνι συνεβούλευε χελιδὼν τοῖς ἀνθρώποις εἶναι ὁμόροφον καὶ σύνοικον ὡς αὐτή. Ἡ δὲ εἶπεν· «Οὐ θέλω τὴν λύπην τῶν παλαιῶν μου συμφορῶν μεμνῆσθαι, καὶ διὰ τοῦτο τὰς ἐρήμους οἰκῶ.»</p>
+<p>Ὅτι τὸν λυπηθέντα ἔκ τινος τύχης καὶ τὸν τόπον φεύγειν ἐθέλειν ἔνθα ἡ λύπη συνέβη.</p>
+</div>
+<div class="eng">
+<p>A swallow advised a nightingale to be under the same roof with humans and to dwell with them, as she herself did. But she said, “I do not wish to remember the grief of my old misfortunes, and for this reason I dwell in the deserted places.”</p>
+<p class="moral">That one who has been grieved by some turn of fortune also wishes to flee the place where the grief occurred.</p>
+</div>
+<div class="variant"><p class="vlabel">Variant — First-edition version (verse)</p><div class="greek" lang="grc"><p>Ἀηδὼν καὶ χελιδών.</p>
+<p>Χελιδὼν δέ τις ὠμίλει ἀηδόνι ἵν᾿ ὁμόροφος ταύτῃ γε συνυπάρχῃ. Ἡ δὲ πρὸς αὐτὴν δακρύουσα ἐβόα· Οὐ δυνήσομαι ἐγὼ τοῦτο ποιῆσαι· τῶν γὰρ προγόνων τὴν λύμην ἀναφέρω. Διὰ γὰρ τοῦτο τὰς ἐρήμους οἰκήσω.</p>
+<p>Ὅτι, ἐὰν λυπηθῇ τις ἔκ τινος τύχης, καὶ τὸν τόπον ἐκφεύγει οὗ ἐλυπήθη.</p></div><div class="eng"><p>The Nightingale and the Swallow.</p>
+<p class="moral">A swallow conversed with a nightingale so that she might live under the same roof with her. But she, weeping, cried out to her: “I shall not be able to do this; for I bear the ruin of my forebears. For because of this I shall dwell in the deserted places.”</p>
+<p class="moral">That if someone is grieved by some turn of fortune, he flees also the place where he was grieved.</p></div></div></section>
+<section class="fable" id="f10"><span class="num">10</span><div class="head"><h2>The Athenian Debtor</h2><span class="ref" lang="grc">Ἀθηναῖος χρεωφειλέτης · Chambry 10 = Perry 5</span></div>
+<div class="greek" lang="grc">
+<p>Ἀθήνησι χρεωφειλέτης ἀνὴρ ἀπαιτούμενος ὑπὸ τοῦ δανειστοῦ τὸ χρέος τὸ μὲν πρῶτον παρεκάλει ἀναβολὴν αὐτῷ δοῦναι, ἀπορεῖν φάσκων. Ὡς δὲ οὐκ ἔπειθε, προσαγαγὼν ὗν ἣν εἶχε μόνην, παρόντος αὐτοῦ ἐπώλει. Ὠνητοῦ δὲ προσελθόντος καὶ διερωτῶντος εἰ τοκὰς ἡ ὗς εἴη, ἐκεῖνος ἔφη μὴ μόνον αὐτὴν τίκτειν, ἀλλὰ καὶ παραδόξως· τοῖς μὲν γὰρ μυστηρίοις θήλεα ἀποκύειν, τοῖς δὲ Παναθηναίοις ἄρσενα. Τοῦ δὲ ἐκπλαγέντος πρὸς τὸν λόγον, ὁ δανειστὴς εἶπεν· «Ἀλλὰ μὴ θαύμαζε· αὕτη γάρ σοι καὶ Διονυσίοις ἐρίφους τέξεται.»</p>
+<p>Ὁ λόγος δηλοῖ ὅτι πολλοὶ διὰ τὸ ἴδιον κέρδος οὐκ ὀκνοῦσιν οὐδὲ τοῖς ἀδυνάτοις ψευδομαρτυρεῖν.</p>
+</div>
+<div class="eng">
+<p>In Athens a man who was a debtor, being pressed by his creditor for the debt, at first begged him to grant a postponement, saying he was without means. When he did not persuade him, bringing forward a sow, the only one he had, he began to sell it in the creditor’s presence. A buyer came up and asked whether the sow was a breeder; the man said that she not only bore, but bore marvellously: at the Mysteries she brought forth females, and at the Panathenaea males. When the buyer was astonished at the account, the creditor said, “Do not be amazed; for at the Dionysia she will bear you kids as well.”</p>
+<p class="moral">The tale shows that many, for their own profit, do not hesitate to bear false witness even to impossibilities.</p>
+</div></section>
+</main>
+<section class="notes"><h2>Chapter notes</h2>
+<p><b>Range:</b> Chambry 1–10. Fable number is the standard count; no gaps in 1–10.</p>
+<p><b>Corrections to the supplied Greek:</b> 3 ἑαυτῶυ → ἑαυτῶν, βεβάωσιν → βεβαίωσιν, ποιούμευοι → ποιούμενοι; 4 τοῦτου → τοῦτο; 5 καταπὰς → καταπτάς; 7 ἰσω → ἔσω; 8 Οὕτος → Οὕτως; 9 λυπηθένθα → λυπηθέντα. Colons normalized to the Greek raised stop (·). RECOVERED: none.</p>
+<p><b>Cross-check (main texts, Perseus Digital Library, Chambry 1925 text):</b> every main text in this book was compared with Perseus. Matches apart from typos, with these points: 3 βεβαίωσιν and 5 ἐμπαρέντων/μάλλοις are the edition’s readings; 8 the bracket [πραγμάτων] is Chambry’s and is now restored; 9 Perseus lacks the μου after παλαιῶν (“my old misfortunes”) that the supplied text has, kept as supplied; 1 ⟨μὴ⟩ confirmed. Perseus carries further versions of 3 (two), 4 (one), 8 (two), 9 and 10 not in the supplied file; per instruction these are not translated, except 5 and 7 (recovered earlier, marked [RECOVERED]).</p>
+<p><b>Variants:</b> 5 and 7 (recovered, see above), 6 and 9 each have a first-edition verse version, given after the main text and marked VARIANT (verse lineation flattened to prose).</p>
+<p><b>Tentative:</b> 1: ⟨μὴ⟩ is Chambry's editorial insertion. 2: δαίμων “spirit” (from δαίω, to apportion). 4: ἐν ἐρημίᾳ τῶν βοηθησόντων “in desolation of helpers”. 5: ἐμπαρέντων is the edition’s reading (sense “entangled”); μάλλοις “fleece” (μαλλοῖς in the variant). 7: γλυφίς “notch”. 10: τοκάς “breeder”.</p></section>
+<nav><a href="../index.html">Index</a><a href="aesop_fables_ch02.html">Next →</a></nav>
+</body>
+</html>
