@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Iliad 24 — Parallel Greek / English</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --greek-bg: #f4f2ee; }
+* { box-sizing: border-box; }
+body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+h1 { font-size: 1.8rem; font-weight: 400; margin: 0 0 0.3rem; }
+h2 { font-weight: 400; font-size: 1.4rem; margin-top: 2.5rem; }
+.subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; margin: 0; }
+.note { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; text-align: center; max-width: 760px; margin: 0.6rem auto; }
+nav { text-align: center; margin: 1rem 0 0.2rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+nav a:hover { text-decoration: underline; }
+nav + .note { margin-top: 0.2rem; margin-bottom: 1.6rem; }
+a { color: var(--accent); }
+.verse { display: grid; grid-template-columns: 2.6rem 1fr; column-gap: 0.4rem; row-gap: 0.55rem; margin: 0 0 1.3rem; padding-bottom: 1.3rem; border-bottom: 1px solid var(--border); }
+.verse br { display: none; }
+.verse .num { grid-column: 1; grid-row: 1 / span 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 600; color: var(--muted); font-size: 0.85em; padding-top: 0.7rem; text-align: right; }
+.verse .greek { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.55; background: var(--greek-bg); padding: 0.6rem 1rem; border-radius: 6px; }
+.verse .eng { grid-column: 2; font-size: 1.3rem; line-height: 1.65; color: var(--text); padding: 0 0.25rem; }
+.verse.recovered .greek { border-left: 3px solid #6b2d2d; }
+.notes { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.95rem; line-height: 1.6; }
+.notes li { margin-bottom: 0.4rem; }
+@media (max-width: 700px) { .verse { grid-template-columns: 2rem 1fr; } }
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%236b2d2d'/%3E%3Ctext%20x='32'%20y='46'%20font-size='40'%20font-family='Georgia,serif'%20text-anchor='middle'%20fill='%23f4ecd8'%3E%E1%BC%B8%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header>
+  <h1>Homer — Iliad, Book 24</h1>
+  <p class="subtitle">Literal translation from the Greek · Parallel edition</p>
+</header>
+<nav><a href="iliad_ch23.html">← Previous</a><a href="../index.html">Index</a></nav>
+<p class='note'>804 lines.</p>
+<p class='note'>Literal translation, adjusted in word endings and order for English flow. Greek text: Eulogikon (Monro and Allen text), reconciled against the Perseus Digital Library edition.</p>
+<main>
+      <p class="verse"><span class="num">1</span><span class="greek" lang="grc">Λῦτο δʼ ἀγών, λαοὶ δὲ θοὰς ἐπὶ νῆας ἕκαστοι</span><br><span class="eng">The assembly broke up, and the people each to their swift ships</span></p>
+      <p class="verse"><span class="num">2</span><span class="greek" lang="grc">ἐσκίδναντʼ ἰέναι. τοὶ μὲν δόρποιο μέδοντο</span><br><span class="eng">scattered to go. They turned to supper</span></p>
+      <p class="verse"><span class="num">3</span><span class="greek" lang="grc">ὕπνου τε γλυκεροῦ ταρπήμεναι· αὐτὰρ Ἀχιλλεὺς</span><br><span class="eng">and to take their fill of sweet sleep; but Achilles</span></p>
+      <p class="verse"><span class="num">4</span><span class="greek" lang="grc">κλαῖε φίλου ἑτάρου μεμνημένος, οὐδέ μιν ὕπνος</span><br><span class="eng">wept, remembering his dear comrade, nor did sleep,</span></p>
+      <p class="verse"><span class="num">5</span><span class="greek" lang="grc">ᾕρει πανδαμάτωρ, ἀλλʼ ἐστρέφετʼ ἔνθα καὶ ἔνθα</span><br><span class="eng">all-subduing, seize him, but he turned this way and that,</span></p>
+      <p class="verse"><span class="num">6</span><span class="greek" lang="grc">Πατρόκλου ποθέων ἀνδροτῆτά τε καὶ μένος ἠΰ,</span><br><span class="eng">longing for Patroclus&#x27; manhood and good strength,</span></p>
+      <p class="verse"><span class="num">7</span><span class="greek" lang="grc">ἠδʼ ὁπόσα τολύπευσε σὺν αὐτῷ καὶ πάθεν ἄλγεα</span><br><span class="eng">and for all he had carried through with him and the pains he had suffered,</span></p>
+      <p class="verse"><span class="num">8</span><span class="greek" lang="grc">ἀνδρῶν τε πτολέμους ἀλεγεινά τε κύματα πείρων·</span><br><span class="eng">passing through the wars of men and the grievous waves;</span></p>
+      <p class="verse"><span class="num">9</span><span class="greek" lang="grc">τῶν μιμνησκόμενος θαλερὸν κατὰ δάκρυον εἶβεν,</span><br><span class="eng">remembering these he shed warm tears,</span></p>
+      <p class="verse"><span class="num">10</span><span class="greek" lang="grc">ἄλλοτʼ ἐπὶ πλευρὰς κατακείμενος, ἄλλοτε δʼ αὖτε</span><br><span class="eng">at times lying on his sides, at times</span></p>
+      <p class="verse"><span class="num">11</span><span class="greek" lang="grc">ὕπτιος, ἄλλοτε δὲ πρηνής· τοτὲ δʼ ὀρθὸς ἀναστὰς</span><br><span class="eng">on his back, at times on his face; then rising upright</span></p>
+      <p class="verse"><span class="num">12</span><span class="greek" lang="grc">δινεύεσκʼ ἀλύων παρὰ θῖνʼ ἁλός· οὐδέ μιν ἠὼς</span><br><span class="eng">he wandered distraught along the shore of the sea; nor did the dawn</span></p>
+      <p class="verse"><span class="num">13</span><span class="greek" lang="grc">φαινομένη λήθεσκεν ὑπεὶρ ἅλα τʼ ἠιόνας τε.</span><br><span class="eng">appearing over the sea and the beaches escape him.</span></p>
+      <p class="verse"><span class="num">14</span><span class="greek" lang="grc">ἀλλʼ ὅ γʼ ἐπεὶ ζεύξειεν ὑφʼ ἅρμασιν ὠκέας ἵππους,</span><br><span class="eng">But when he had yoked swift horses under the chariot,</span></p>
+      <p class="verse"><span class="num">15</span><span class="greek" lang="grc">Ἕκτορα δʼ ἕλκεσθαι δησάσκετο δίφρου ὄπισθεν,</span><br><span class="eng">he would bind Hector to be dragged behind the car,</span></p>
+      <p class="verse"><span class="num">16</span><span class="greek" lang="grc">τρὶς δʼ ἐρύσας περὶ σῆμα Μενοιτιάδαο θανόντος</span><br><span class="eng">and having dragged him three times round the tomb of dead Menoetius&#x27; son</span></p>
+      <p class="verse"><span class="num">17</span><span class="greek" lang="grc">αὖτις ἐνὶ κλισίῃ παυέσκετο, τὸν δέ τʼ ἔασκεν</span><br><span class="eng">he would rest again in his hut, and leave him</span></p>
+      <p class="verse"><span class="num">18</span><span class="greek" lang="grc">ἐν κόνι ἐκτανύσας προπρηνέα· τοῖο δʼ Ἀπόλλων</span><br><span class="eng">stretched in the dust, face downward; but Apollo</span></p>
+      <p class="verse"><span class="num">19</span><span class="greek" lang="grc">πᾶσαν ἀεικείην ἄπεχε χροῒ φῶτʼ ἐλεαίρων</span><br><span class="eng">kept every disfigurement from his skin, pitying the man</span></p>
+      <p class="verse"><span class="num">20</span><span class="greek" lang="grc">καὶ τεθνηότα περ· περὶ δʼ αἰγίδι πάντα κάλυπτε</span><br><span class="eng">even though dead; and covered him all about with the golden</span></p>
+      <p class="verse"><span class="num">21</span><span class="greek" lang="grc">χρυσείῃ, ἵνα μή μιν ἀποδρύφοι ἑλκυστάζων.</span><br><span class="eng">aegis, that he might not be torn as he was dragged.</span></p>
+      <p class="verse"><span class="num">22</span><span class="greek" lang="grc">Ὣς ὃ μὲν Ἕκτορα δῖον ἀείκιζεν μενεαίνων·</span><br><span class="eng">So he, raging, dishonored godlike Hector;</span></p>
+      <p class="verse"><span class="num">23</span><span class="greek" lang="grc">τὸν δʼ ἐλεαίρεσκον μάκαρες θεοὶ εἰσορόωντες,</span><br><span class="eng">and the blessed gods, looking on, pitied him,</span></p>
+      <p class="verse"><span class="num">24</span><span class="greek" lang="grc">κλέψαι δʼ ὀτρύνεσκον ἐΰσκοπον Ἀργεϊφόντην.</span><br><span class="eng">and urged the keen-sighted Argus-slayer to steal him away.</span></p>
+      <p class="verse"><span class="num">25</span><span class="greek" lang="grc">ἔνθʼ ἄλλοις μὲν πᾶσιν ἑήνδανεν, οὐδέ ποθʼ Ἥρῃ</span><br><span class="eng">Then it pleased all the others, but never Hera</span></p>
+      <p class="verse"><span class="num">26</span><span class="greek" lang="grc">οὐδὲ Ποσειδάωνʼ οὐδὲ γλαυκώπιδι κούρῃ,</span><br><span class="eng">nor Poseidon nor the bright-eyed maiden,</span></p>
+      <p class="verse"><span class="num">27</span><span class="greek" lang="grc">ἀλλʼ ἔχον ὥς σφιν πρῶτον ἀπήχθετο Ἴλιος ἱρὴ</span><br><span class="eng">but they held fast, as when Holy Ilios first became hateful to them,</span></p>
+      <p class="verse"><span class="num">28</span><span class="greek" lang="grc">καὶ Πρίαμος καὶ λαὸς Ἀλεξάνδρου ἕνεκʼ ἄτης,</span><br><span class="eng">and Priam and his people, because of Alexander&#x27;s infatuation,</span></p>
+      <p class="verse"><span class="num">29</span><span class="greek" lang="grc">ὃς νείκεσσε θεὰς ὅτε οἱ μέσσαυλον ἵκοντο,</span><br><span class="eng">who insulted the goddesses when they came to his farmyard,</span></p>
+      <p class="verse"><span class="num">30</span><span class="greek" lang="grc">τὴν δʼ ᾔνησʼ ἥ οἱ πόρε μαχλοσύνην ἀλεγεινήν.</span><br><span class="eng">and praised her who gave him ruinous lewdness.</span></p>
+      <p class="verse"><span class="num">31</span><span class="greek" lang="grc">ἀλλʼ ὅτε δή ῥʼ ἐκ τοῖο δυωδεκάτη γένετʼ ἠώς,</span><br><span class="eng">But when the twelfth dawn came after that,</span></p>
+      <p class="verse"><span class="num">32</span><span class="greek" lang="grc">καὶ τότʼ ἄρʼ ἀθανάτοισι μετηύδα Φοῖβος Ἀπόλλων·</span><br><span class="eng">then Phoebus Apollo spoke among the immortals:</span></p>
+      <p class="verse"><span class="num">33</span><span class="greek" lang="grc">σχέτλιοί ἐστε θεοί, δηλήμονες· οὔ νύ ποθʼ ὑμῖν</span><br><span class="eng">You are cruel, gods, and harmful; did Hector</span></p>
+      <p class="verse"><span class="num">34</span><span class="greek" lang="grc">Ἕκτωρ μηρίʼ ἔκηε βοῶν αἰγῶν τε τελείων;</span><br><span class="eng">never burn for you thighs of oxen and full-grown goats?</span></p>
+      <p class="verse"><span class="num">35</span><span class="greek" lang="grc">τὸν νῦν οὐκ ἔτλητε νέκυν περ ἐόντα σαῶσαι</span><br><span class="eng">Him now you did not dare to save, though a corpse,</span></p>
+      <p class="verse"><span class="num">36</span><span class="greek" lang="grc">ᾗ τʼ ἀλόχῳ ἰδέειν καὶ μητέρι καὶ τέκεϊ ᾧ</span><br><span class="eng">for his wife to see, and his mother and his child</span></p>
+      <p class="verse"><span class="num">37</span><span class="greek" lang="grc">καὶ πατέρι Πριάμῳ λαοῖσί τε, τοί κέ μιν ὦκα</span><br><span class="eng">and his father Priam and his people, who would quickly</span></p>
+      <p class="verse"><span class="num">38</span><span class="greek" lang="grc">ἐν πυρὶ κήαιεν καὶ ἐπὶ κτέρεα κτερίσαιεν.</span><br><span class="eng">burn him on the fire and give him funeral rites.</span></p>
+      <p class="verse"><span class="num">39</span><span class="greek" lang="grc">ἀλλʼ ὀλοῷ Ἀχιλῆι θεοὶ βούλεσθʼ ἐπαρήγειν,</span><br><span class="eng">But to deadly Achilles, gods, you wish to give help,</span></p>
+      <p class="verse"><span class="num">40</span><span class="greek" lang="grc">ᾧ οὔτʼ ἂρ φρένες εἰσὶν ἐναίσιμοι οὔτε νόημα</span><br><span class="eng">in whom there are no fitting wits, nor a thought</span></p>
+      <p class="verse"><span class="num">41</span><span class="greek" lang="grc">γναμπτὸν ἐνὶ στήθεσσι, λέων δʼ ὣς ἄγρια οἶδεν,</span><br><span class="eng">that bends in his breast, but like a lion he knows savage things,</span></p>
+      <p class="verse"><span class="num">42</span><span class="greek" lang="grc">ὅς τʼ ἐπεὶ ἂρ μεγάλῃ τε βίῃ καὶ ἀγήνορι θυμῷ</span><br><span class="eng">which, when it has yielded to its great strength and proud spirit,</span></p>
+      <p class="verse"><span class="num">43</span><span class="greek" lang="grc">εἴξας εἶσʼ ἐπὶ μῆλα βροτῶν ἵνα δαῖτα λάβῃσιν·</span><br><span class="eng">goes among the flocks of men to take a meal;</span></p>
+      <p class="verse"><span class="num">44</span><span class="greek" lang="grc">ὣς Ἀχιλεὺς ἔλεον μὲν ἀπώλεσεν, οὐδέ οἱ αἰδὼς</span><br><span class="eng">so Achilles has destroyed pity, nor has he shame,</span></p>
+      <p class="verse"><span class="num">45</span><span class="greek" lang="grc">γίγνεται, ἥ τʼ ἄνδρας μέγα σίνεται ἠδʼ ὀνίνησι.</span><br><span class="eng">which greatly harms men and benefits them.</span></p>
+      <p class="verse"><span class="num">46</span><span class="greek" lang="grc">μέλλει μέν πού τις καὶ φίλτερον ἄλλον ὀλέσσαι</span><br><span class="eng">Some man may well lose another dearer,</span></p>
+      <p class="verse"><span class="num">47</span><span class="greek" lang="grc">ἠὲ κασίγνητον ὁμογάστριον ἠὲ καὶ υἱόν·</span><br><span class="eng">either a brother of the same womb, or a son;</span></p>
+      <p class="verse"><span class="num">48</span><span class="greek" lang="grc">ἀλλʼ ἤτοι κλαύσας καὶ ὀδυράμενος μεθέηκε·</span><br><span class="eng">yet having wept and mourned he lets it go;</span></p>
+      <p class="verse"><span class="num">49</span><span class="greek" lang="grc">τλητὸν γὰρ Μοῖραι θυμὸν θέσαν ἀνθρώποισιν.</span><br><span class="eng">for the Fates put an enduring spirit in men.</span></p>
+      <p class="verse"><span class="num">50</span><span class="greek" lang="grc">αὐτὰρ ὅ γʼ Ἕκτορα δῖον, ἐπεὶ φίλον ἦτορ ἀπηύρα,</span><br><span class="eng">But this man, when he has taken away godlike Hector&#x27;s dear life,</span></p>
+      <p class="verse"><span class="num">51</span><span class="greek" lang="grc">ἵππων ἐξάπτων περὶ σῆμʼ ἑτάροιο φίλοιο</span><br><span class="eng">tying him to his horses, drags him around his dear comrade&#x27;s tomb;</span></p>
+      <p class="verse"><span class="num">52</span><span class="greek" lang="grc">ἕλκει· οὐ μήν οἱ τό γε κάλλιον οὐδέ τʼ ἄμεινον.</span><br><span class="eng">this is not fairer for him, nor better.</span></p>
+      <p class="verse"><span class="num">53</span><span class="greek" lang="grc">μὴ ἀγαθῷ περ ἐόντι νεμεσσηθέωμέν οἱ ἡμεῖς·</span><br><span class="eng">Let us not be angry with him, good though he is;</span></p>
+      <p class="verse"><span class="num">54</span><span class="greek" lang="grc">κωφὴν γὰρ δὴ γαῖαν ἀεικίζει μενεαίνων.</span><br><span class="eng">for in his rage he dishonors the dumb earth.</span></p>
+      <p class="verse"><span class="num">55</span><span class="greek" lang="grc">Τὸν δὲ χολωσαμένη προσέφη λευκώλενος Ἥρη·</span><br><span class="eng">And angered, white-armed Hera answered him:</span></p>
+      <p class="verse"><span class="num">56</span><span class="greek" lang="grc">εἴη κεν καὶ τοῦτο τεὸν ἔπος ἀργυρότοξε</span><br><span class="eng">This too might be your word, silver-bowed god,</span></p>
+      <p class="verse"><span class="num">57</span><span class="greek" lang="grc">εἰ δὴ ὁμὴν Ἀχιλῆι καὶ Ἕκτορι θήσετε τιμήν.</span><br><span class="eng">if you gods will give Achilles and Hector equal honor.</span></p>
+      <p class="verse"><span class="num">58</span><span class="greek" lang="grc">Ἕκτωρ μὲν θνητός τε γυναῖκά τε θήσατο μαζόν·</span><br><span class="eng">Hector is mortal and suckled at a woman&#x27;s breast;</span></p>
+      <p class="verse"><span class="num">59</span><span class="greek" lang="grc">αὐτὰρ Ἀχιλλεύς ἐστι θεᾶς γόνος, ἣν ἐγὼ αὐτὴ</span><br><span class="eng">but Achilles is the offspring of a goddess, whom I myself</span></p>
+      <p class="verse"><span class="num">60</span><span class="greek" lang="grc">θρέψά τε καὶ ἀτίτηλα καὶ ἀνδρὶ πόρον παράκοιτιν</span><br><span class="eng">reared and nursed, and gave as wife to a man,</span></p>
+      <p class="verse"><span class="num">61</span><span class="greek" lang="grc">Πηλέι, ὃς περὶ κῆρι φίλος γένετʼ ἀθανάτοισι.</span><br><span class="eng">Peleus, who was dear in his heart to the immortals.</span></p>
+      <p class="verse"><span class="num">62</span><span class="greek" lang="grc">πάντες δʼ ἀντιάασθε θεοὶ γάμου· ἐν δὲ σὺ τοῖσι</span><br><span class="eng">And all you gods came to the wedding; and among them you</span></p>
+      <p class="verse"><span class="num">63</span><span class="greek" lang="grc">δαίνυʼ ἔχων φόρμιγγα κακῶν ἕταρʼ, αἰὲν ἄπιστε.</span><br><span class="eng">feasted, holding your lyre, companion of the base, ever faithless.</span></p>
+      <p class="verse"><span class="num">64</span><span class="greek" lang="grc">Τὴν δʼ ἀπαμειβόμενος προσέφη νεφεληγερέτα Ζεύς·</span><br><span class="eng">And answering her spoke cloud-gathering Zeus:</span></p>
+      <p class="verse"><span class="num">65</span><span class="greek" lang="grc">Ἥρη μὴ δὴ πάμπαν ἀποσκύδμαινε θεοῖσιν·</span><br><span class="eng">Hera, do not be wholly angry at the gods;</span></p>
+      <p class="verse"><span class="num">66</span><span class="greek" lang="grc">οὐ μὲν γὰρ τιμή γε μίʼ ἔσσεται· ἀλλὰ καὶ Ἕκτωρ</span><br><span class="eng">for there shall not be one honor for both; but Hector too</span></p>
+      <p class="verse"><span class="num">67</span><span class="greek" lang="grc">φίλτατος ἔσκε θεοῖσι βροτῶν οἳ ἐν Ἰλίῳ εἰσίν·</span><br><span class="eng">was dearest to the gods of mortals who are in Ilios;</span></p>
+      <p class="verse"><span class="num">68</span><span class="greek" lang="grc">ὣς γὰρ ἔμοιγʼ, ἐπεὶ οὔ τι φίλων ἡμάρτανε δώρων.</span><br><span class="eng">so he was to me, since he did not fail in dear gifts.</span></p>
+      <p class="verse"><span class="num">69</span><span class="greek" lang="grc">οὐ γάρ μοί ποτε βωμὸς ἐδεύετο δαιτὸς ἐΐσης</span><br><span class="eng">For never did my altar lack the equal feast,</span></p>
+      <p class="verse"><span class="num">70</span><span class="greek" lang="grc">λοιβῆς τε κνίσης τε· τὸ γὰρ λάχομεν γέρας ἡμεῖς.</span><br><span class="eng">the libation and the savor; for this is the due we received.</span></p>
+      <p class="verse"><span class="num">71</span><span class="greek" lang="grc">ἀλλʼ ἤτοι κλέψαι μὲν ἐάσομεν, οὐδέ πῃ ἔστι,</span><br><span class="eng">But the stealing away we will let be, nor is it at all possible,</span></p>
+      <p class="verse"><span class="num">72</span><span class="greek" lang="grc">λάθρῃ Ἀχιλλῆος θρασὺν Ἕκτορα· ἦ γάρ οἱ αἰεὶ</span><br><span class="eng">secretly from Achilles, bold Hector; for always</span></p>
+      <p class="verse"><span class="num">73</span><span class="greek" lang="grc">μήτηρ παρμέμβλωκεν ὁμῶς νύκτάς τε καὶ ἦμαρ.</span><br><span class="eng">his mother is by him, night and day alike.</span></p>
+      <p class="verse"><span class="num">74</span><span class="greek" lang="grc">ἀλλʼ εἴ τις καλέσειε θεῶν Θέτιν ἆσσον ἐμεῖο,</span><br><span class="eng">But let one of the gods call Thetis near me,</span></p>
+      <p class="verse"><span class="num">75</span><span class="greek" lang="grc">ὄφρά τί οἱ εἴπω πυκινὸν ἔπος, ὥς κεν Ἀχιλλεὺς</span><br><span class="eng">that I may speak to her a wise word, so that Achilles</span></p>
+      <p class="verse"><span class="num">76</span><span class="greek" lang="grc">δώρων ἐκ Πριάμοιο λάχῃ ἀπό θʼ Ἕκτορα λύσῃ.</span><br><span class="eng">may receive gifts from Priam and release Hector.</span></p>
+      <p class="verse"><span class="num">77</span><span class="greek" lang="grc">Ὣς ἔφατʼ, ὦρτο δὲ Ἶρις ἀελλόπος ἀγγελέουσα,</span><br><span class="eng">So he spoke, and Iris, storm-footed, rose to bring the message,</span></p>
+      <p class="verse"><span class="num">78</span><span class="greek" lang="grc">μεσσηγὺς δὲ Σάμου τε καὶ Ἴμβρου παιπαλοέσσης</span><br><span class="eng">and between Samos and rugged Imbros</span></p>
+      <p class="verse"><span class="num">79</span><span class="greek" lang="grc">ἔνθορε μείλανι πόντῳ· ἐπεστονάχησε δὲ λίμνη.</span><br><span class="eng">leapt into the dark sea; and the water groaned.</span></p>
+      <p class="verse"><span class="num">80</span><span class="greek" lang="grc">ἣ δὲ μολυβδαίνῃ ἰκέλη ἐς βυσσὸν ὄρουσεν,</span><br><span class="eng">And she sank to the depth like a lead weight,</span></p>
+      <p class="verse"><span class="num">81</span><span class="greek" lang="grc">ἥ τε κατʼ ἀγραύλοιο βοὸς κέρας ἐμβεβαυῖα</span><br><span class="eng">which, set on the horn of a field ox,</span></p>
+      <p class="verse"><span class="num">82</span><span class="greek" lang="grc">ἔρχεται ὠμηστῇσιν ἐπʼ ἰχθύσι κῆρα φέρουσα.</span><br><span class="eng">goes carrying death to the raw-eating fishes.</span></p>
+      <p class="verse"><span class="num">83</span><span class="greek" lang="grc">εὗρε δʼ ἐνὶ σπῆι γλαφυρῷ Θέτιν, ἀμφὶ δʼ ἄρʼ ἄλλαι</span><br><span class="eng">And she found Thetis in a hollow cave, and about her the other</span></p>
+      <p class="verse"><span class="num">84</span><span class="greek" lang="grc">εἵαθʼ ὁμηγερέες ἅλιαι θεαί· ἣ δʼ ἐνὶ μέσσῃς</span><br><span class="eng">sea-goddesses sat gathered together; and she in their midst</span></p>
+      <p class="verse"><span class="num">85</span><span class="greek" lang="grc">κλαῖε μόρον οὗ παιδὸς ἀμύμονος, ὅς οἱ ἔμελλε</span><br><span class="eng">wept for the fate of her blameless son, who was to</span></p>
+      <p class="verse"><span class="num">86</span><span class="greek" lang="grc">φθίσεσθʼ ἐν Τροίῃ ἐριβώλακι τηλόθι πάτρης.</span><br><span class="eng">perish in fertile Troy far from his native land.</span></p>
+      <p class="verse"><span class="num">87</span><span class="greek" lang="grc">ἀγχοῦ δʼ ἱσταμένη προσέφη πόδας ὠκέα Ἶρις·</span><br><span class="eng">And standing near, swift-footed Iris spoke to her:</span></p>
+      <p class="verse"><span class="num">88</span><span class="greek" lang="grc">ὄρσο Θέτι· καλέει Ζεὺς ἄφθιτα μήδεα εἰδώς.</span><br><span class="eng">Rise, Thetis; Zeus calls you, who knows unwithering counsels.</span></p>
+      <p class="verse"><span class="num">89</span><span class="greek" lang="grc">τὴν δʼ ἠμείβετʼ ἔπειτα θεὰ Θέτις ἀργυρόπεζα·</span><br><span class="eng">And silver-footed goddess Thetis answered her:</span></p>
+      <p class="verse"><span class="num">90</span><span class="greek" lang="grc">τίπτέ με κεῖνος ἄνωγε μέγας θεός; αἰδέομαι δὲ</span><br><span class="eng">Why does that great god call me? I am ashamed</span></p>
+      <p class="verse"><span class="num">91</span><span class="greek" lang="grc">μίσγεσθʼ ἀθανάτοισιν, ἔχω δʼ ἄχεʼ ἄκριτα θυμῷ.</span><br><span class="eng">to mingle with the immortals, and I have griefs untold in my heart.</span></p>
+      <p class="verse"><span class="num">92</span><span class="greek" lang="grc">εἶμι μέν, οὐδʼ ἅλιον ἔπος ἔσσεται ὅττί κεν εἴπῃ.</span><br><span class="eng">Yet I will go, and his word shall not be in vain, whatever he says.</span></p>
+      <p class="verse"><span class="num">93</span><span class="greek" lang="grc">Ὣς ἄρα φωνήσασα κάλυμμʼ ἕλε δῖα θεάων</span><br><span class="eng">So speaking, the shining goddess took a veil,</span></p>
+      <p class="verse"><span class="num">94</span><span class="greek" lang="grc">κυάνεον, τοῦ δʼ οὔ τι μελάντερον ἔπλετο ἔσθος.</span><br><span class="eng">dark, than which there was no blacker garment.</span></p>
+      <p class="verse"><span class="num">95</span><span class="greek" lang="grc">βῆ δʼ ἰέναι, πρόσθεν δὲ ποδήνεμος ὠκέα Ἶρις</span><br><span class="eng">And she went, and before her wind-footed swift Iris</span></p>
+      <p class="verse"><span class="num">96</span><span class="greek" lang="grc">ἡγεῖτʼ· ἀμφὶ δʼ ἄρα σφι λιάζετο κῦμα θαλάσσης.</span><br><span class="eng">led the way; and the wave of the sea parted around them.</span></p>
+      <p class="verse"><span class="num">97</span><span class="greek" lang="grc">ἀκτὴν δʼ ἐξαναβᾶσαι ἐς οὐρανὸν ἀϊχθήτην,</span><br><span class="eng">And coming up on the shore they darted to heaven,</span></p>
+      <p class="verse"><span class="num">98</span><span class="greek" lang="grc">εὗρον δʼ εὐρύοπα Κρονίδην, περὶ δʼ ἄλλοι ἅπαντες</span><br><span class="eng">and found the wide-voiced son of Cronus, and around him all the other</span></p>
+      <p class="verse"><span class="num">99</span><span class="greek" lang="grc">εἵαθʼ ὁμηγερέες μάκαρες θεοὶ αἰὲν ἐόντες.</span><br><span class="eng">blessed gods who live forever sat gathered.</span></p>
+      <p class="verse"><span class="num">100</span><span class="greek" lang="grc">ἣ δʼ ἄρα πὰρ Διὶ πατρὶ καθέζετο, εἶξε δʼ Ἀθήνη.</span><br><span class="eng">And she sat beside father Zeus, and Athena gave place.</span></p>
+      <p class="verse"><span class="num">101</span><span class="greek" lang="grc">Ἥρη δὲ χρύσεον καλὸν δέπας ἐν χερὶ θῆκε</span><br><span class="eng">And Hera put a fair golden cup in her hand</span></p>
+      <p class="verse"><span class="num">102</span><span class="greek" lang="grc">καί ῥʼ εὔφρηνʼ ἐπέεσσι· Θέτις δʼ ὤρεξε πιοῦσα.</span><br><span class="eng">and cheered her with words; and Thetis drank and handed it back.</span></p>
+      <p class="verse"><span class="num">103</span><span class="greek" lang="grc">τοῖσι δὲ μύθων ἦρχε πατὴρ ἀνδρῶν τε θεῶν τε·</span><br><span class="eng">And among them the father of men and gods began to speak:</span></p>
+      <p class="verse"><span class="num">104</span><span class="greek" lang="grc">ἤλυθες Οὔλυμπον δὲ θεὰ Θέτι κηδομένη περ,</span><br><span class="eng">You have come to Olympus, goddess Thetis, though grieving,</span></p>
+      <p class="verse"><span class="num">105</span><span class="greek" lang="grc">πένθος ἄλαστον ἔχουσα μετὰ φρεσίν· οἶδα καὶ αὐτός·</span><br><span class="eng">holding a sorrow unforgettable in your wits; I know it myself;</span></p>
+      <p class="verse"><span class="num">106</span><span class="greek" lang="grc">ἀλλὰ καὶ ὧς ἐρέω τοῦ σʼ εἵνεκα δεῦρο κάλεσσα.</span><br><span class="eng">but even so I will say why I called you here.</span></p>
+      <p class="verse"><span class="num">107</span><span class="greek" lang="grc">ἐννῆμαρ δὴ νεῖκος ἐν ἀθανάτοισιν ὄρωρεν</span><br><span class="eng">For nine days strife has risen among the immortals</span></p>
+      <p class="verse"><span class="num">108</span><span class="greek" lang="grc">Ἕκτορος ἀμφὶ νέκυϊ καὶ Ἀχιλλῆι πτολιπόρθῳ·</span><br><span class="eng">about Hector&#x27;s corpse and Achilles, sacker of cities;</span></p>
+      <p class="verse"><span class="num">109</span><span class="greek" lang="grc">κλέψαι δʼ ὀτρύνουσιν ἐΰσκοπον Ἀργεϊφόντην·</span><br><span class="eng">and they urge the keen-sighted Argus-slayer to steal him;</span></p>
+      <p class="verse"><span class="num">110</span><span class="greek" lang="grc">αὐτὰρ ἐγὼ τόδε κῦδος Ἀχιλλῆι προτιάπτω</span><br><span class="eng">but I bestow this glory on Achilles,</span></p>
+      <p class="verse"><span class="num">111</span><span class="greek" lang="grc">αἰδῶ καὶ φιλότητα τεὴν μετόπισθε φυλάσσων.</span><br><span class="eng">keeping your reverence and love for the time to come.</span></p>
+      <p class="verse"><span class="num">112</span><span class="greek" lang="grc">αἶψα μάλʼ ἐς στρατὸν ἐλθὲ καὶ υἱέι σῷ ἐπίτειλον·</span><br><span class="eng">Go quickly to the host and charge your son;</span></p>
+      <p class="verse"><span class="num">113</span><span class="greek" lang="grc">σκύζεσθαί οἱ εἰπὲ θεούς, ἐμὲ δʼ ἔξοχα πάντων</span><br><span class="eng">tell him the gods are enraged, and that I above all</span></p>
+      <p class="verse"><span class="num">114</span><span class="greek" lang="grc">ἀθανάτων κεχολῶσθαι, ὅτι φρεσὶ μαινομένῃσιν</span><br><span class="eng">the immortals am angered, because in his raging wits</span></p>
+      <p class="verse"><span class="num">115</span><span class="greek" lang="grc">Ἕκτορʼ ἔχει παρὰ νηυσὶ κορωνίσιν οὐδʼ ἀπέλυσεν,</span><br><span class="eng">he holds Hector at the curved ships and has not released him,</span></p>
+      <p class="verse"><span class="num">116</span><span class="greek" lang="grc">αἴ κέν πως ἐμέ τε δείσῃ ἀπό θʼ Ἕκτορα λύσῃ.</span><br><span class="eng">in case he fears me somehow and releases Hector.</span></p>
+      <p class="verse"><span class="num">117</span><span class="greek" lang="grc">αὐτὰρ ἐγὼ Πριάμῳ μεγαλήτορι Ἶριν ἐφήσω</span><br><span class="eng">But I will send Iris to great-hearted Priam</span></p>
+      <p class="verse"><span class="num">118</span><span class="greek" lang="grc">λύσασθαι φίλον υἱὸν ἰόντʼ ἐπὶ νῆας Ἀχαιῶν,</span><br><span class="eng">to ransom his dear son, going to the ships of the Achaeans,</span></p>
+      <p class="verse"><span class="num">119</span><span class="greek" lang="grc">δῶρα δʼ Ἀχιλλῆι φερέμεν, τά κε θυμὸν ἰήνῃ.</span><br><span class="eng">and to bring gifts to Achilles, which may soothe his spirit.</span></p>
+      <p class="verse"><span class="num">120</span><span class="greek" lang="grc">Ὣς ἔφατʼ, οὐδʼ ἀπίθησε θεὰ Θέτις ἀργυρόπεζα,</span><br><span class="eng">So he spoke, and silver-footed goddess Thetis did not disobey,</span></p>
+      <p class="verse"><span class="num">121</span><span class="greek" lang="grc">βῆ δὲ κατʼ Οὐλύμποιο καρήνων ἀΐξασα,</span><br><span class="eng">and went darting down from the peaks of Olympus,</span></p>
+      <p class="verse"><span class="num">122</span><span class="greek" lang="grc">ἷξεν δʼ ἐς κλισίην οὗ υἱέος· ἔνθʼ ἄρα τόν γε</span><br><span class="eng">and came to the hut of her son; and there she found him</span></p>
+      <p class="verse"><span class="num">123</span><span class="greek" lang="grc">εὗρʼ ἁδινὰ στενάχοντα· φίλοι δʼ ἀμφʼ αὐτὸν ἑταῖροι</span><br><span class="eng">groaning thickly; and his dear comrades about him</span></p>
+      <p class="verse"><span class="num">124</span><span class="greek" lang="grc">ἐσσυμένως ἐπένοντο καὶ ἐντύνοντο ἄριστον·</span><br><span class="eng">busily prepared the breakfast,</span></p>
+      <p class="verse"><span class="num">125</span><span class="greek" lang="grc">τοῖσι δʼ ὄις λάσιος μέγας ἐν κλισίῃ ἱέρευτο.</span><br><span class="eng">and a great shaggy sheep had been slaughtered for them in the hut.</span></p>
+      <p class="verse"><span class="num">126</span><span class="greek" lang="grc">ἣ δὲ μάλʼ ἄγχʼ αὐτοῖο καθέζετο πότνια μήτηρ,</span><br><span class="eng">And she, his lady mother, sat very near him,</span></p>
+      <p class="verse"><span class="num">127</span><span class="greek" lang="grc">χειρί τέ μιν κατέρεξεν ἔπος τʼ ἔφατʼ ἔκ τʼ ὀνόμαζε·</span><br><span class="eng">and stroked him with her hand and spoke and named him:</span></p>
+      <p class="verse"><span class="num">128</span><span class="greek" lang="grc">τέκνον ἐμὸν τέο μέχρις ὀδυρόμενος καὶ ἀχεύων</span><br><span class="eng">My child, how long will you eat your heart in grief and mourning,</span></p>
+      <p class="verse"><span class="num">129</span><span class="greek" lang="grc">σὴν ἔδεαι κραδίην μεμνημένος οὔτέ τι σίτου</span><br><span class="eng">remembering, with no thought of food</span></p>
+      <p class="verse"><span class="num">130</span><span class="greek" lang="grc">οὔτʼ εὐνῆς; ἀγαθὸν δὲ γυναικί περ ἐν φιλότητι</span><br><span class="eng">or bed? It is good to mingle with a woman in love;</span></p>
+      <p class="verse"><span class="num">131</span><span class="greek" lang="grc">μίσγεσθʼ· οὐ γάρ μοι δηρὸν βέῃ, ἀλλά τοι ἤδη</span><br><span class="eng">for you will not live long for me, but already</span></p>
+      <p class="verse"><span class="num">132</span><span class="greek" lang="grc">ἄγχι παρέστηκεν θάνατος καὶ μοῖρα κραταιή.</span><br><span class="eng">death stands near you, and mighty fate.</span></p>
+      <p class="verse"><span class="num">133</span><span class="greek" lang="grc">ἀλλʼ ἐμέθεν ξύνες ὦκα, Διὸς δέ τοι ἄγγελός εἰμι·</span><br><span class="eng">But hear me quickly; I am a messenger of Zeus;</span></p>
+      <p class="verse"><span class="num">134</span><span class="greek" lang="grc">σκύζεσθαι σοί φησι θεούς, ἑὲ δʼ ἔξοχα πάντων</span><br><span class="eng">he says the gods are enraged, and that he above all</span></p>
+      <p class="verse"><span class="num">135</span><span class="greek" lang="grc">ἀθανάτων κεχολῶσθαι, ὅτι φρεσὶ μαινομένῃσιν</span><br><span class="eng">the immortals is angered, because in raging wits</span></p>
+      <p class="verse"><span class="num">136</span><span class="greek" lang="grc">Ἕκτορʼ ἔχεις παρὰ νηυσὶ κορωνίσιν οὐδʼ ἀπέλυσας.</span><br><span class="eng">you hold Hector at the curved ships and have not released him.</span></p>
+      <p class="verse"><span class="num">137</span><span class="greek" lang="grc">ἀλλʼ ἄγε δὴ λῦσον, νεκροῖο δὲ δέξαι ἄποινα.</span><br><span class="eng">But come, release him, and accept ransom for the corpse.</span></p>
+      <p class="verse"><span class="num">138</span><span class="greek" lang="grc">Τὴν δʼ ἀπαμειβόμενος προσέφη πόδας ὠκὺς Ἀχιλλεύς·</span><br><span class="eng">And answering her swift-footed Achilles said:</span></p>
+      <p class="verse"><span class="num">139</span><span class="greek" lang="grc">τῇδʼ εἴη· ὃς ἄποινα φέροι καὶ νεκρὸν ἄγοιτο,</span><br><span class="eng">So be it; let him who brings ransom take the corpse,</span></p>
+      <p class="verse"><span class="num">140</span><span class="greek" lang="grc">εἰ δὴ πρόφρονι θυμῷ Ὀλύμπιος αὐτὸς ἀνώγει.</span><br><span class="eng">if the Olympian himself bids it with willing heart.</span></p>
+      <p class="verse"><span class="num">141</span><span class="greek" lang="grc">Ὣς οἵ γʼ ἐν νηῶν ἀγύρει μήτηρ τε καὶ υἱὸς</span><br><span class="eng">So they in the gathering of the ships, mother and son,</span></p>
+      <p class="verse"><span class="num">142</span><span class="greek" lang="grc">πολλὰ πρὸς ἀλλήλους ἔπεα πτερόεντʼ ἀγόρευον.</span><br><span class="eng">spoke many winged words to each other.</span></p>
+      <p class="verse"><span class="num">143</span><span class="greek" lang="grc">Ἶριν δʼ ὄτρυνε Κρονίδης εἰς Ἴλιον ἱρήν·</span><br><span class="eng">And the son of Cronus urged Iris to holy Ilios:</span></p>
+      <p class="verse"><span class="num">144</span><span class="greek" lang="grc">βάσκʼ ἴθι Ἶρι ταχεῖα λιποῦσʼ ἕδος Οὐλύμποιο</span><br><span class="eng">Go, swift Iris, leaving the seat of Olympus,</span></p>
+      <p class="verse"><span class="num">145</span><span class="greek" lang="grc">ἄγγειλον Πριάμῳ μεγαλήτορι Ἴλιον εἴσω</span><br><span class="eng">tell great-hearted Priam within Ilios</span></p>
+      <p class="verse"><span class="num">146</span><span class="greek" lang="grc">λύσασθαι φίλον υἱὸν ἰόντʼ ἐπὶ νῆας Ἀχαιῶν,</span><br><span class="eng">to ransom his dear son, going to the ships of the Achaeans,</span></p>
+      <p class="verse"><span class="num">147</span><span class="greek" lang="grc">δῶρα δʼ Ἀχιλλῆι φερέμεν τά κε θυμὸν ἰήνῃ</span><br><span class="eng">and bring gifts to Achilles, which may soothe his spirit,</span></p>
+      <p class="verse"><span class="num">148</span><span class="greek" lang="grc">οἶον, μὴ δέ τις ἄλλος ἅμα Τρώων ἴτω ἀνήρ.</span><br><span class="eng">alone, and let no other man of the Trojans go with him.</span></p>
+      <p class="verse"><span class="num">149</span><span class="greek" lang="grc">κῆρύξ τίς οἱ ἕποιτο γεραίτερος, ὅς κʼ ἰθύνοι</span><br><span class="eng">Let some older herald follow, who may guide</span></p>
+      <p class="verse"><span class="num">150</span><span class="greek" lang="grc">ἡμιόνους καὶ ἄμαξαν ἐΰτροχον, ἠδὲ καὶ αὖτις</span><br><span class="eng">the mules and the well-wheeled wagon, and also</span></p>
+      <p class="verse"><span class="num">151</span><span class="greek" lang="grc">νεκρὸν ἄγοι προτὶ ἄστυ, τὸν ἔκτανε δῖος Ἀχιλλεύς.</span><br><span class="eng">bring back to the city the dead man whom godlike Achilles killed.</span></p>
+      <p class="verse"><span class="num">152</span><span class="greek" lang="grc">μὴ δέ τί οἱ θάνατος μελέτω φρεσὶ μὴ δέ τι τάρβος·</span><br><span class="eng">And let death not be a care to him in his wits, nor any fear;</span></p>
+      <p class="verse"><span class="num">153</span><span class="greek" lang="grc">τοῖον γάρ οἱ πομπὸν ὀπάσσομεν Ἀργεϊφόντην,</span><br><span class="eng">for such a guide we will give him, the Argus-slayer,</span></p>
+      <p class="verse"><span class="num">154</span><span class="greek" lang="grc">ὃς ἄξει εἷός κεν ἄγων Ἀχιλῆι πελάσσῃ.</span><br><span class="eng">who will lead him until he brings him to Achilles.</span></p>
+      <p class="verse"><span class="num">155</span><span class="greek" lang="grc">αὐτὰρ ἐπὴν ἀγάγῃσιν ἔσω κλισίην Ἀχιλῆος,</span><br><span class="eng">And when he has led him inside Achilles&#x27; hut,</span></p>
+      <p class="verse"><span class="num">156</span><span class="greek" lang="grc">οὔτʼ αὐτὸς κτενέει ἀπό τʼ ἄλλους πάντας ἐρύξει·</span><br><span class="eng">neither will he himself kill him, and he will restrain all the others;</span></p>
+      <p class="verse"><span class="num">157</span><span class="greek" lang="grc">οὔτε γάρ ἐστʼ ἄφρων οὔτʼ ἄσκοπος οὔτʼ ἀλιτήμων,</span><br><span class="eng">for he is not witless nor heedless nor sinful,</span></p>
+      <p class="verse"><span class="num">158</span><span class="greek" lang="grc">ἀλλὰ μάλʼ ἐνδυκέως ἱκέτεω πεφιδήσεται ἀνδρός.</span><br><span class="eng">but very carefully will he spare a suppliant man.</span></p>
+      <p class="verse"><span class="num">159</span><span class="greek" lang="grc">Ὣς ἔφατʼ, ὦρτο δὲ Ἶρις ἀελλόπος ἀγγελέουσα.</span><br><span class="eng">So he spoke, and Iris, storm-footed, rose to bring the message.</span></p>
+      <p class="verse"><span class="num">160</span><span class="greek" lang="grc">ἷξεν δʼ ἐς Πριάμοιο, κίχεν δʼ ἐνοπήν τε γόον τε.</span><br><span class="eng">And she came to Priam&#x27;s house, and found shouting and lamentation.</span></p>
+      <p class="verse"><span class="num">161</span><span class="greek" lang="grc">παῖδες μὲν πατέρʼ ἀμφὶ καθήμενοι ἔνδοθεν αὐλῆς</span><br><span class="eng">His sons sitting round their father inside the court</span></p>
+      <p class="verse"><span class="num">162</span><span class="greek" lang="grc">δάκρυσιν εἵματʼ ἔφυρον, ὃ δʼ ἐν μέσσοισι γεραιὸς</span><br><span class="eng">were wetting their garments with tears, and the old man in the midst,</span></p>
+      <p class="verse"><span class="num">163</span><span class="greek" lang="grc">ἐντυπὰς ἐν χλαίνῃ κεκαλυμμένος· ἀμφὶ δὲ πολλὴ</span><br><span class="eng">wrapped closely in his cloak; and about</span></p>
+      <p class="verse"><span class="num">164</span><span class="greek" lang="grc">κόπρος ἔην κεφαλῇ τε καὶ αὐχένι τοῖο γέροντος</span><br><span class="eng">the old man&#x27;s head and neck was much dung,</span></p>
+      <p class="verse"><span class="num">165</span><span class="greek" lang="grc">τήν ῥα κυλινδόμενος καταμήσατο χερσὶν ἑῇσι.</span><br><span class="eng">which he had gathered in his hands as he rolled on the ground.</span></p>
+      <p class="verse"><span class="num">166</span><span class="greek" lang="grc">θυγατέρες δʼ ἀνὰ δώματʼ ἰδὲ νυοὶ ὠδύροντο</span><br><span class="eng">And his daughters and sons&#x27; wives wailed through the house,</span></p>
+      <p class="verse"><span class="num">167</span><span class="greek" lang="grc">τῶν μιμνησκόμεναι οἳ δὴ πολέες τε καὶ ἐσθλοὶ</span><br><span class="eng">remembering those who, many and good,</span></p>
+      <p class="verse"><span class="num">168</span><span class="greek" lang="grc">χερσὶν ὑπʼ Ἀργείων κέατο ψυχὰς ὀλέσαντες.</span><br><span class="eng">lay dead at the hands of the Argives, having lost their lives.</span></p>
+      <p class="verse"><span class="num">169</span><span class="greek" lang="grc">στῆ δὲ παρὰ Πρίαμον Διὸς ἄγγελος, ἠδὲ προσηύδα</span><br><span class="eng">And the messenger of Zeus stood by Priam, and spoke to him</span></p>
+      <p class="verse"><span class="num">170</span><span class="greek" lang="grc">τυτθὸν φθεγξαμένη· τὸν δὲ τρόμος ἔλλαβε γυῖα·</span><br><span class="eng">in a low voice; and trembling seized his limbs:</span></p>
+      <p class="verse"><span class="num">171</span><span class="greek" lang="grc">θάρσει Δαρδανίδη Πρίαμε φρεσί, μὴ δέ τι τάρβει·</span><br><span class="eng">Take courage, Dardanian Priam, in your wits, and do not fear;</span></p>
+      <p class="verse"><span class="num">172</span><span class="greek" lang="grc">οὐ μὲν γάρ τοι ἐγὼ κακὸν ὀσσομένη τόδʼ ἱκάνω</span><br><span class="eng">for I do not come to you boding evil,</span></p>
+      <p class="verse"><span class="num">173</span><span class="greek" lang="grc">ἀλλʼ ἀγαθὰ φρονέουσα· Διὸς δέ τοι ἄγγελός εἰμι,</span><br><span class="eng">but with kind thoughts; I am a messenger of Zeus,</span></p>
+      <p class="verse"><span class="num">174</span><span class="greek" lang="grc">ὅς σευ ἄνευθεν ἐὼν μέγα κήδεται ἠδʼ ἐλεαίρει.</span><br><span class="eng">who, though far from you, cares greatly and pities you.</span></p>
+      <p class="verse"><span class="num">175</span><span class="greek" lang="grc">λύσασθαί σʼ ἐκέλευσεν Ὀλύμπιος Ἕκτορα δῖον,</span><br><span class="eng">The Olympian bids you ransom godlike Hector,</span></p>
+      <p class="verse"><span class="num">176</span><span class="greek" lang="grc">δῶρα δʼ Ἀχιλλῆι φερέμεν τά κε θυμὸν ἰήνῃ</span><br><span class="eng">and bring gifts to Achilles, which may soothe his spirit,</span></p>
+      <p class="verse"><span class="num">177</span><span class="greek" lang="grc">οἶον, μὴ δέ τις ἄλλος ἅμα Τρώων ἴτω ἀνήρ.</span><br><span class="eng">alone, and let no other man of the Trojans go with you.</span></p>
+      <p class="verse"><span class="num">178</span><span class="greek" lang="grc">κῆρύξ τίς τοι ἕποιτο γεραίτερος, ὅς κʼ ἰθύνοι</span><br><span class="eng">Let some older herald follow you, who may guide</span></p>
+      <p class="verse"><span class="num">179</span><span class="greek" lang="grc">ἡμιόνους καὶ ἄμαξαν ἐΰτροχον, ἠδὲ καὶ αὖτις</span><br><span class="eng">the mules and the well-wheeled wagon, and also</span></p>
+      <p class="verse"><span class="num">180</span><span class="greek" lang="grc">νεκρὸν ἄγοι προτὶ ἄστυ, τὸν ἔκτανε δῖος Ἀχιλλεύς.</span><br><span class="eng">bring back to the city the dead man whom godlike Achilles killed.</span></p>
+      <p class="verse"><span class="num">181</span><span class="greek" lang="grc">μὴ δέ τί τοι θάνατος μελέτω φρεσὶ μηδέ τι τάρβος·</span><br><span class="eng">And let death not be a care to you in your wits, nor any fear;</span></p>
+      <p class="verse"><span class="num">182</span><span class="greek" lang="grc">τοῖος γάρ τοι πομπὸς ἅμʼ ἕψεται Ἀργεϊφόντης,</span><br><span class="eng">for such a guide will go with you, the Argus-slayer,</span></p>
+      <p class="verse"><span class="num">183</span><span class="greek" lang="grc">ὅς σʼ ἄξει εἷός κεν ἄγων Ἀχιλῆι πελάσσῃ.</span><br><span class="eng">who will lead you until he brings you to Achilles.</span></p>
+      <p class="verse"><span class="num">184</span><span class="greek" lang="grc">αὐτὰρ ἐπὴν ἀγάγῃσιν ἔσω κλισίην Ἀχιλῆος,</span><br><span class="eng">And when he has led you inside Achilles&#x27; hut,</span></p>
+      <p class="verse"><span class="num">185</span><span class="greek" lang="grc">οὔτʼ αὐτὸς κτενέει ἀπό τʼ ἄλλους πάντας ἐρύξει·</span><br><span class="eng">neither will he himself kill you, and he will restrain all the others;</span></p>
+      <p class="verse"><span class="num">186</span><span class="greek" lang="grc">οὔτε γάρ ἔστʼ ἄφρων οὔτʼ ἄσκοπος οὔτʼ ἀλιτήμων,</span><br><span class="eng">for he is not witless nor heedless nor sinful,</span></p>
+      <p class="verse"><span class="num">187</span><span class="greek" lang="grc">ἀλλὰ μάλʼ ἐνδυκέως ἱκέτεω πεφιδήσεται ἀνδρός.</span><br><span class="eng">but very carefully will he spare a suppliant man.</span></p>
+      <p class="verse"><span class="num">188</span><span class="greek" lang="grc">Ἣ μὲν ἄρʼ ὣς εἰποῦσʼ ἀπέβη πόδας ὠκέα Ἶρις,</span><br><span class="eng">So having spoken swift-footed Iris went away;</span></p>
+      <p class="verse"><span class="num">189</span><span class="greek" lang="grc">αὐτὰρ ὅ γʼ υἷας ἄμαξαν ἐΰτροχον ἡμιονείην</span><br><span class="eng">and he bade his sons make ready the well-wheeled</span></p>
+      <p class="verse"><span class="num">190</span><span class="greek" lang="grc">ὁπλίσαι ἠνώγει, πείρινθα δὲ δῆσαι ἐπʼ αὐτῆς.</span><br><span class="eng">mule wagon, and bind the wicker box upon it.</span></p>
+      <p class="verse"><span class="num">191</span><span class="greek" lang="grc">αὐτὸς δʼ ἐς θάλαμον κατεβήσετο κηώεντα</span><br><span class="eng">And he himself went down to the fragrant chamber,</span></p>
+      <p class="verse"><span class="num">192</span><span class="greek" lang="grc">κέδρινον ὑψόροφον, ὃς γλήνεα πολλὰ κεχάνδει·</span><br><span class="eng">cedar, high-roofed, which held many treasures;</span></p>
+      <p class="verse"><span class="num">193</span><span class="greek" lang="grc">ἐς δʼ ἄλοχον Ἑκάβην ἐκαλέσσατο φώνησέν τε·</span><br><span class="eng">and he called his wife Hecuba and spoke:</span></p>
+      <p class="verse"><span class="num">194</span><span class="greek" lang="grc">δαιμονίη Διόθεν μοι Ὀλύμπιος ἄγγελος ἦλθε</span><br><span class="eng">Wretched woman, an Olympian messenger came to me from Zeus</span></p>
+      <p class="verse"><span class="num">195</span><span class="greek" lang="grc">λύσασθαι φίλον υἱὸν ἰόντʼ ἐπὶ νῆας Ἀχαιῶν,</span><br><span class="eng">to ransom my dear son, going to the ships of the Achaeans,</span></p>
+      <p class="verse"><span class="num">196</span><span class="greek" lang="grc">δῶρα δʼ Ἀχιλλῆι φερέμεν τά κε θυμὸν ἰήνῃ.</span><br><span class="eng">and to bring gifts to Achilles, which may soothe his spirit.</span></p>
+      <p class="verse"><span class="num">197</span><span class="greek" lang="grc">ἀλλʼ ἄγε μοι τόδε εἰπὲ τί τοι φρεσὶν εἴδεται εἶναι;</span><br><span class="eng">But come, tell me this, what seems to you in your wits?</span></p>
+      <p class="verse"><span class="num">198</span><span class="greek" lang="grc">αἰνῶς γάρ μʼ αὐτόν γε μένος καὶ θυμὸς ἄνωγε</span><br><span class="eng">For terribly my own strength and spirit urge me</span></p>
+      <p class="verse"><span class="num">199</span><span class="greek" lang="grc">κεῖσʼ ἰέναι ἐπὶ νῆας ἔσω στρατὸν εὐρὺν Ἀχαιῶν.</span><br><span class="eng">to go there to the ships, into the wide host of the Achaeans.</span></p>
+      <p class="verse"><span class="num">200</span><span class="greek" lang="grc">Ὣς φάτο, κώκυσεν δὲ γυνὴ καὶ ἀμείβετο μύθῳ·</span><br><span class="eng">So he spoke, and the woman cried out and answered with a word:</span></p>
+      <p class="verse"><span class="num">201</span><span class="greek" lang="grc">ὤ μοι πῇ δή τοι φρένες οἴχονθʼ, ᾗς τὸ πάρος περ</span><br><span class="eng">Alas, where have your wits gone, for which you were famed</span></p>
+      <p class="verse"><span class="num">202</span><span class="greek" lang="grc">ἔκλεʼ ἐπʼ ἀνθρώπους ξείνους ἠδʼ οἷσιν ἀνάσσεις;</span><br><span class="eng">before among strangers and among those you rule?</span></p>
+      <p class="verse"><span class="num">203</span><span class="greek" lang="grc">πῶς ἐθέλεις ἐπὶ νῆας Ἀχαιῶν ἐλθέμεν οἶος</span><br><span class="eng">How do you wish to go alone to the ships of the Achaeans</span></p>
+      <p class="verse"><span class="num">204</span><span class="greek" lang="grc">ἀνδρὸς ἐς ὀφθαλμοὺς ὅς τοι πολέας τε καὶ ἐσθλοὺς</span><br><span class="eng">into the eyes of the man who killed many good</span></p>
+      <p class="verse"><span class="num">205</span><span class="greek" lang="grc">υἱέας ἐξενάριξε· σιδήρειόν νύ τοι ἦτορ.</span><br><span class="eng">sons of yours? You have an iron heart.</span></p>
+      <p class="verse"><span class="num">206</span><span class="greek" lang="grc">εἰ γάρ σʼ αἱρήσει καὶ ἐσόψεται ὀφθαλμοῖσιν</span><br><span class="eng">For if he takes you and sees you with his eyes,</span></p>
+      <p class="verse"><span class="num">207</span><span class="greek" lang="grc">ὠμηστὴς καὶ ἄπιστος ἀνὴρ ὅ γε οὔ σʼ ἐλεήσει,</span><br><span class="eng">that raw-eating and faithless man will not pity you,</span></p>
+      <p class="verse"><span class="num">208</span><span class="greek" lang="grc">οὐδέ τί σʼ αἰδέσεται. νῦν δὲ κλαίωμεν ἄνευθεν</span><br><span class="eng">nor respect you at all. But now let us weep apart,</span></p>
+      <p class="verse"><span class="num">209</span><span class="greek" lang="grc">ἥμενοι ἐν μεγάρῳ· τῷ δʼ ὥς ποθι Μοῖρα κραταιὴ</span><br><span class="eng">sitting in the hall; for so mighty Fate somewhere</span></p>
+      <p class="verse"><span class="num">210</span><span class="greek" lang="grc">γιγνομένῳ ἐπένησε λίνῳ, ὅτε μιν τέκον αὐτή,</span><br><span class="eng">spun for him with her thread at his birth, when I bore him,</span></p>
+      <p class="verse"><span class="num">211</span><span class="greek" lang="grc">ἀργίποδας κύνας ἆσαι ἑῶν ἀπάνευθε τοκήων</span><br><span class="eng">to glut the swift-footed dogs far from his parents</span></p>
+      <p class="verse"><span class="num">212</span><span class="greek" lang="grc">ἀνδρὶ πάρα κρατερῷ, τοῦ ἐγὼ μέσον ἧπαρ ἔχοιμι</span><br><span class="eng">with a strong man, whose liver in the middle I wish</span></p>
+      <p class="verse"><span class="num">213</span><span class="greek" lang="grc">ἐσθέμεναι προσφῦσα· τότʼ ἄντιτα ἔργα γένοιτο</span><br><span class="eng">I could fasten on and eat; then there would be requital</span></p>
+      <p class="verse"><span class="num">214</span><span class="greek" lang="grc">παιδὸς ἐμοῦ, ἐπεὶ οὔ ἑ κακιζόμενόν γε κατέκτα,</span><br><span class="eng">for my son, since he did not kill him playing the coward,</span></p>
+      <p class="verse"><span class="num">215</span><span class="greek" lang="grc">ἀλλὰ πρὸ Τρώων καὶ Τρωιάδων βαθυκόλπων</span><br><span class="eng">but standing before the Trojans and deep-bosomed Trojan women,</span></p>
+      <p class="verse"><span class="num">216</span><span class="greek" lang="grc">ἑσταότʼ οὔτε φόβου μεμνημένον οὔτʼ ἀλεωρῆς.</span><br><span class="eng">unmindful of flight or of shelter.</span></p>
+      <p class="verse"><span class="num">217</span><span class="greek" lang="grc">Τὴν δʼ αὖτε προσέειπε γέρων Πρίαμος θεοειδής·</span><br><span class="eng">And old Priam, godlike, spoke to her in turn:</span></p>
+      <p class="verse"><span class="num">218</span><span class="greek" lang="grc">μή μʼ ἐθέλοντʼ ἰέναι κατερύκανε, μὴ δέ μοι αὐτὴ</span><br><span class="eng">Do not hold me back as I wish to go, nor be yourself</span></p>
+      <p class="verse"><span class="num">219</span><span class="greek" lang="grc">ὄρνις ἐνὶ μεγάροισι κακὸς πέλευ· οὐδέ με πείσεις.</span><br><span class="eng">an ill-omened bird in my halls; you will not persuade me.</span></p>
+      <p class="verse"><span class="num">220</span><span class="greek" lang="grc">εἰ μὲν γάρ τίς μʼ ἄλλος ἐπιχθονίων ἐκέλευεν,</span><br><span class="eng">For if some other of earthly men had bidden me,</span></p>
+      <p class="verse"><span class="num">221</span><span class="greek" lang="grc">ἢ οἳ μάντιές εἰσι θυοσκόοι ἢ ἱερῆες,</span><br><span class="eng">either diviners or priests who watch sacrifices,</span></p>
+      <p class="verse"><span class="num">222</span><span class="greek" lang="grc">ψεῦδός κεν φαῖμεν καὶ νοσφιζοίμεθα μᾶλλον·</span><br><span class="eng">we should call it false and turn away the more;</span></p>
+      <p class="verse"><span class="num">223</span><span class="greek" lang="grc">νῦν δʼ, αὐτὸς γὰρ ἄκουσα θεοῦ καὶ ἐσέδρακον ἄντην,</span><br><span class="eng">but now, since I myself heard the god and looked him in the face,</span></p>
+      <p class="verse"><span class="num">224</span><span class="greek" lang="grc">εἶμι καὶ οὐχ ἅλιον ἔπος ἔσσεται. εἰ δέ μοι αἶσα</span><br><span class="eng">I will go, and his word shall not be in vain. And if it is my fate</span></p>
+      <p class="verse"><span class="num">225</span><span class="greek" lang="grc">τεθνάμεναι παρὰ νηυσὶν Ἀχαιῶν χαλκοχιτώνων</span><br><span class="eng">to die by the ships of the bronze-clad Achaeans,</span></p>
+      <p class="verse"><span class="num">226</span><span class="greek" lang="grc">βούλομαι· αὐτίκα γάρ με κατακτείνειεν Ἀχιλλεὺς</span><br><span class="eng">I am willing; at once may Achilles kill me</span></p>
+      <p class="verse"><span class="num">227</span><span class="greek" lang="grc">ἀγκὰς ἑλόντʼ ἐμὸν υἱόν, ἐπὴν γόου ἐξ ἔρον εἵην.</span><br><span class="eng">holding my son in his arms, when I have had my fill of lament.</span></p>
+      <p class="verse"><span class="num">228</span><span class="greek" lang="grc">Ἦ καὶ φωριαμῶν ἐπιθήματα κάλʼ ἀνέῳγεν·</span><br><span class="eng">He spoke, and opened the fair lids of the chests;</span></p>
+      <p class="verse"><span class="num">229</span><span class="greek" lang="grc">ἔνθεν δώδεκα μὲν περικαλλέας ἔξελε πέπλους,</span><br><span class="eng">from there he took out twelve very beautiful robes,</span></p>
+      <p class="verse"><span class="num">230</span><span class="greek" lang="grc">δώδεκα δʼ ἁπλοΐδας χλαίνας, τόσσους δὲ τάπητας,</span><br><span class="eng">twelve single cloaks, as many rugs,</span></p>
+      <p class="verse"><span class="num">231</span><span class="greek" lang="grc">τόσσα δὲ φάρεα λευκά, τόσους δʼ ἐπὶ τοῖσι χιτῶνας.</span><br><span class="eng">as many white mantles, and as many tunics besides.</span></p>
+      <p class="verse"><span class="num">232</span><span class="greek" lang="grc">χρυσοῦ δὲ στήσας ἔφερεν δέκα πάντα τάλαντα,</span><br><span class="eng">And he weighed out and brought ten talents of gold in all,</span></p>
+      <p class="verse"><span class="num">233</span><span class="greek" lang="grc">ἐκ δὲ δύʼ αἴθωνας τρίποδας, πίσυρας δὲ λέβητας,</span><br><span class="eng">and two blazing tripods, and four cauldrons,</span></p>
+      <p class="verse"><span class="num">234</span><span class="greek" lang="grc">ἐκ δὲ δέπας περικαλλές, ὅ οἱ Θρῇκες πόρον ἄνδρες</span><br><span class="eng">and a very beautiful cup, which Thracian men gave him</span></p>
+      <p class="verse"><span class="num">235</span><span class="greek" lang="grc">ἐξεσίην ἐλθόντι μέγα κτέρας· οὐδέ νυ τοῦ περ</span><br><span class="eng">when he went on an embassy, a great treasure; nor even this</span></p>
+      <p class="verse"><span class="num">236</span><span class="greek" lang="grc">φείσατʼ ἐνὶ μεγάροις ὃ γέρων, περὶ δʼ ἤθελε θυμῷ</span><br><span class="eng">did the old man spare in his halls; for he greatly wished in heart</span></p>
+      <p class="verse"><span class="num">237</span><span class="greek" lang="grc">λύσασθαι φίλον υἱόν. ὃ δὲ Τρῶας μὲν ἅπαντας</span><br><span class="eng">to ransom his dear son. And he drove all the Trojans</span></p>
+      <p class="verse"><span class="num">238</span><span class="greek" lang="grc">αἰθούσης ἀπέεργεν ἔπεσσʼ αἰσχροῖσιν ἐνίσσων·</span><br><span class="eng">from the portico, scolding them with shameful words:</span></p>
+      <p class="verse"><span class="num">239</span><span class="greek" lang="grc">ἔρρετε λωβητῆρες ἐλεγχέες· οὔ νυ καὶ ὑμῖν</span><br><span class="eng">Be gone, disgraceful wretches! Have you no mourning</span></p>
+      <p class="verse"><span class="num">240</span><span class="greek" lang="grc">οἴκοι ἔνεστι γόος, ὅτι μʼ ἤλθετε κηδήσοντες;</span><br><span class="eng">at home, that you come to trouble me?</span></p>
+      <p class="verse"><span class="num">241</span><span class="greek" lang="grc">ἦ ὀνόσασθʼ ὅτι μοι Κρονίδης Ζεὺς ἄλγεʼ ἔδωκε</span><br><span class="eng">Is it too little that Cronus&#x27; son Zeus has given me pains,</span></p>
+      <p class="verse"><span class="num">242</span><span class="greek" lang="grc">παῖδʼ ὀλέσαι τὸν ἄριστον; ἀτὰρ γνώσεσθε καὶ ὔμμες·</span><br><span class="eng">to lose my best son? You too will learn it;</span></p>
+      <p class="verse"><span class="num">243</span><span class="greek" lang="grc">ῥηίτεροι γὰρ μᾶλλον Ἀχαιοῖσιν δὴ ἔσεσθε</span><br><span class="eng">for you will be easier for the Achaeans to kill</span></p>
+      <p class="verse"><span class="num">244</span><span class="greek" lang="grc">κείνου τεθνηῶτος ἐναιρέμεν. αὐτὰρ ἔγωγε</span><br><span class="eng">now that he is dead. But I, before I see</span></p>
+      <p class="verse"><span class="num">245</span><span class="greek" lang="grc">πρὶν ἀλαπαζομένην τε πόλιν κεραϊζομένην τε</span><br><span class="eng">the city sacked and plundered with my eyes,</span></p>
+      <p class="verse"><span class="num">246</span><span class="greek" lang="grc">ὀφθαλμοῖσιν ἰδεῖν βαίην δόμον Ἄιδος εἴσω.</span><br><span class="eng">may I go into the house of Hades.</span></p>
+      <p class="verse"><span class="num">247</span><span class="greek" lang="grc">Ἦ καὶ σκηπανίῳ δίεπʼ ἀνέρας· οἳ δʼ ἴσαν ἔξω</span><br><span class="eng">He spoke, and drove the men off with his staff; and they went out</span></p>
+      <p class="verse"><span class="num">248</span><span class="greek" lang="grc">σπερχομένοιο γέροντος· ὃ δʼ υἱάσιν οἷσιν ὁμόκλα</span><br><span class="eng">before the hurrying old man; and he shouted at his sons,</span></p>
+      <p class="verse"><span class="num">249</span><span class="greek" lang="grc">νεικείων Ἕλενόν τε Πάριν τʼ Ἀγάθωνά τε δῖον</span><br><span class="eng">reproaching Helenus and Paris and godlike Agathon</span></p>
+      <p class="verse"><span class="num">250</span><span class="greek" lang="grc">Πάμμονά τʼ Ἀντίφονόν τε βοὴν ἀγαθόν τε Πολίτην</span><br><span class="eng">and Pammon and Antiphonus and Polites good at the war-cry</span></p>
+      <p class="verse"><span class="num">251</span><span class="greek" lang="grc">Δηίφοβόν τε καὶ Ἱππόθοον καὶ δῖον Ἀγαυόν·</span><br><span class="eng">and Deiphobus and Hippothous and noble Agauus;</span></p>
+      <p class="verse"><span class="num">252</span><span class="greek" lang="grc">ἐννέα τοῖς ὃ γεραιὸς ὁμοκλήσας ἐκέλευε·</span><br><span class="eng">to these nine the old man called out and commanded:</span></p>
+      <p class="verse"><span class="num">253</span><span class="greek" lang="grc">σπεύσατέ μοι κακὰ τέκνα κατηφόνες· αἴθʼ ἅμα πάντες</span><br><span class="eng">Hurry, you bad children, shameful ones; would that all of you together</span></p>
+      <p class="verse"><span class="num">254</span><span class="greek" lang="grc">Ἕκτορος ὠφέλετʼ ἀντὶ θοῇς ἐπὶ νηυσὶ πεφάσθαι.</span><br><span class="eng">had been killed at the swift ships instead of Hector.</span></p>
+      <p class="verse"><span class="num">255</span><span class="greek" lang="grc">ὤ μοι ἐγὼ πανάποτμος, ἐπεὶ τέκον υἷας ἀρίστους</span><br><span class="eng">Alas, wholly ill-fated am I, since I begot the best sons</span></p>
+      <p class="verse"><span class="num">256</span><span class="greek" lang="grc">Τροίῃ ἐν εὐρείῃ, τῶν δʼ οὔ τινά φημι λελεῖφθαι,</span><br><span class="eng">in broad Troy, and of them I say not one is left,</span></p>
+      <p class="verse"><span class="num">257</span><span class="greek" lang="grc">Μήστορά τʼ ἀντίθεον καὶ Τρωίλον ἱππιοχάρμην</span><br><span class="eng">godlike Mestor and Troilus the chariot-fighter</span></p>
+      <p class="verse"><span class="num">258</span><span class="greek" lang="grc">Ἕκτορά θʼ, ὃς θεὸς ἔσκε μετʼ ἀνδράσιν, οὐδὲ ἐῴκει</span><br><span class="eng">and Hector, who was a god among men, nor did he seem</span></p>
+      <p class="verse"><span class="num">259</span><span class="greek" lang="grc">ἀνδρός γε θνητοῦ πάις ἔμμεναι ἀλλὰ θεοῖο.</span><br><span class="eng">the child of a mortal man, but of a god.</span></p>
+      <p class="verse"><span class="num">260</span><span class="greek" lang="grc">τοὺς μὲν ἀπώλεσʼ Ἄρης, τὰ δʼ ἐλέγχεα πάντα λέλειπται</span><br><span class="eng">These Ares destroyed, and all the shameful ones are left,</span></p>
+      <p class="verse"><span class="num">261</span><span class="greek" lang="grc">ψεῦσταί τʼ ὀρχησταί τε χοροιτυπίῃσιν ἄριστοι</span><br><span class="eng">liars and dancers, best at stamping the dance,</span></p>
+      <p class="verse"><span class="num">262</span><span class="greek" lang="grc">ἀρνῶν ἠδʼ ἐρίφων ἐπιδήμιοι ἁρπακτῆρες.</span><br><span class="eng">robbers of lambs and kids from their own people.</span></p>
+      <p class="verse"><span class="num">263</span><span class="greek" lang="grc">οὐκ ἂν δή μοι ἄμαξαν ἐφοπλίσσαιτε τάχιστα,</span><br><span class="eng">Will you not at once make ready the wagon for me,</span></p>
+      <p class="verse"><span class="num">264</span><span class="greek" lang="grc">ταῦτά τε πάντʼ ἐπιθεῖτε, ἵνα πρήσσωμεν ὁδοῖο;</span><br><span class="eng">and put all these things on it, that we may accomplish the journey?</span></p>
+      <p class="verse"><span class="num">265</span><span class="greek" lang="grc">Ὣς ἔφαθʼ, οἳ δʼ ἄρα πατρὸς ὑποδείσαντες ὁμοκλὴν</span><br><span class="eng">So he spoke, and they, fearing their father&#x27;s shout,</span></p>
+      <p class="verse"><span class="num">266</span><span class="greek" lang="grc">ἐκ μὲν ἄμαξαν ἄειραν ἐΰτροχον ἡμιονείην</span><br><span class="eng">lifted out the well-wheeled mule wagon,</span></p>
+      <p class="verse"><span class="num">267</span><span class="greek" lang="grc">καλὴν πρωτοπαγέα, πείρινθα δὲ δῆσαν ἐπʼ αὐτῆς,</span><br><span class="eng">fair, newly joined, and bound the wicker box on it,</span></p>
+      <p class="verse"><span class="num">268</span><span class="greek" lang="grc">κὰδ δʼ ἀπὸ πασσαλόφι ζυγὸν ᾕρεον ἡμιόνειον</span><br><span class="eng">and took down from its peg the boxwood mule yoke,</span></p>
+      <p class="verse"><span class="num">269</span><span class="greek" lang="grc">πύξινον ὀμφαλόεν εὖ οἰήκεσσιν ἀρηρός·</span><br><span class="eng">knobbed, well fitted with rings for the reins;</span></p>
+      <p class="verse"><span class="num">270</span><span class="greek" lang="grc">ἐκ δʼ ἔφερον ζυγόδεσμον ἅμα ζυγῷ ἐννεάπηχυ.</span><br><span class="eng">and they brought out the yoke-band along with the nine-cubit yoke.</span></p>
+      <p class="verse"><span class="num">271</span><span class="greek" lang="grc">καὶ τὸ μὲν εὖ κατέθηκαν ἐϋξέστῳ ἐπὶ ῥυμῷ</span><br><span class="eng">And they laid the yoke well on the well-polished pole</span></p>
+      <p class="verse"><span class="num">272</span><span class="greek" lang="grc">πέζῃ ἔπι πρώτῃ, ἐπὶ δὲ κρίκον ἕστορι βάλλον,</span><br><span class="eng">at its front end, and put the ring on the peg,</span></p>
+      <p class="verse"><span class="num">273</span><span class="greek" lang="grc">τρὶς δʼ ἑκάτερθεν ἔδησαν ἐπʼ ὀμφαλόν, αὐτὰρ ἔπειτα</span><br><span class="eng">and thrice on each side they bound it to the knob, and then</span></p>
+      <p class="verse"><span class="num">274</span><span class="greek" lang="grc">ἑξείης κατέδησαν, ὑπὸ γλωχῖνα δʼ ἔκαμψαν.</span><br><span class="eng">bound it in order, and bent the tongue under it.</span></p>
+      <p class="verse"><span class="num">275</span><span class="greek" lang="grc">ἐκ θαλάμου δὲ φέροντες ἐϋξέστης ἐπʼ ἀπήνης</span><br><span class="eng">And bringing from the chamber on the well-polished wagon</span></p>
+      <p class="verse"><span class="num">276</span><span class="greek" lang="grc">νήεον Ἑκτορέης κεφαλῆς ἀπερείσιʼ ἄποινα,</span><br><span class="eng">they piled the immeasurable ransom for Hector&#x27;s head,</span></p>
+      <p class="verse"><span class="num">277</span><span class="greek" lang="grc">ζεῦξαν δʼ ἡμιόνους κρατερώνυχας ἐντεσιεργούς,</span><br><span class="eng">and yoked the strong-hooved harness-working mules,</span></p>
+      <p class="verse"><span class="num">278</span><span class="greek" lang="grc">τούς ῥά ποτε Πριάμῳ Μυσοὶ δόσαν ἀγλαὰ δῶρα.</span><br><span class="eng">which the Mysians once gave Priam as splendid gifts;</span></p>
+      <p class="verse"><span class="num">279</span><span class="greek" lang="grc">ἵππους δὲ Πριάμῳ ὕπαγον ζυγόν, οὓς ὃ γεραιὸς</span><br><span class="eng">and under Priam&#x27;s yoke they led horses, which the old man</span></p>
+      <p class="verse"><span class="num">280</span><span class="greek" lang="grc">αὐτὸς ἔχων ἀτίταλλεν ἐϋξέστῃ ἐπὶ φάτνῃ.</span><br><span class="eng">himself kept and fed at the well-polished manger.</span></p>
+      <p class="verse"><span class="num">281</span><span class="greek" lang="grc">Τὼ μὲν ζευγνύσθην ἐν δώμασιν ὑψηλοῖσι</span><br><span class="eng">These two were being yoked in the high house,</span></p>
+      <p class="verse"><span class="num">282</span><span class="greek" lang="grc">κῆρυξ καὶ Πρίαμος πυκινὰ φρεσὶ μήδεʼ ἔχοντες·</span><br><span class="eng">the herald and Priam, with shrewd counsels in their wits;</span></p>
+      <p class="verse"><span class="num">283</span><span class="greek" lang="grc">ἀγχίμολον δέ σφʼ ἦλθʼ Ἑκάβη τετιηότι θυμῷ</span><br><span class="eng">and near them came Hecuba with grieving heart,</span></p>
+      <p class="verse"><span class="num">284</span><span class="greek" lang="grc">οἶνον ἔχουσʼ ἐν χειρὶ μελίφρονα δεξιτερῆφι</span><br><span class="eng">holding honey-sweet wine in her right hand</span></p>
+      <p class="verse"><span class="num">285</span><span class="greek" lang="grc">χρυσέῳ ἐν δέπαϊ, ὄφρα λείψαντε κιοίτην·</span><br><span class="eng">in a golden cup, that they might pour and depart;</span></p>
+      <p class="verse"><span class="num">286</span><span class="greek" lang="grc">στῆ δʼ ἵππων προπάροιθεν ἔπος τʼ ἔφατʼ ἔκ τʼ ὀνόμαζε·</span><br><span class="eng">and she stood before the horses and spoke and named him:</span></p>
+      <p class="verse"><span class="num">287</span><span class="greek" lang="grc">τῆ σπεῖσον Διὶ πατρί, καὶ εὔχεο οἴκαδʼ ἱκέσθαι</span><br><span class="eng">Here, pour to father Zeus, and pray to come home</span></p>
+      <p class="verse"><span class="num">288</span><span class="greek" lang="grc">ἂψ ἐκ δυσμενέων ἀνδρῶν, ἐπεὶ ἂρ σέ γε θυμὸς</span><br><span class="eng">again from the hostile men, since your spirit</span></p>
+      <p class="verse"><span class="num">289</span><span class="greek" lang="grc">ὀτρύνει ἐπὶ νῆας ἐμεῖο μὲν οὐκ ἐθελούσης.</span><br><span class="eng">urges you to the ships, though I am unwilling.</span></p>
+      <p class="verse"><span class="num">290</span><span class="greek" lang="grc">ἀλλʼ εὔχεο σύ γʼ ἔπειτα κελαινεφέι Κρονίωνι</span><br><span class="eng">But pray then to the dark-clouded son of Cronus,</span></p>
+      <p class="verse"><span class="num">291</span><span class="greek" lang="grc">Ἰδαίῳ, ὅς τε Τροίην κατὰ πᾶσαν ὁρᾶται,</span><br><span class="eng">Idaean, who looks down over all Troy,</span></p>
+      <p class="verse"><span class="num">292</span><span class="greek" lang="grc">αἴτει δʼ οἰωνὸν ταχὺν ἄγγελον, ὅς τέ οἱ αὐτῷ</span><br><span class="eng">and ask for a swift bird as messenger, which to him</span></p>
+      <p class="verse"><span class="num">293</span><span class="greek" lang="grc">φίλτατος οἰωνῶν, καί εὑ κράτος ἐστὶ μέγιστον,</span><br><span class="eng">is dearest of birds, and his strength is greatest,</span></p>
+      <p class="verse"><span class="num">294</span><span class="greek" lang="grc">δεξιόν, ὄφρά μιν αὐτὸς ἐν ὀφθαλμοῖσι νοήσας</span><br><span class="eng">on the right, that you yourself, seeing it with your eyes,</span></p>
+      <p class="verse"><span class="num">295</span><span class="greek" lang="grc">τῷ πίσυνος ἐπὶ νῆας ἴῃς Δαναῶν ταχυπώλων.</span><br><span class="eng">and trusting in it, may go to the ships of the swift-foaled Danaans.</span></p>
+      <p class="verse"><span class="num">296</span><span class="greek" lang="grc">εἰ δέ τοι οὐ δώσει ἑὸν ἄγγελον εὐρύοπα Ζεύς,</span><br><span class="eng">But if wide-voiced Zeus will not give you his messenger,</span></p>
+      <p class="verse"><span class="num">297</span><span class="greek" lang="grc">οὐκ ἂν ἔγωγέ σʼ ἔπειτα ἐποτρύνουσα κελοίμην</span><br><span class="eng">I would not then urge you on and bid you</span></p>
+      <p class="verse"><span class="num">298</span><span class="greek" lang="grc">νῆας ἐπʼ Ἀργείων ἰέναι μάλα περ μεμαῶτα.</span><br><span class="eng">go to the ships of the Argives, though you are very eager.</span></p>
+      <p class="verse"><span class="num">299</span><span class="greek" lang="grc">Τὴν δʼ ἀπαμειβόμενος προσέφη Πρίαμος θεοειδής·</span><br><span class="eng">And answering her Priam, godlike, said:</span></p>
+      <p class="verse"><span class="num">300</span><span class="greek" lang="grc">ὦ γύναι οὐ μέν τοι τόδʼ ἐφιεμένῃ ἀπιθήσω.</span><br><span class="eng">Woman, I will not disobey you in this you urge;</span></p>
+      <p class="verse"><span class="num">301</span><span class="greek" lang="grc">ἐσθλὸν γὰρ Διὶ χεῖρας ἀνασχέμεν αἴ κʼ ἐλεήσῃ.</span><br><span class="eng">for it is good to lift the hands to Zeus, if he will pity.</span></p>
+      <p class="verse"><span class="num">302</span><span class="greek" lang="grc">Ἦ ῥα καὶ ἀμφίπολον ταμίην ὄτρυνʼ ὃ γεραιὸς</span><br><span class="eng">He spoke, and the old man bade the housekeeper-attendant</span></p>
+      <p class="verse"><span class="num">303</span><span class="greek" lang="grc">χερσὶν ὕδωρ ἐπιχεῦαι ἀκήρατον· ἣ δὲ παρέστη</span><br><span class="eng">pour clear water over his hands; and she stood by,</span></p>
+      <p class="verse"><span class="num">304</span><span class="greek" lang="grc">χέρνιβον ἀμφίπολος πρόχοόν θʼ ἅμα χερσὶν ἔχουσα.</span><br><span class="eng">an attendant holding a basin and ewer in her hands.</span></p>
+      <p class="verse"><span class="num">305</span><span class="greek" lang="grc">νιψάμενος δὲ κύπελλον ἐδέξατο ἧς ἀλόχοιο·</span><br><span class="eng">And having washed, he took the cup from his wife;</span></p>
+      <p class="verse"><span class="num">306</span><span class="greek" lang="grc">εὔχετʼ ἔπειτα στὰς μέσῳ ἕρκεϊ, λεῖβε δὲ οἶνον</span><br><span class="eng">then he prayed, standing in the middle of the court, and poured wine,</span></p>
+      <p class="verse"><span class="num">307</span><span class="greek" lang="grc">οὐρανὸν εἰσανιδών, καὶ φωνήσας ἔπος ηὔδα·</span><br><span class="eng">looking up to heaven, and speaking said:</span></p>
+      <p class="verse"><span class="num">308</span><span class="greek" lang="grc">Ζεῦ πάτερ Ἴδηθεν μεδέων κύδιστε μέγιστε</span><br><span class="eng">Father Zeus, ruling from Ida, most glorious, greatest,</span></p>
+      <p class="verse"><span class="num">309</span><span class="greek" lang="grc">δός μʼ ἐς Ἀχιλλῆος φίλον ἐλθεῖν ἠδʼ ἐλεεινόν,</span><br><span class="eng">grant that I come to Achilles dear and pitied,</span></p>
+      <p class="verse"><span class="num">310</span><span class="greek" lang="grc">πέμψον δʼ οἰωνὸν ταχὺν ἄγγελον, ὅς τε σοὶ αὐτῷ</span><br><span class="eng">and send a swift bird as messenger, which to you yourself</span></p>
+      <p class="verse"><span class="num">311</span><span class="greek" lang="grc">φίλτατος οἰωνῶν, καί εὑ κράτος ἐστὶ μέγιστον,</span><br><span class="eng">is dearest of birds, and its strength is greatest,</span></p>
+      <p class="verse"><span class="num">312</span><span class="greek" lang="grc">δεξιόν, ὄφρά μιν αὐτὸς ἐν ὀφθαλμοῖσι νοήσας</span><br><span class="eng">on the right, that I myself, seeing it with my eyes,</span></p>
+      <p class="verse"><span class="num">313</span><span class="greek" lang="grc">τῷ πίσυνος ἐπὶ νῆας ἴω Δαναῶν ταχυπώλων.</span><br><span class="eng">and trusting in it, may go to the ships of the swift-foaled Danaans.</span></p>
+      <p class="verse"><span class="num">314</span><span class="greek" lang="grc">Ὣς ἔφατʼ εὐχόμενος, τοῦ δʼ ἔκλυε μητίετα Ζεὺς</span><br><span class="eng">So he spoke praying, and Zeus of counsel heard him,</span></p>
+      <p class="verse"><span class="num">315</span><span class="greek" lang="grc">αὐτίκα δʼ αἰετὸν ἧκε τελειότατον πετεηνῶν</span><br><span class="eng">and at once sent an eagle, the most perfect of winged things,</span></p>
+      <p class="verse"><span class="num">316</span><span class="greek" lang="grc">μόρφνον θηρητῆρʼ ὃν καὶ περκνὸν καλέουσιν.</span><br><span class="eng">the dusky hunter, which they call also the dark-spotted.</span></p>
+      <p class="verse"><span class="num">317</span><span class="greek" lang="grc">ὅσση δʼ ὑψορόφοιο θύρη θαλάμοιο τέτυκται</span><br><span class="eng">As wide as the door of a high-roofed chamber</span></p>
+      <p class="verse"><span class="num">318</span><span class="greek" lang="grc">ἀνέρος ἀφνειοῖο ἐῢ κληῖσʼ ἀραρυῖα,</span><br><span class="eng">of a rich man, well fitted with bolts,</span></p>
+      <p class="verse"><span class="num">319</span><span class="greek" lang="grc">τόσσʼ ἄρα τοῦ ἑκάτερθεν ἔσαν πτερά· εἴσατο δέ σφι</span><br><span class="eng">so wide on either side were its wings; and it appeared to them</span></p>
+      <p class="verse"><span class="num">320</span><span class="greek" lang="grc">δεξιὸς ἀΐξας διὰ ἄστεος· οἳ δὲ ἰδόντες</span><br><span class="eng">on the right, darting over the city; and they, seeing it,</span></p>
+      <p class="verse"><span class="num">321</span><span class="greek" lang="grc">γήθησαν, καὶ πᾶσιν ἐνὶ φρεσὶ θυμὸς ἰάνθη.</span><br><span class="eng">rejoiced, and the spirit in the breasts of all was gladdened.</span></p>
+      <p class="verse"><span class="num">322</span><span class="greek" lang="grc">Σπερχόμενος δʼ ὃ γεραιὸς ἑοῦ ἐπεβήσετο δίφρου,</span><br><span class="eng">And hurrying, the old man mounted his chariot,</span></p>
+      <p class="verse"><span class="num">323</span><span class="greek" lang="grc">ἐκ δʼ ἔλασε προθύροιο καὶ αἰθούσης ἐριδούπου.</span><br><span class="eng">and drove out of the forecourt and the loud-resounding portico.</span></p>
+      <p class="verse"><span class="num">324</span><span class="greek" lang="grc">πρόσθε μὲν ἡμίονοι ἕλκον τετράκυκλον ἀπήνην,</span><br><span class="eng">In front the mules drew the four-wheeled wagon,</span></p>
+      <p class="verse"><span class="num">325</span><span class="greek" lang="grc">τὰς Ἰδαῖος ἔλαυνε δαΐφρων· αὐτὰρ ὄπισθεν</span><br><span class="eng">which war-minded Idaeus drove; and behind</span></p>
+      <p class="verse"><span class="num">326</span><span class="greek" lang="grc">ἵπποι, τοὺς ὃ γέρων ἐφέπων μάστιγι κέλευε</span><br><span class="eng">the horses, which the old man drove, urging with the whip,</span></p>
+      <p class="verse"><span class="num">327</span><span class="greek" lang="grc">καρπαλίμως κατὰ ἄστυ· φίλοι δʼ ἅμα πάντες ἕποντο</span><br><span class="eng">quickly through the city; and all his friends followed</span></p>
+      <p class="verse"><span class="num">328</span><span class="greek" lang="grc">πόλλʼ ὀλοφυρόμενοι ὡς εἰ θάνατον δὲ κιόντα.</span><br><span class="eng">lamenting greatly, as if he were going to his death.</span></p>
+      <p class="verse"><span class="num">329</span><span class="greek" lang="grc">οἳ δʼ ἐπεὶ οὖν πόλιος κατέβαν, πεδίον δʼ ἀφίκοντο,</span><br><span class="eng">And when they had come down from the city and reached the plain,</span></p>
+      <p class="verse"><span class="num">330</span><span class="greek" lang="grc">οἳ μὲν ἄρʼ ἄψορροι προτὶ Ἴλιον ἀπονέοντο</span><br><span class="eng">those went back toward Ilios,</span></p>
+      <p class="verse"><span class="num">331</span><span class="greek" lang="grc">παῖδες καὶ γαμβροί, τὼ δʼ οὐ λάθον εὐρύοπα Ζῆν</span><br><span class="eng">his sons and sons-in-law; and the two did not escape wide-voiced Zeus</span></p>
+      <p class="verse"><span class="num">332</span><span class="greek" lang="grc">ἐς πεδίον προφανέντε· ἰδὼν δʼ ἐλέησε γέροντα,</span><br><span class="eng">as they appeared on the plain; and seeing, he pitied the old man,</span></p>
+      <p class="verse"><span class="num">333</span><span class="greek" lang="grc">αἶψα δʼ ἄρʼ Ἑρμείαν υἱὸν φίλον ἀντίον ηὔδα·</span><br><span class="eng">and at once spoke to Hermes, his dear son:</span></p>
+      <p class="verse"><span class="num">334</span><span class="greek" lang="grc">Ἑρμεία, σοὶ γάρ τε μάλιστά γε φίλτατόν ἐστιν</span><br><span class="eng">Hermes, for to you above all it is dearest</span></p>
+      <p class="verse"><span class="num">335</span><span class="greek" lang="grc">ἀνδρὶ ἑταιρίσσαι, καί τʼ ἔκλυες ᾧ κʼ ἐθέλῃσθα,</span><br><span class="eng">to befriend a man, and you hear whom you will,</span></p>
+      <p class="verse"><span class="num">336</span><span class="greek" lang="grc">βάσκʼ ἴθι καὶ Πρίαμον κοίλας ἐπὶ νῆας Ἀχαιῶν</span><br><span class="eng">go, and lead Priam to the hollow ships of the Achaeans</span></p>
+      <p class="verse"><span class="num">337</span><span class="greek" lang="grc">ὣς ἄγαγʼ, ὡς μήτʼ ἄρ τις ἴδῃ μήτʼ ἄρ τε νοήσῃ</span><br><span class="eng">so that none sees and none perceives him</span></p>
+      <p class="verse"><span class="num">338</span><span class="greek" lang="grc">τῶν ἄλλων Δαναῶν, πρὶν Πηλεΐωνα δʼ ἱκέσθαι.</span><br><span class="eng">of the other Danaans, until he reaches the son of Peleus.</span></p>
+      <p class="verse"><span class="num">339</span><span class="greek" lang="grc">Ὣς ἔφατʼ, οὐδʼ ἀπίθησε διάκτορος Ἀργεϊφόντης.</span><br><span class="eng">So he spoke, and the guide Argus-slayer did not disobey.</span></p>
+      <p class="verse"><span class="num">340</span><span class="greek" lang="grc">αὐτίκʼ ἔπειθʼ ὑπὸ ποσσὶν ἐδήσατο καλὰ πέδιλα</span><br><span class="eng">At once he bound on his feet the fair sandals,</span></p>
+      <p class="verse"><span class="num">341</span><span class="greek" lang="grc">ἀμβρόσια χρύσεια, τά μιν φέρον ἠμὲν ἐφʼ ὑγρὴν</span><br><span class="eng">ambrosial, golden, which bore him over the water</span></p>
+      <p class="verse"><span class="num">342</span><span class="greek" lang="grc">ἠδʼ ἐπʼ ἀπείρονα γαῖαν ἅμα πνοιῇς ἀνέμοιο·</span><br><span class="eng">and over the boundless earth with the blasts of the wind;</span></p>
+      <p class="verse"><span class="num">343</span><span class="greek" lang="grc">εἵλετο δὲ ῥάβδον, τῇ τʼ ἀνδρῶν ὄμματα θέλγει</span><br><span class="eng">and he took his wand, with which he charms the eyes of men</span></p>
+      <p class="verse"><span class="num">344</span><span class="greek" lang="grc">ὧν ἐθέλει, τοὺς δʼ αὖτε καὶ ὑπνώοντας ἐγείρει·</span><br><span class="eng">whom he wishes, and wakes again those who sleep;</span></p>
+      <p class="verse"><span class="num">345</span><span class="greek" lang="grc">τὴν μετὰ χερσὶν ἔχων πέτετο κρατὺς Ἀργεϊφόντης.</span><br><span class="eng">holding this in his hands, strong Argus-slayer flew.</span></p>
+      <p class="verse"><span class="num">346</span><span class="greek" lang="grc">αἶψα δʼ ἄρα Τροίην τε καὶ Ἑλλήσποντον ἵκανε,</span><br><span class="eng">Quickly he came to Troy and the Hellespont,</span></p>
+      <p class="verse"><span class="num">347</span><span class="greek" lang="grc">βῆ δʼ ἰέναι κούρῳ αἰσυμνητῆρι ἐοικὼς</span><br><span class="eng">and went like a young prince,</span></p>
+      <p class="verse"><span class="num">348</span><span class="greek" lang="grc">πρῶτον ὑπηνήτῃ, τοῦ περ χαριεστάτη ἥβη.</span><br><span class="eng">with the first beard, whose youth is most graceful.</span></p>
+      <p class="verse"><span class="num">349</span><span class="greek" lang="grc">Οἳ δʼ ἐπεὶ οὖν μέγα σῆμα παρὲξ Ἴλοιο ἔλασσαν,</span><br><span class="eng">And when they had driven past the great tomb of Ilus,</span></p>
+      <p class="verse"><span class="num">350</span><span class="greek" lang="grc">στῆσαν ἄρʼ ἡμιόνους τε καὶ ἵππους ὄφρα πίοιεν</span><br><span class="eng">they stopped the mules and horses to drink</span></p>
+      <p class="verse"><span class="num">351</span><span class="greek" lang="grc">ἐν ποταμῷ· δὴ γὰρ καὶ ἐπὶ κνέφας ἤλυθε γαῖαν.</span><br><span class="eng">in the river; for darkness had come over the earth.</span></p>
+      <p class="verse"><span class="num">352</span><span class="greek" lang="grc">τὸν δʼ ἐξ ἀγχιμόλοιο ἰδὼν ἐφράσσατο κῆρυξ</span><br><span class="eng">And the herald, seeing him from near by, perceived</span></p>
+      <p class="verse"><span class="num">353</span><span class="greek" lang="grc">Ἑρμείαν, ποτὶ δὲ Πρίαμον φάτο φώνησέν τε·</span><br><span class="eng">Hermes, and spoke to Priam and said:</span></p>
+      <p class="verse"><span class="num">354</span><span class="greek" lang="grc">φράζεο Δαρδανίδη· φραδέος νόου ἔργα τέτυκται.</span><br><span class="eng">Consider, Dardanian; this needs a clear mind.</span></p>
+      <p class="verse"><span class="num">355</span><span class="greek" lang="grc">ἄνδρʼ ὁρόω, τάχα δʼ ἄμμε διαρραίσεσθαι ὀΐω.</span><br><span class="eng">I see a man, and I think we shall soon be torn apart.</span></p>
+      <p class="verse"><span class="num">356</span><span class="greek" lang="grc">ἀλλʼ ἄγε δὴ φεύγωμεν ἐφʼ ἵππων, ἤ μιν ἔπειτα</span><br><span class="eng">But come, let us flee on the horses, or else</span></p>
+      <p class="verse"><span class="num">357</span><span class="greek" lang="grc">γούνων ἁψάμενοι λιτανεύσομεν αἴ κʼ ἐλεήσῃ.</span><br><span class="eng">clasp his knees and beseech him, if he will pity.</span></p>
+      <p class="verse"><span class="num">358</span><span class="greek" lang="grc">Ὣς φάτο, σὺν δὲ γέροντι νόος χύτο, δείδιε δʼ αἰνῶς,</span><br><span class="eng">So he spoke, and the old man&#x27;s mind was confounded, and he feared terribly,</span></p>
+      <p class="verse"><span class="num">359</span><span class="greek" lang="grc">ὀρθαὶ δὲ τρίχες ἔσταν ἐνὶ γναμπτοῖσι μέλεσσι,</span><br><span class="eng">and the hair stood up on his bent limbs,</span></p>
+      <p class="verse"><span class="num">360</span><span class="greek" lang="grc">στῆ δὲ ταφών· αὐτὸς δʼ ἐριούνιος ἐγγύθεν ἐλθὼν</span><br><span class="eng">and he stood dazed; but the greatly-helpful god himself coming near</span></p>
+      <p class="verse"><span class="num">361</span><span class="greek" lang="grc">χεῖρα γέροντος ἑλὼν ἐξείρετο καὶ προσέειπε·</span><br><span class="eng">took the old man&#x27;s hand and questioned him and said:</span></p>
+      <p class="verse"><span class="num">362</span><span class="greek" lang="grc">πῇ πάτερ ὧδʼ ἵππους τε καὶ ἡμιόνους ἰθύνεις</span><br><span class="eng">Where, father, do you drive horses and mules like this</span></p>
+      <p class="verse"><span class="num">363</span><span class="greek" lang="grc">νύκτα διʼ ἀμβροσίην, ὅτε θʼ εὕδουσι βροτοὶ ἄλλοι;</span><br><span class="eng">through the ambrosial night, when other mortals sleep?</span></p>
+      <p class="verse"><span class="num">364</span><span class="greek" lang="grc">οὐδὲ σύ γʼ ἔδεισας μένεα πνείοντας Ἀχαιούς,</span><br><span class="eng">Do you not fear the Achaeans breathing fury,</span></p>
+      <p class="verse"><span class="num">365</span><span class="greek" lang="grc">οἵ τοι δυσμενέες καὶ ἀνάρσιοι ἐγγὺς ἔασι;</span><br><span class="eng">who are hostile to you and unfriendly and near?</span></p>
+      <p class="verse"><span class="num">366</span><span class="greek" lang="grc">τῶν εἴ τίς σε ἴδοιτο θοὴν διὰ νύκτα μέλαιναν</span><br><span class="eng">If one of them should see you through the swift black night</span></p>
+      <p class="verse"><span class="num">367</span><span class="greek" lang="grc">τοσσάδʼ ὀνείατʼ ἄγοντα, τίς ἂν δή τοι νόος εἴη;</span><br><span class="eng">carrying so many goods, what would your mind be?</span></p>
+      <p class="verse"><span class="num">368</span><span class="greek" lang="grc">οὔτʼ αὐτὸς νέος ἐσσί, γέρων δέ τοι οὗτος ὀπηδεῖ,</span><br><span class="eng">You are not young yourself, and this one who follows you is old,</span></p>
+      <p class="verse"><span class="num">369</span><span class="greek" lang="grc">ἄνδρʼ ἀπαμύνασθαι, ὅτε τις πρότερος χαλεπήνῃ.</span><br><span class="eng">to fend off a man, when someone first attacks.</span></p>
+      <p class="verse"><span class="num">370</span><span class="greek" lang="grc">ἀλλʼ ἐγὼ οὐδέν σε ῥέξω κακά, καὶ δέ κεν ἄλλον</span><br><span class="eng">But I will do you no harm, and I would even ward off</span></p>
+      <p class="verse"><span class="num">371</span><span class="greek" lang="grc">σεῦ ἀπαλεξήσαιμι· φίλῳ δέ σε πατρὶ ἐΐσκω.</span><br><span class="eng">another from you; for I take you to be like my dear father.</span></p>
+      <p class="verse"><span class="num">372</span><span class="greek" lang="grc">Τὸν δʼ ἠμείβετʼ ἔπειτα γέρων Πρίαμος θεοειδής·</span><br><span class="eng">And Priam, the old man, godlike, answered him then:</span></p>
+      <p class="verse"><span class="num">373</span><span class="greek" lang="grc">οὕτω πῃ τάδε γʼ ἐστὶ φίλον τέκος ὡς ἀγορεύεις.</span><br><span class="eng">It is indeed so, dear child, as you say.</span></p>
+      <p class="verse"><span class="num">374</span><span class="greek" lang="grc">ἀλλʼ ἔτι τις καὶ ἐμεῖο θεῶν ὑπερέσχεθε χεῖρα,</span><br><span class="eng">But some god has held his hand over me too,</span></p>
+      <p class="verse"><span class="num">375</span><span class="greek" lang="grc">ὅς μοι τοιόνδʼ ἧκεν ὁδοιπόρον ἀντιβολῆσαι</span><br><span class="eng">who sent such a wayfarer to meet me,</span></p>
+      <p class="verse"><span class="num">376</span><span class="greek" lang="grc">αἴσιον, οἷος δὴ σὺ δέμας καὶ εἶδος ἀγητός,</span><br><span class="eng">a lucky one, such as you in body and form, a wonder,</span></p>
+      <p class="verse"><span class="num">377</span><span class="greek" lang="grc">πέπνυσαί τε νόῳ, μακάρων δʼ ἔξεσσι τοκήων.</span><br><span class="eng">and wise in mind; you are of blessed parents.</span></p>
+      <p class="verse"><span class="num">378</span><span class="greek" lang="grc">Τὸν δʼ αὖτε προσέειπε διάκτορος Ἀργεϊφόντης·</span><br><span class="eng">And the guide Argus-slayer answered him in turn:</span></p>
+      <p class="verse"><span class="num">379</span><span class="greek" lang="grc">ναὶ δὴ ταῦτά γε πάντα γέρον κατὰ μοῖραν ἔειπες.</span><br><span class="eng">Yes indeed, old man, you have said all this according to fate.</span></p>
+      <p class="verse"><span class="num">380</span><span class="greek" lang="grc">ἀλλʼ ἄγε μοι τόδε εἰπὲ καὶ ἀτρεκέως κατάλεξον,</span><br><span class="eng">But come, tell me this and relate it truly:</span></p>
+      <p class="verse"><span class="num">381</span><span class="greek" lang="grc">ἠέ πῃ ἐκπέμπεις κειμήλια πολλὰ καὶ ἐσθλὰ</span><br><span class="eng">are you sending out many fine treasures</span></p>
+      <p class="verse"><span class="num">382</span><span class="greek" lang="grc">ἄνδρας ἐς ἀλλοδαποὺς ἵνα περ τάδε τοι σόα μίμνῃ,</span><br><span class="eng">to foreign men, that they may remain safe for you,</span></p>
+      <p class="verse"><span class="num">383</span><span class="greek" lang="grc">ἦ ἤδη πάντες καταλείπετε Ἴλιον ἱρὴν</span><br><span class="eng">or are you all now leaving holy Ilios</span></p>
+      <p class="verse"><span class="num">384</span><span class="greek" lang="grc">δειδιότες· τοῖος γὰρ ἀνὴρ ὤριστος ὄλωλε</span><br><span class="eng">in fear? For such a man, the best, has perished,</span></p>
+      <p class="verse"><span class="num">385</span><span class="greek" lang="grc">σὸς πάις· οὐ μὲν γάρ τι μάχης ἐπιδεύετʼ Ἀχαιῶν.</span><br><span class="eng">your son; he never fell short of the Achaeans in battle.</span></p>
+      <p class="verse"><span class="num">386</span><span class="greek" lang="grc">Τὸν δʼ ἠμείβετʼ ἔπειτα γέρων Πρίαμος θεοειδής·</span><br><span class="eng">And Priam, the old man, godlike, answered him then:</span></p>
+      <p class="verse"><span class="num">387</span><span class="greek" lang="grc">τίς δὲ σύ ἐσσι φέριστε τέων δʼ ἔξεσσι τοκήων;</span><br><span class="eng">Who are you, best of men, and of what parents are you?</span></p>
+      <p class="verse"><span class="num">388</span><span class="greek" lang="grc">ὥς μοι καλὰ τὸν οἶτον ἀπότμου παιδὸς ἔνισπες.</span><br><span class="eng">How well you speak of the fate of my ill-fated son!</span></p>
+      <p class="verse"><span class="num">389</span><span class="greek" lang="grc">Τὸν δʼ αὖτε προσέειπε διάκτορος Ἀργεϊφόντης·</span><br><span class="eng">And the guide Argus-slayer answered him in turn:</span></p>
+      <p class="verse"><span class="num">390</span><span class="greek" lang="grc">πειρᾷ ἐμεῖο γεραιὲ καὶ εἴρεαι Ἕκτορα δῖον.</span><br><span class="eng">You test me, old man, and ask about godlike Hector.</span></p>
+      <p class="verse"><span class="num">391</span><span class="greek" lang="grc">τὸν μὲν ἐγὼ μάλα πολλὰ μάχῃ ἔνι κυδιανείρῃ</span><br><span class="eng">Him I have very often seen with my eyes</span></p>
+      <p class="verse"><span class="num">392</span><span class="greek" lang="grc">ὀφθαλμοῖσιν ὄπωπα, καὶ εὖτʼ ἐπὶ νηυσὶν ἐλάσσας</span><br><span class="eng">in man-glorifying battle, and when he drove the Argives</span></p>
+      <p class="verse"><span class="num">393</span><span class="greek" lang="grc">Ἀργείους κτείνεσκε δαΐζων ὀξέι χαλκῷ·</span><br><span class="eng">to the ships and killed them, cutting with sharp bronze;</span></p>
+      <p class="verse"><span class="num">394</span><span class="greek" lang="grc">ἡμεῖς δʼ ἑσταότες θαυμάζομεν· οὐ γὰρ Ἀχιλλεὺς</span><br><span class="eng">and we stood and wondered; for Achilles did not</span></p>
+      <p class="verse"><span class="num">395</span><span class="greek" lang="grc">εἴα μάρνασθαι κεχολωμένος Ἀτρεΐωνι.</span><br><span class="eng">let us fight, being angered at the son of Atreus.</span></p>
+      <p class="verse"><span class="num">396</span><span class="greek" lang="grc">τοῦ γὰρ ἐγὼ θεράπων, μία δʼ ἤγαγε νηῦς εὐεργής·</span><br><span class="eng">For I am his attendant, and one well-built ship brought us.</span></p>
+      <p class="verse"><span class="num">397</span><span class="greek" lang="grc">Μυρμιδόνων δʼ ἔξειμι, πατὴρ δέ μοί ἐστι Πολύκτωρ.</span><br><span class="eng">I am of the Myrmidons, and my father is Polyctor.</span></p>
+      <p class="verse"><span class="num">398</span><span class="greek" lang="grc">ἀφνειὸς μὲν ὅ γʼ ἐστί, γέρων δὲ δὴ ὡς σύ περ ὧδε,</span><br><span class="eng">He is rich, and old, just as you are,</span></p>
+      <p class="verse"><span class="num">399</span><span class="greek" lang="grc">ἓξ δέ οἱ υἷες ἔασιν, ἐγὼ δέ οἱ ἕβδομός εἰμι·</span><br><span class="eng">and he has six sons, and I am his seventh;</span></p>
+      <p class="verse"><span class="num">400</span><span class="greek" lang="grc">τῶν μέτα παλλόμενος κλήρῳ λάχον ἐνθάδʼ ἕπεσθαι.</span><br><span class="eng">casting lots among them I drew to follow here.</span></p>
+      <p class="verse"><span class="num">401</span><span class="greek" lang="grc">νῦν δʼ ἦλθον πεδίον δʼ ἀπὸ νηῶν· ἠῶθεν γὰρ</span><br><span class="eng">And now I came to the plain from the ships; for at dawn</span></p>
+      <p class="verse"><span class="num">402</span><span class="greek" lang="grc">θήσονται περὶ ἄστυ μάχην ἑλίκωπες Ἀχαιοί.</span><br><span class="eng">the rolling-eyed Achaeans will set battle about the city.</span></p>
+      <p class="verse"><span class="num">403</span><span class="greek" lang="grc">ἀσχαλόωσι γὰρ οἷδε καθήμενοι, οὐδὲ δύνανται</span><br><span class="eng">For they chafe sitting there, and the kings of the Achaeans</span></p>
+      <p class="verse"><span class="num">404</span><span class="greek" lang="grc">ἴσχειν ἐσσυμένους πολέμου βασιλῆες Ἀχαιῶν.</span><br><span class="eng">cannot hold them back, eager for war.</span></p>
+      <p class="verse"><span class="num">405</span><span class="greek" lang="grc">Τὸν δʼ ἠμείβετʼ ἔπειτα γέρων Πρίαμος θεοειδής·</span><br><span class="eng">And Priam, the old man, godlike, answered him then:</span></p>
+      <p class="verse"><span class="num">406</span><span class="greek" lang="grc">εἰ μὲν δὴ θεράπων Πηληιάδεω Ἀχιλῆος</span><br><span class="eng">If you are indeed an attendant of Achilles son of Peleus,</span></p>
+      <p class="verse"><span class="num">407</span><span class="greek" lang="grc">εἴς, ἄγε δή μοι πᾶσαν ἀληθείην κατάλεξον,</span><br><span class="eng">come, tell me the whole truth,</span></p>
+      <p class="verse"><span class="num">408</span><span class="greek" lang="grc">ἢ ἔτι πὰρ νήεσσιν ἐμὸς πάις, ἦέ μιν ἤδη</span><br><span class="eng">whether my son is still by the ships, or whether Achilles</span></p>
+      <p class="verse"><span class="num">409</span><span class="greek" lang="grc">ᾗσι κυσὶν μελεϊστὶ ταμὼν προύθηκεν Ἀχιλλεύς.</span><br><span class="eng">has already cut him limb from limb and thrown him to his dogs.</span></p>
+      <p class="verse"><span class="num">410</span><span class="greek" lang="grc">Τὸν δʼ αὖτε προσέειπε διάκτορος Ἀργεϊφόντης·</span><br><span class="eng">And the guide Argus-slayer answered him in turn:</span></p>
+      <p class="verse"><span class="num">411</span><span class="greek" lang="grc">ὦ γέρον οὔ πω τόν γε κύνες φάγον οὐδʼ οἰωνοί,</span><br><span class="eng">Old man, dogs have not yet eaten him, nor birds,</span></p>
+      <p class="verse"><span class="num">412</span><span class="greek" lang="grc">ἀλλʼ ἔτι κεῖνος κεῖται Ἀχιλλῆος παρὰ νηὶ</span><br><span class="eng">but he still lies by Achilles&#x27; ship</span></p>
+      <p class="verse"><span class="num">413</span><span class="greek" lang="grc">αὔτως ἐν κλισίῃσι· δυωδεκάτη δέ οἱ ἠὼς</span><br><span class="eng">just so in the huts; and this is the twelfth dawn for him</span></p>
+      <p class="verse"><span class="num">414</span><span class="greek" lang="grc">κειμένῳ, οὐδέ τί οἱ χρὼς σήπεται, οὐδέ μιν εὐλαὶ</span><br><span class="eng">lying there, nor does his flesh rot at all, nor do the worms</span></p>
+      <p class="verse"><span class="num">415</span><span class="greek" lang="grc">ἔσθουσʼ, αἵ ῥά τε φῶτας ἀρηιφάτους κατέδουσιν.</span><br><span class="eng">eat him, which devour men slain in war.</span></p>
+      <p class="verse"><span class="num">416</span><span class="greek" lang="grc">ἦ μέν μιν περὶ σῆμα ἑοῦ ἑτάροιο φίλοιο</span><br><span class="eng">He drags him indeed round his dear comrade&#x27;s tomb</span></p>
+      <p class="verse"><span class="num">417</span><span class="greek" lang="grc">ἕλκει ἀκηδέστως ἠὼς ὅτε δῖα φανήῃ,</span><br><span class="eng">heedlessly when divine dawn appears,</span></p>
+      <p class="verse"><span class="num">418</span><span class="greek" lang="grc">οὐδέ μιν αἰσχύνει· θηοῖό κεν αὐτὸς ἐπελθὼν</span><br><span class="eng">yet does not disfigure him; you yourself would marvel, coming,</span></p>
+      <p class="verse"><span class="num">419</span><span class="greek" lang="grc">οἷον ἐερσήεις κεῖται, περὶ δʼ αἷμα νένιπται,</span><br><span class="eng">how dewy he lies, and the blood washed off about him,</span></p>
+      <p class="verse"><span class="num">420</span><span class="greek" lang="grc">οὐδέ ποθι μιαρός· σὺν δʼ ἕλκεα πάντα μέμυκεν</span><br><span class="eng">nor is he stained anywhere; and all the wounds are closed</span></p>
+      <p class="verse"><span class="num">421</span><span class="greek" lang="grc">ὅσσʼ ἐτύπη· πολέες γὰρ ἐν αὐτῷ χαλκὸν ἔλασσαν.</span><br><span class="eng">that were dealt; for many drove bronze into him.</span></p>
+      <p class="verse"><span class="num">422</span><span class="greek" lang="grc">ὥς τοι κήδονται μάκαρες θεοὶ υἷος ἑῆος</span><br><span class="eng">So the blessed gods care for your son,</span></p>
+      <p class="verse"><span class="num">423</span><span class="greek" lang="grc">καὶ νέκυός περ ἐόντος, ἐπεί σφι φίλος περὶ κῆρι.</span><br><span class="eng">even though a corpse, since he is dear to them at heart.</span></p>
+      <p class="verse"><span class="num">424</span><span class="greek" lang="grc">Ὣς φάτο, γήθησεν δʼ ὃ γέρων, καὶ ἀμείβετο μύθῳ·</span><br><span class="eng">So he spoke, and the old man rejoiced and answered with a word:</span></p>
+      <p class="verse"><span class="num">425</span><span class="greek" lang="grc">ὦ τέκος, ἦ ῥʼ ἀγαθὸν καὶ ἐναίσιμα δῶρα διδοῦναι</span><br><span class="eng">My child, it is good indeed to give fitting gifts</span></p>
+      <p class="verse"><span class="num">426</span><span class="greek" lang="grc">ἀθανάτοις, ἐπεὶ οὔ ποτʼ ἐμὸς πάις, εἴ ποτʼ ἔην γε,</span><br><span class="eng">to the immortals, since my son, while he was, if he ever was,</span></p>
+      <p class="verse"><span class="num">427</span><span class="greek" lang="grc">λήθετʼ ἐνὶ μεγάροισι θεῶν οἳ Ὄλυμπον ἔχουσι·</span><br><span class="eng">never forgot in his halls the gods who hold Olympus;</span></p>
+      <p class="verse"><span class="num">428</span><span class="greek" lang="grc">τώ οἱ ἀπεμνήσαντο καὶ ἐν θανάτοιό περ αἴσῃ.</span><br><span class="eng">therefore they remembered him, even in the lot of death.</span></p>
+      <p class="verse"><span class="num">429</span><span class="greek" lang="grc">ἀλλʼ ἄγε δὴ τόδε δέξαι ἐμεῦ πάρα καλὸν ἄλεισον,</span><br><span class="eng">But come, accept from me this fair cup,</span></p>
+      <p class="verse"><span class="num">430</span><span class="greek" lang="grc">αὐτόν τε ῥῦσαι, πέμψον δέ με σύν γε θεοῖσιν,</span><br><span class="eng">and protect me yourself, and send me on with the gods,</span></p>
+      <p class="verse"><span class="num">431</span><span class="greek" lang="grc">ὄφρά κεν ἐς κλισίην Πηληιάδεω ἀφίκωμαι.</span><br><span class="eng">until I come to the hut of Peleus&#x27; son.</span></p>
+      <p class="verse"><span class="num">432</span><span class="greek" lang="grc">Τὸν δʼ αὖτε προσέειπε διάκτορος Ἀργεϊφόντης·</span><br><span class="eng">And the guide Argus-slayer answered him in turn:</span></p>
+      <p class="verse"><span class="num">433</span><span class="greek" lang="grc">πειρᾷ ἐμεῖο γεραιὲ νεωτέρου, οὐδέ με πείσεις,</span><br><span class="eng">You test me, old man, who am younger, but you will not persuade me,</span></p>
+      <p class="verse"><span class="num">434</span><span class="greek" lang="grc">ὅς με κέλῃ σέο δῶρα παρὲξ Ἀχιλῆα δέχεσθαι.</span><br><span class="eng">who bid me take gifts from you behind Achilles&#x27; back.</span></p>
+      <p class="verse"><span class="num">435</span><span class="greek" lang="grc">τὸν μὲν ἐγὼ δείδοικα καὶ αἰδέομαι περὶ κῆρι</span><br><span class="eng">Him I fear and am ashamed at heart</span></p>
+      <p class="verse"><span class="num">436</span><span class="greek" lang="grc">συλεύειν, μή μοί τι κακὸν μετόπισθε γένηται.</span><br><span class="eng">to rob, lest some evil come to me hereafter.</span></p>
+      <p class="verse"><span class="num">437</span><span class="greek" lang="grc">σοὶ δʼ ἂν ἐγὼ πομπὸς καί κε κλυτὸν Ἄργος ἱκοίμην,</span><br><span class="eng">But I would go as your guide even to famed Argos,</span></p>
+      <p class="verse"><span class="num">438</span><span class="greek" lang="grc">ἐνδυκέως ἐν νηὶ θοῇ ἢ πεζὸς ὁμαρτέων·</span><br><span class="eng">carefully in a swift ship or going on foot beside you;</span></p>
+      <p class="verse"><span class="num">439</span><span class="greek" lang="grc">οὐκ ἄν τίς τοι πομπὸν ὀνοσσάμενος μαχέσαιτο.</span><br><span class="eng">no one would fight you, scorning your guide.</span></p>
+      <p class="verse"><span class="num">440</span><span class="greek" lang="grc">Ἦ καὶ ἀναΐξας ἐριούνιος ἅρμα καὶ ἵππους</span><br><span class="eng">He spoke, and the greatly-helpful god, leaping up on the chariot and horses,</span></p>
+      <p class="verse"><span class="num">441</span><span class="greek" lang="grc">καρπαλίμως μάστιγα καὶ ἡνία λάζετο χερσίν,</span><br><span class="eng">quickly took whip and reins in his hands,</span></p>
+      <p class="verse"><span class="num">442</span><span class="greek" lang="grc">ἐν δʼ ἔπνευσʼ ἵπποισι καὶ ἡμιόνοις μένος ἠΰ.</span><br><span class="eng">and breathed good strength into the horses and mules.</span></p>
+      <p class="verse"><span class="num">443</span><span class="greek" lang="grc">ἀλλʼ ὅτε δὴ πύργους τε νεῶν καὶ τάφρον ἵκοντο,</span><br><span class="eng">And when they came to the towers of the ships and the trench,</span></p>
+      <p class="verse"><span class="num">444</span><span class="greek" lang="grc">οἳ δὲ νέον περὶ δόρπα φυλακτῆρες πονέοντο,</span><br><span class="eng">and the guards had just been busy about supper,</span></p>
+      <p class="verse"><span class="num">445</span><span class="greek" lang="grc">τοῖσι δʼ ἐφʼ ὕπνον ἔχευε διάκτορος Ἀργεϊφόντης</span><br><span class="eng">over them the guide Argus-slayer poured sleep</span></p>
+      <p class="verse"><span class="num">446</span><span class="greek" lang="grc">πᾶσιν, ἄφαρ δʼ ὤιξε πύλας καὶ ἀπῶσεν ὀχῆας,</span><br><span class="eng">on all, and at once opened the gates and thrust back the bars,</span></p>
+      <p class="verse"><span class="num">447</span><span class="greek" lang="grc">ἐς δʼ ἄγαγε Πρίαμόν τε καὶ ἀγλαὰ δῶρʼ ἐπʼ ἀπήνης.</span><br><span class="eng">and led in Priam and the splendid gifts on the wagon.</span></p>
+      <p class="verse"><span class="num">448</span><span class="greek" lang="grc">ἀλλʼ ὅτε δὴ κλισίην Πηληιάδεω ἀφίκοντο</span><br><span class="eng">And when they came to the high hut of Peleus&#x27; son,</span></p>
+      <p class="verse"><span class="num">449</span><span class="greek" lang="grc">ὑψηλήν, τὴν Μυρμιδόνες ποίησαν ἄνακτι</span><br><span class="eng">which the Myrmidons made for their lord,</span></p>
+      <p class="verse"><span class="num">450</span><span class="greek" lang="grc">δοῦρʼ ἐλάτης κέρσαντες· ἀτὰρ καθύπερθεν ἔρεψαν</span><br><span class="eng">cutting beams of fir; and above they thatched</span></p>
+      <p class="verse"><span class="num">451</span><span class="greek" lang="grc">λαχνήεντʼ ὄροφον λειμωνόθεν ἀμήσαντες·</span><br><span class="eng">a shaggy roof, cutting reeds from the meadow;</span></p>
+      <p class="verse"><span class="num">452</span><span class="greek" lang="grc">ἀμφὶ δέ οἱ μεγάλην αὐλὴν ποίησαν ἄνακτι</span><br><span class="eng">and around it they made a great court for their lord</span></p>
+      <p class="verse"><span class="num">453</span><span class="greek" lang="grc">σταυροῖσιν πυκινοῖσι· θύρην δʼ ἔχε μοῦνος ἐπιβλὴς</span><br><span class="eng">with thick stakes; and a single bar of fir held the door,</span></p>
+      <p class="verse"><span class="num">454</span><span class="greek" lang="grc">εἰλάτινος, τὸν τρεῖς μὲν ἐπιρρήσσεσκον Ἀχαιοί,</span><br><span class="eng">which three Achaeans used to bolt,</span></p>
+      <p class="verse"><span class="num">455</span><span class="greek" lang="grc">τρεῖς δʼ ἀναοίγεσκον μεγάλην κληῖδα θυράων</span><br><span class="eng">and three to open the great bolt of the doors,</span></p>
+      <p class="verse"><span class="num">456</span><span class="greek" lang="grc">τῶν ἄλλων· Ἀχιλεὺς δʼ ἄρʼ ἐπιρρήσσεσκε καὶ οἶος·</span><br><span class="eng">of the others; but Achilles bolted it even alone;</span></p>
+      <p class="verse"><span class="num">457</span><span class="greek" lang="grc">δή ῥα τόθʼ Ἑρμείας ἐριούνιος ᾦξε γέροντι,</span><br><span class="eng">then Hermes, greatly helpful, ran in for the old man,</span></p>
+      <p class="verse"><span class="num">458</span><span class="greek" lang="grc">ἐς δʼ ἄγαγε κλυτὰ δῶρα ποδώκεϊ Πηλεΐωνι,</span><br><span class="eng">and led in the splendid gifts for swift-footed Peleus&#x27; son,</span></p>
+      <p class="verse"><span class="num">459</span><span class="greek" lang="grc">ἐξ ἵππων δʼ ἀπέβαινεν ἐπὶ χθόνα φώνησέν τε·</span><br><span class="eng">and from the horses stepped to the ground and spoke:</span></p>
+      <p class="verse"><span class="num">460</span><span class="greek" lang="grc">ὦ γέρον ἤτοι ἐγὼ θεὸς ἄμβροτος εἰλήλουθα</span><br><span class="eng">Old man, I am an immortal god who have come,</span></p>
+      <p class="verse"><span class="num">461</span><span class="greek" lang="grc">Ἑρμείας· σοὶ γάρ με πατὴρ ἅμα πομπὸν ὄπασσεν.</span><br><span class="eng">Hermes; for my father sent me along as your guide.</span></p>
+      <p class="verse"><span class="num">462</span><span class="greek" lang="grc">ἀλλʼ ἤτοι μὲν ἐγὼ πάλιν εἴσομαι, οὐδʼ Ἀχιλῆος</span><br><span class="eng">But I will go back, and I will not go into Achilles&#x27;</span></p>
+      <p class="verse"><span class="num">463</span><span class="greek" lang="grc">ὀφθαλμοὺς εἴσειμι· νεμεσσητὸν δέ κεν εἴη</span><br><span class="eng">sight; it would be a cause for indignation</span></p>
+      <p class="verse"><span class="num">464</span><span class="greek" lang="grc">ἀθάνατον θεὸν ὧδε βροτοὺς ἀγαπαζέμεν ἄντην·</span><br><span class="eng">that an immortal god should thus welcome mortals face to face;</span></p>
+      <p class="verse"><span class="num">465</span><span class="greek" lang="grc">τύνη δʼ εἰσελθὼν λαβὲ γούνατα Πηλεΐωνος,</span><br><span class="eng">but you go in and clasp the knees of Peleus&#x27; son,</span></p>
+      <p class="verse"><span class="num">466</span><span class="greek" lang="grc">καί μιν ὑπὲρ πατρὸς καὶ μητέρος ἠϋκόμοιο</span><br><span class="eng">and beseech him by his father and fair-haired mother</span></p>
+      <p class="verse"><span class="num">467</span><span class="greek" lang="grc">λίσσεο καὶ τέκεος, ἵνα οἱ σὺν θυμὸν ὀρίνῃς.</span><br><span class="eng">and his child, that you may stir his spirit.</span></p>
+      <p class="verse"><span class="num">468</span><span class="greek" lang="grc">Ὣς ἄρα φωνήσας ἀπέβη πρὸς μακρὸν Ὄλυμπον</span><br><span class="eng">So speaking, Hermes went away to high Olympus;</span></p>
+      <p class="verse"><span class="num">469</span><span class="greek" lang="grc">Ἑρμείας· Πρίαμος δʼ ἐξ ἵππων ἆλτο χαμᾶζε,</span><br><span class="eng">and Priam leapt from the horses to the ground,</span></p>
+      <p class="verse"><span class="num">470</span><span class="greek" lang="grc">Ἰδαῖον δὲ κατʼ αὖθι λίπεν· ὃ δὲ μίμνεν ἐρύκων</span><br><span class="eng">and left Idaeus there; and he stayed holding</span></p>
+      <p class="verse"><span class="num">471</span><span class="greek" lang="grc">ἵππους ἡμιόνους τε· γέρων δʼ ἰθὺς κίεν οἴκου,</span><br><span class="eng">the horses and mules; and the old man went straight into the house,</span></p>
+      <p class="verse"><span class="num">472</span><span class="greek" lang="grc">τῇ ῥʼ Ἀχιλεὺς ἵζεσκε Διὶ φίλος· ἐν δέ μιν αὐτὸν</span><br><span class="eng">where Achilles, dear to Zeus, was sitting; and himself</span></p>
+      <p class="verse"><span class="num">473</span><span class="greek" lang="grc">εὗρʼ, ἕταροι δʼ ἀπάνευθε καθήατο· τὼ δὲ δύʼ οἴω</span><br><span class="eng">he found there, and his comrades sat apart; and two alone,</span></p>
+      <p class="verse"><span class="num">474</span><span class="greek" lang="grc">ἥρως Αὐτομέδων τε καὶ Ἄλκιμος ὄζος Ἄρηος</span><br><span class="eng">the hero Automedon and Alcimus, scion of Ares,</span></p>
+      <p class="verse"><span class="num">475</span><span class="greek" lang="grc">ποίπνυον παρεόντε· νέον δʼ ἀπέληγεν ἐδωδῆς</span><br><span class="eng">were busy beside him; he had just ceased from eating</span></p>
+      <p class="verse"><span class="num">476</span><span class="greek" lang="grc">ἔσθων καὶ πίνων· ἔτι καὶ παρέκειτο τράπεζα.</span><br><span class="eng">and drinking; and the table still stood by.</span></p>
+      <p class="verse"><span class="num">477</span><span class="greek" lang="grc">τοὺς δʼ ἔλαθʼ εἰσελθὼν Πρίαμος μέγας, ἄγχι δʼ ἄρα στὰς</span><br><span class="eng">Great Priam came in unseen by them, and standing near</span></p>
+      <p class="verse"><span class="num">478</span><span class="greek" lang="grc">χερσὶν Ἀχιλλῆος λάβε γούνατα καὶ κύσε χεῖρας</span><br><span class="eng">clasped Achilles&#x27; knees with his hands and kissed his hands,</span></p>
+      <p class="verse"><span class="num">479</span><span class="greek" lang="grc">δεινὰς ἀνδροφόνους, αἵ οἱ πολέας κτάνον υἷας.</span><br><span class="eng">dread, man-slaying, which had killed many of his sons.</span></p>
+      <p class="verse"><span class="num">480</span><span class="greek" lang="grc">ὡς δʼ ὅτʼ ἂν ἄνδρʼ ἄτη πυκινὴ λάβῃ, ὅς τʼ ἐνὶ πάτρῃ</span><br><span class="eng">As when a dense infatuation seizes a man, who in his own land</span></p>
+      <p class="verse"><span class="num">481</span><span class="greek" lang="grc">φῶτα κατακτείνας ἄλλων ἐξίκετο δῆμον</span><br><span class="eng">having killed a man comes to another&#x27;s people,</span></p>
+      <p class="verse"><span class="num">482</span><span class="greek" lang="grc">ἀνδρὸς ἐς ἀφνειοῦ, θάμβος δʼ ἔχει εἰσορόωντας,</span><br><span class="eng">to the house of a rich man, and amazement holds those who look;</span></p>
+      <p class="verse"><span class="num">483</span><span class="greek" lang="grc">ὣς Ἀχιλεὺς θάμβησεν ἰδὼν Πρίαμον θεοειδέα·</span><br><span class="eng">so Achilles marvelled seeing godlike Priam;</span></p>
+      <p class="verse"><span class="num">484</span><span class="greek" lang="grc">θάμβησαν δὲ καὶ ἄλλοι, ἐς ἀλλήλους δὲ ἴδοντο.</span><br><span class="eng">and the others marvelled too, and looked at one another.</span></p>
+      <p class="verse"><span class="num">485</span><span class="greek" lang="grc">τὸν καὶ λισσόμενος Πρίαμος πρὸς μῦθον ἔειπε·</span><br><span class="eng">And beseeching him Priam spoke a word:</span></p>
+      <p class="verse"><span class="num">486</span><span class="greek" lang="grc">μνῆσαι πατρὸς σοῖο θεοῖς ἐπιείκελʼ Ἀχιλλεῦ,</span><br><span class="eng">Remember your father, Achilles, equal to the gods,</span></p>
+      <p class="verse"><span class="num">487</span><span class="greek" lang="grc">τηλίκου ὥς περ ἐγών, ὀλοῷ ἐπὶ γήραος οὐδῷ·</span><br><span class="eng">of such age as I, on the deadly threshold of old age;</span></p>
+      <p class="verse"><span class="num">488</span><span class="greek" lang="grc">καὶ μέν που κεῖνον περιναιέται ἀμφὶς ἐόντες</span><br><span class="eng">and perhaps the neighbors round about him</span></p>
+      <p class="verse"><span class="num">489</span><span class="greek" lang="grc">τείρουσʼ, οὐδέ τίς ἐστιν ἀρὴν καὶ λοιγὸν ἀμῦναι.</span><br><span class="eng">are wearing him down, and there is no one to ward off ruin and harm.</span></p>
+      <p class="verse"><span class="num">490</span><span class="greek" lang="grc">ἀλλʼ ἤτοι κεῖνός γε σέθεν ζώοντος ἀκούων</span><br><span class="eng">Yet he, hearing that you are alive,</span></p>
+      <p class="verse"><span class="num">491</span><span class="greek" lang="grc">χαίρει τʼ ἐν θυμῷ, ἐπί τʼ ἔλπεται ἤματα πάντα</span><br><span class="eng">rejoices in his heart, and hopes every day</span></p>
+      <p class="verse"><span class="num">492</span><span class="greek" lang="grc">ὄψεσθαι φίλον υἱὸν ἀπὸ Τροίηθεν ἰόντα·</span><br><span class="eng">to see his dear son coming home from Troy;</span></p>
+      <p class="verse"><span class="num">493</span><span class="greek" lang="grc">αὐτὰρ ἐγὼ πανάποτμος, ἐπεὶ τέκον υἷας ἀρίστους</span><br><span class="eng">but I am wholly ill-fated, since I begot the best sons</span></p>
+      <p class="verse"><span class="num">494</span><span class="greek" lang="grc">Τροίῃ ἐν εὐρείῃ, τῶν δʼ οὔ τινά φημι λελεῖφθαι.</span><br><span class="eng">in broad Troy, and of them I say not one is left.</span></p>
+      <p class="verse"><span class="num">495</span><span class="greek" lang="grc">πεντήκοντά μοι ἦσαν ὅτʼ ἤλυθον υἷες Ἀχαιῶν·</span><br><span class="eng">Fifty I had when the sons of the Achaeans came;</span></p>
+      <p class="verse"><span class="num">496</span><span class="greek" lang="grc">ἐννεακαίδεκα μέν μοι ἰῆς ἐκ νηδύος ἦσαν,</span><br><span class="eng">nineteen were from one womb,</span></p>
+      <p class="verse"><span class="num">497</span><span class="greek" lang="grc">τοὺς δʼ ἄλλους μοι ἔτικτον ἐνὶ μεγάροισι γυναῖκες.</span><br><span class="eng">and the others women bore me in my halls.</span></p>
+      <p class="verse"><span class="num">498</span><span class="greek" lang="grc">τῶν μὲν πολλῶν θοῦρος Ἄρης ὑπὸ γούνατʼ ἔλυσεν·</span><br><span class="eng">Of many of these furious Ares loosened the knees;</span></p>
+      <p class="verse"><span class="num">499</span><span class="greek" lang="grc">ὃς δέ μοι οἶος ἔην, εἴρυτο δὲ ἄστυ καὶ αὐτούς,</span><br><span class="eng">but him who was alone to me, and who guarded the city and them,</span></p>
+      <p class="verse"><span class="num">500</span><span class="greek" lang="grc">τὸν σὺ πρῴην κτεῖνας ἀμυνόμενον περὶ πάτρης</span><br><span class="eng">him you killed lately as he defended his country,</span></p>
+      <p class="verse"><span class="num">501</span><span class="greek" lang="grc">Ἕκτορα· τοῦ νῦν εἵνεχʼ ἱκάνω νῆας Ἀχαιῶν</span><br><span class="eng">Hector; for his sake I now come to the ships of the Achaeans</span></p>
+      <p class="verse"><span class="num">502</span><span class="greek" lang="grc">λυσόμενος παρὰ σεῖο, φέρω δʼ ἀπερείσιʼ ἄποινα.</span><br><span class="eng">to ransom him from you, and I bring ransom beyond counting.</span></p>
+      <p class="verse"><span class="num">503</span><span class="greek" lang="grc">ἀλλʼ αἰδεῖο θεοὺς Ἀχιλεῦ, αὐτόν τʼ ἐλέησον</span><br><span class="eng">But respect the gods, Achilles, and pity me,</span></p>
+      <p class="verse"><span class="num">504</span><span class="greek" lang="grc">μνησάμενος σοῦ πατρός· ἐγὼ δʼ ἐλεεινότερός περ,</span><br><span class="eng">remembering your father; I am more pitiable,</span></p>
+      <p class="verse"><span class="num">505</span><span class="greek" lang="grc">ἔτλην δʼ οἷʼ οὔ πώ τις ἐπιχθόνιος βροτὸς ἄλλος,</span><br><span class="eng">and have endured what no other mortal on earth has yet,</span></p>
+      <p class="verse"><span class="num">506</span><span class="greek" lang="grc">ἀνδρὸς παιδοφόνοιο ποτὶ στόμα χεῖρʼ ὀρέγεσθαι.</span><br><span class="eng">to stretch my hand to the mouth of the man who killed my children.</span></p>
+      <p class="verse"><span class="num">507</span><span class="greek" lang="grc">Ὣς φάτο, τῷ δʼ ἄρα πατρὸς ὑφʼ ἵμερον ὦρσε γόοιο·</span><br><span class="eng">So he spoke, and stirred in him longing to weep for his father;</span></p>
+      <p class="verse"><span class="num">508</span><span class="greek" lang="grc">ἁψάμενος δʼ ἄρα χειρὸς ἀπώσατο ἦκα γέροντα.</span><br><span class="eng">and taking his hand he gently pushed the old man away.</span></p>
+      <p class="verse"><span class="num">509</span><span class="greek" lang="grc">τὼ δὲ μνησαμένω ὃ μὲν Ἕκτορος ἀνδροφόνοιο</span><br><span class="eng">And the two remembered, the one Hector, man-slayer,</span></p>
+      <p class="verse"><span class="num">510</span><span class="greek" lang="grc">κλαῖʼ ἁδινὰ προπάροιθε ποδῶν Ἀχιλῆος ἐλυσθείς,</span><br><span class="eng">and wept thickly, huddled before Achilles&#x27; feet,</span></p>
+      <p class="verse"><span class="num">511</span><span class="greek" lang="grc">αὐτὰρ Ἀχιλλεὺς κλαῖεν ἑὸν πατέρʼ, ἄλλοτε δʼ αὖτε</span><br><span class="eng">but Achilles wept for his own father, and again</span></p>
+      <p class="verse"><span class="num">512</span><span class="greek" lang="grc">Πάτροκλον· τῶν δὲ στοναχὴ κατὰ δώματʼ ὀρώρει.</span><br><span class="eng">for Patroclus; and their groaning rose through the house.</span></p>
+      <p class="verse"><span class="num">513</span><span class="greek" lang="grc">αὐτὰρ ἐπεί ῥα γόοιο τετάρπετο δῖος Ἀχιλλεύς,</span><br><span class="eng">But when godlike Achilles had had his fill of lament,</span></p>
+      <p class="verse"><span class="num">514</span><span class="greek" lang="grc">καί οἱ ἀπὸ πραπίδων ἦλθʼ ἵμερος ἠδʼ ἀπὸ γυίων,</span><br><span class="eng">and the longing had left his chest and limbs,</span></p>
+      <p class="verse"><span class="num">515</span><span class="greek" lang="grc">αὐτίκʼ ἀπὸ θρόνου ὦρτο, γέροντα δὲ χειρὸς ἀνίστη</span><br><span class="eng">at once he rose from his seat, and raised the old man by the hand,</span></p>
+      <p class="verse"><span class="num">516</span><span class="greek" lang="grc">οἰκτίρων πολιόν τε κάρη πολιόν τε γένειον,</span><br><span class="eng">pitying his grey head and grey chin,</span></p>
+      <p class="verse"><span class="num">517</span><span class="greek" lang="grc">καί μιν φωνήσας ἔπεα πτερόεντα προσηύδα·</span><br><span class="eng">and addressing him spoke winged words:</span></p>
+      <p class="verse"><span class="num">518</span><span class="greek" lang="grc">ἆ δείλʼ, ἦ δὴ πολλὰ κάκʼ ἄνσχεο σὸν κατὰ θυμόν.</span><br><span class="eng">Ah, wretched man, you have endured many evils in your spirit.</span></p>
+      <p class="verse"><span class="num">519</span><span class="greek" lang="grc">πῶς ἔτλης ἐπὶ νῆας Ἀχαιῶν ἐλθέμεν οἶος</span><br><span class="eng">How did you dare come to the ships of the Achaeans alone</span></p>
+      <p class="verse"><span class="num">520</span><span class="greek" lang="grc">ἀνδρὸς ἐς ὀφθαλμοὺς ὅς τοι πολέας τε καὶ ἐσθλοὺς</span><br><span class="eng">into the eyes of the man who killed many good</span></p>
+      <p class="verse"><span class="num">521</span><span class="greek" lang="grc">υἱέας ἐξενάριξα; σιδήρειόν νύ τοι ἦτορ.</span><br><span class="eng">sons of yours? You have an iron heart.</span></p>
+      <p class="verse"><span class="num">522</span><span class="greek" lang="grc">ἀλλʼ ἄγε δὴ κατʼ ἄρʼ ἕζευ ἐπὶ θρόνου, ἄλγεα δʼ ἔμπης</span><br><span class="eng">But come, sit on a seat, and let us leave our griefs</span></p>
+      <p class="verse"><span class="num">523</span><span class="greek" lang="grc">ἐν θυμῷ κατακεῖσθαι ἐάσομεν ἀχνύμενοί περ·</span><br><span class="eng">to lie in our hearts, though grieving; for there is no</span></p>
+      <p class="verse"><span class="num">524</span><span class="greek" lang="grc">οὐ γάρ τις πρῆξις πέλεται κρυεροῖο γόοιο·</span><br><span class="eng">profit in chill lamentation.</span></p>
+      <p class="verse"><span class="num">525</span><span class="greek" lang="grc">ὡς γὰρ ἐπεκλώσαντο θεοὶ δειλοῖσι βροτοῖσι</span><br><span class="eng">For so the gods spun for wretched mortals</span></p>
+      <p class="verse"><span class="num">526</span><span class="greek" lang="grc">ζώειν ἀχνυμένοις· αὐτοὶ δέ τʼ ἀκηδέες εἰσί.</span><br><span class="eng">to live in grief; but they themselves are without care.</span></p>
+      <p class="verse"><span class="num">527</span><span class="greek" lang="grc">δοιοὶ γάρ τε πίθοι κατακείαται ἐν Διὸς οὔδει</span><br><span class="eng">For two jars stand on the floor of Zeus</span></p>
+      <p class="verse"><span class="num">528</span><span class="greek" lang="grc">δώρων οἷα δίδωσι κακῶν, ἕτερος δὲ ἑάων·</span><br><span class="eng">of the gifts he gives, the evils, and the other of blessings;</span></p>
+      <p class="verse"><span class="num">529</span><span class="greek" lang="grc">ᾧ μέν κʼ ἀμμίξας δώῃ Ζεὺς τερπικέραυνος,</span><br><span class="eng">to whom Zeus who delights in thunder gives a mixture,</span></p>
+      <p class="verse"><span class="num">530</span><span class="greek" lang="grc">ἄλλοτε μέν τε κακῷ ὅ γε κύρεται, ἄλλοτε δʼ ἐσθλῷ·</span><br><span class="eng">sometimes he meets with evil, sometimes with good;</span></p>
+      <p class="verse"><span class="num">531</span><span class="greek" lang="grc">ᾧ δέ κε τῶν λυγρῶν δώῃ, λωβητὸν ἔθηκε,</span><br><span class="eng">but to whom he gives of the sad ones, he makes him a thing of scorn,</span></p>
+      <p class="verse"><span class="num">532</span><span class="greek" lang="grc">καί ἑ κακὴ βούβρωστις ἐπὶ χθόνα δῖαν ἐλαύνει,</span><br><span class="eng">and evil hunger drives him over the bright earth,</span></p>
+      <p class="verse"><span class="num">533</span><span class="greek" lang="grc">φοιτᾷ δʼ οὔτε θεοῖσι τετιμένος οὔτε βροτοῖσιν.</span><br><span class="eng">and he wanders honored neither by gods nor mortals.</span></p>
+      <p class="verse"><span class="num">534</span><span class="greek" lang="grc">ὣς μὲν καὶ Πηλῆι θεοὶ δόσαν ἀγλαὰ δῶρα</span><br><span class="eng">So to Peleus too the gods gave splendid gifts</span></p>
+      <p class="verse"><span class="num">535</span><span class="greek" lang="grc">ἐκ γενετῆς· πάντας γὰρ ἐπʼ ἀνθρώπους ἐκέκαστο</span><br><span class="eng">from birth; for he surpassed all men</span></p>
+      <p class="verse"><span class="num">536</span><span class="greek" lang="grc">ὄλβῳ τε πλούτῳ τε, ἄνασσε δὲ Μυρμιδόνεσσι,</span><br><span class="eng">in wealth and riches, and ruled the Myrmidons,</span></p>
+      <p class="verse"><span class="num">537</span><span class="greek" lang="grc">καί οἱ θνητῷ ἐόντι θεὰν ποίησαν ἄκοιτιν.</span><br><span class="eng">and though mortal they made him a goddess for wife.</span></p>
+      <p class="verse"><span class="num">538</span><span class="greek" lang="grc">ἀλλʼ ἐπὶ καὶ τῷ θῆκε θεὸς κακόν, ὅττί οἱ οὔ τι</span><br><span class="eng">But on him too the god laid evil, that there was</span></p>
+      <p class="verse"><span class="num">539</span><span class="greek" lang="grc">παίδων ἐν μεγάροισι γονὴ γένετο κρειόντων,</span><br><span class="eng">no offspring of ruling sons in his halls,</span></p>
+      <p class="verse"><span class="num">540</span><span class="greek" lang="grc">ἀλλʼ ἕνα παῖδα τέκεν παναώριον· οὐδέ νυ τόν γε</span><br><span class="eng">but he begot one child, wholly untimely; nor do I</span></p>
+      <p class="verse"><span class="num">541</span><span class="greek" lang="grc">γηράσκοντα κομίζω, ἐπεὶ μάλα τηλόθι πάτρης</span><br><span class="eng">tend him as he grows old, since far from my country</span></p>
+      <p class="verse"><span class="num">542</span><span class="greek" lang="grc">ἧμαι ἐνὶ Τροίῃ, σέ τε κήδων ἠδὲ σὰ τέκνα.</span><br><span class="eng">I sit in Troy, caring for you and your children.</span></p>
+      <p class="verse"><span class="num">543</span><span class="greek" lang="grc">καὶ σὲ γέρον τὸ πρὶν μὲν ἀκούομεν ὄλβιον εἶναι·</span><br><span class="eng">And you, old man, we hear, were once prosperous;</span></p>
+      <p class="verse"><span class="num">544</span><span class="greek" lang="grc">ὅσσον Λέσβος ἄνω Μάκαρος ἕδος ἐντὸς ἐέργει</span><br><span class="eng">as far as Lesbos, seat of Macar, shuts in above,</span></p>
+      <p class="verse"><span class="num">545</span><span class="greek" lang="grc">καὶ Φρυγίη καθύπερθε καὶ Ἑλλήσποντος ἀπείρων,</span><br><span class="eng">and Phrygia beyond, and the boundless Hellespont,</span></p>
+      <p class="verse"><span class="num">546</span><span class="greek" lang="grc">τῶν σε γέρον πλούτῳ τε καὶ υἱάσι φασὶ κεκάσθαι.</span><br><span class="eng">of these you, old man, they say, excelled in wealth and sons.</span></p>
+      <p class="verse"><span class="num">547</span><span class="greek" lang="grc">αὐτὰρ ἐπεί τοι πῆμα τόδʼ ἤγαγον Οὐρανίωνες</span><br><span class="eng">But since the sons of Heaven brought this woe on you,</span></p>
+      <p class="verse"><span class="num">548</span><span class="greek" lang="grc">αἰεί τοι περὶ ἄστυ μάχαι τʼ ἀνδροκτασίαι τε.</span><br><span class="eng">there are always battles and slaughters about your city.</span></p>
+      <p class="verse"><span class="num">549</span><span class="greek" lang="grc">ἄνσχεο, μὴ δʼ ἀλίαστον ὀδύρεο σὸν κατὰ θυμόν·</span><br><span class="eng">Endure, and do not mourn unceasingly in your heart;</span></p>
+      <p class="verse"><span class="num">550</span><span class="greek" lang="grc">οὐ γάρ τι πρήξεις ἀκαχήμενος υἷος ἑῆος,</span><br><span class="eng">for you will accomplish nothing grieving for your son,</span></p>
+      <p class="verse"><span class="num">551</span><span class="greek" lang="grc">οὐδέ μιν ἀνστήσεις, πρὶν καὶ κακὸν ἄλλο πάθῃσθα.</span><br><span class="eng">nor will you raise him up, before you suffer another evil.</span></p>
+      <p class="verse"><span class="num">552</span><span class="greek" lang="grc">Τὸν δʼ ἠμείβετʼ ἔπειτα γέρων Πρίαμος θεοειδής·</span><br><span class="eng">And Priam, the old man, godlike, answered him then:</span></p>
+      <p class="verse"><span class="num">553</span><span class="greek" lang="grc">μή πω μʼ ἐς θρόνον ἵζε διοτρεφὲς ὄφρά κεν Ἕκτωρ</span><br><span class="eng">Do not yet make me sit on a seat, Zeus-nurtured, while Hector</span></p>
+      <p class="verse"><span class="num">554</span><span class="greek" lang="grc">κεῖται ἐνὶ κλισίῃσιν ἀκηδής, ἀλλὰ τάχιστα</span><br><span class="eng">lies in the huts uncared for, but quickly</span></p>
+      <p class="verse"><span class="num">555</span><span class="greek" lang="grc">λῦσον ἵνʼ ὀφθαλμοῖσιν ἴδω· σὺ δὲ δέξαι ἄποινα</span><br><span class="eng">release him, that I may see with my eyes; and accept the many</span></p>
+      <p class="verse"><span class="num">556</span><span class="greek" lang="grc">πολλά, τά τοι φέρομεν· σὺ δὲ τῶνδʼ ἀπόναιο, καὶ ἔλθοις</span><br><span class="eng">ransoms which we bring; and may you enjoy them, and come</span></p>
+      <p class="verse"><span class="num">557</span><span class="greek" lang="grc">σὴν ἐς πατρίδα γαῖαν, ἐπεί με πρῶτον ἔασας</span><br><span class="eng">to your own native land, since you let me first</span></p>
+      <p class="verse"><span class="num">558</span><span class="greek" lang="grc">αὐτόν τε ζώειν καὶ ὁρᾶν φάος ἠελίοιο.</span><br><span class="eng">live myself and see the light of the sun.</span></p>
+      <p class="verse"><span class="num">559</span><span class="greek" lang="grc">Τὸν δʼ ἄρʼ ὑπόδρα ἰδὼν προσέφη πόδας ὠκὺς Ἀχιλλεύς·</span><br><span class="eng">And looking darkly at him swift-footed Achilles said:</span></p>
+      <p class="verse"><span class="num">560</span><span class="greek" lang="grc">μηκέτι νῦν μʼ ἐρέθιζε γέρον· νοέω δὲ καὶ αὐτὸς</span><br><span class="eng">No longer provoke me, old man; I myself intend</span></p>
+      <p class="verse"><span class="num">561</span><span class="greek" lang="grc">Ἕκτορά τοι λῦσαι, Διόθεν δέ μοι ἄγγελος ἦλθε</span><br><span class="eng">to release Hector to you; a messenger came to me from Zeus,</span></p>
+      <p class="verse"><span class="num">562</span><span class="greek" lang="grc">μήτηρ, ἥ μʼ ἔτεκεν, θυγάτηρ ἁλίοιο γέροντος.</span><br><span class="eng">my mother, who bore me, daughter of the old man of the sea.</span></p>
+      <p class="verse"><span class="num">563</span><span class="greek" lang="grc">καὶ δέ σε γιγνώσκω Πρίαμε φρεσίν, οὐδέ με λήθεις,</span><br><span class="eng">And I know you too, Priam, in my wits, nor do you escape me,</span></p>
+      <p class="verse"><span class="num">564</span><span class="greek" lang="grc">ὅττι θεῶν τίς σʼ ἦγε θοὰς ἐπὶ νῆας Ἀχαιῶν.</span><br><span class="eng">that some god led you to the swift ships of the Achaeans.</span></p>
+      <p class="verse"><span class="num">565</span><span class="greek" lang="grc">οὐ γάρ κε τλαίη βροτὸς ἐλθέμεν, οὐδὲ μάλʼ ἡβῶν,</span><br><span class="eng">For no mortal would dare to come, not even a strong young man,</span></p>
+      <p class="verse"><span class="num">566</span><span class="greek" lang="grc">ἐς στρατόν· οὐδὲ γὰρ ἂν φυλάκους λάθοι, οὐδέ κʼ ὀχῆα</span><br><span class="eng">into the host; for he could not escape the guards, nor easily</span></p>
+      <p class="verse"><span class="num">567</span><span class="greek" lang="grc">ῥεῖα μετοχλίσσειε θυράων ἡμετεράων.</span><br><span class="eng">lift the bolt of our doors.</span></p>
+      <p class="verse"><span class="num">568</span><span class="greek" lang="grc">τὼ νῦν μή μοι μᾶλλον ἐν ἄλγεσι θυμὸν ὀρίνῃς,</span><br><span class="eng">Therefore do not stir my spirit further in my griefs,</span></p>
+      <p class="verse"><span class="num">569</span><span class="greek" lang="grc">μή σε γέρον οὐδʼ αὐτὸν ἐνὶ κλισίῃσιν ἐάσω</span><br><span class="eng">lest I not leave you in my huts, old man,</span></p>
+      <p class="verse"><span class="num">570</span><span class="greek" lang="grc">καὶ ἱκέτην περ ἐόντα, Διὸς δʼ ἀλίτωμαι ἐφετμάς.</span><br><span class="eng">though you are a suppliant, and sin against Zeus&#x27; commands.</span></p>
+      <p class="verse"><span class="num">571</span><span class="greek" lang="grc">Ὣς ἔφατʼ, ἔδεισεν δʼ ὃ γέρων καὶ ἐπείθετο μύθῳ.</span><br><span class="eng">So he spoke, and the old man feared and obeyed his word.</span></p>
+      <p class="verse"><span class="num">572</span><span class="greek" lang="grc">Πηλεΐδης δʼ οἴκοιο λέων ὣς ἆλτο θύραζε</span><br><span class="eng">And the son of Peleus leapt like a lion out of the house,</span></p>
+      <p class="verse"><span class="num">573</span><span class="greek" lang="grc">οὐκ οἶος, ἅμα τῷ γε δύω θεράποντες ἕποντο</span><br><span class="eng">not alone; with him two attendants followed,</span></p>
+      <p class="verse"><span class="num">574</span><span class="greek" lang="grc">ἥρως Αὐτομέδων ἠδʼ Ἄλκιμος, οὕς ῥα μάλιστα</span><br><span class="eng">the hero Automedon and Alcimus, whom Achilles honored most</span></p>
+      <p class="verse"><span class="num">575</span><span class="greek" lang="grc">τῖʼ Ἀχιλεὺς ἑτάρων μετὰ Πάτροκλόν γε θανόντα,</span><br><span class="eng">of his comrades after dead Patroclus;</span></p>
+      <p class="verse"><span class="num">576</span><span class="greek" lang="grc">οἳ τόθʼ ὑπὸ ζυγόφιν λύον ἵππους ἡμιόνους τε,</span><br><span class="eng">and they then loosed the horses and mules from the yoke,</span></p>
+      <p class="verse"><span class="num">577</span><span class="greek" lang="grc">ἐς δʼ ἄγαγον κήρυκα καλήτορα τοῖο γέροντος,</span><br><span class="eng">and led in the herald, crier of the old man,</span></p>
+      <p class="verse"><span class="num">578</span><span class="greek" lang="grc">κὰδ δʼ ἐπὶ δίφρου εἷσαν· ἐϋξέστου δʼ ἀπʼ ἀπήνης</span><br><span class="eng">and seated him on a chair; and from the well-polished wagon</span></p>
+      <p class="verse"><span class="num">579</span><span class="greek" lang="grc">ᾕρεον Ἑκτορέης κεφαλῆς ἀπερείσιʼ ἄποινα.</span><br><span class="eng">they took the ransom beyond counting for Hector&#x27;s head.</span></p>
+      <p class="verse"><span class="num">580</span><span class="greek" lang="grc">κὰδ δʼ ἔλιπον δύο φάρεʼ ἐΰννητόν τε χιτῶνα,</span><br><span class="eng">But they left two mantles and a well-spun tunic,</span></p>
+      <p class="verse"><span class="num">581</span><span class="greek" lang="grc">ὄφρα νέκυν πυκάσας δοίη οἶκον δὲ φέρεσθαι.</span><br><span class="eng">that he might wrap the corpse and give it to be carried home.</span></p>
+      <p class="verse"><span class="num">582</span><span class="greek" lang="grc">δμῳὰς δʼ ἐκκαλέσας λοῦσαι κέλετʼ ἀμφί τʼ ἀλεῖψαι</span><br><span class="eng">And calling out the handmaids he bade them wash and anoint it</span></p>
+      <p class="verse"><span class="num">583</span><span class="greek" lang="grc">νόσφιν ἀειράσας, ὡς μὴ Πρίαμος ἴδοι υἱόν,</span><br><span class="eng">apart, lifting it, that Priam might not see his son,</span></p>
+      <p class="verse"><span class="num">584</span><span class="greek" lang="grc">μὴ ὃ μὲν ἀχνυμένῃ κραδίῃ χόλον οὐκ ἐρύσαιτο</span><br><span class="eng">lest in his grieving heart he not restrain his wrath</span></p>
+      <p class="verse"><span class="num">585</span><span class="greek" lang="grc">παῖδα ἰδών, Ἀχιλῆι δʼ ὀρινθείη φίλον ἦτορ,</span><br><span class="eng">at seeing his child, and Achilles&#x27; dear heart be stirred,</span></p>
+      <p class="verse"><span class="num">586</span><span class="greek" lang="grc">καί ἑ κατακτείνειε, Διὸς δʼ ἀλίτηται ἐφετμάς.</span><br><span class="eng">and he kill him, and sin against Zeus&#x27; commands.</span></p>
+      <p class="verse"><span class="num">587</span><span class="greek" lang="grc">τὸν δʼ ἐπεὶ οὖν δμῳαὶ λοῦσαν καὶ χρῖσαν ἐλαίῳ,</span><br><span class="eng">And when the handmaids had washed him and anointed him with oil,</span></p>
+      <p class="verse"><span class="num">588</span><span class="greek" lang="grc">ἀμφὶ δέ μιν φᾶρος καλὸν βάλον ἠδὲ χιτῶνα,</span><br><span class="eng">and cast about him a fair mantle and tunic,</span></p>
+      <p class="verse"><span class="num">589</span><span class="greek" lang="grc">αὐτὸς τόν γʼ Ἀχιλεὺς λεχέων ἐπέθηκεν ἀείρας,</span><br><span class="eng">Achilles himself lifted him and laid him on the bier,</span></p>
+      <p class="verse"><span class="num">590</span><span class="greek" lang="grc">σὺν δʼ ἕταροι ἤειραν ἐϋξέστην ἐπʼ ἀπήνην.</span><br><span class="eng">and his comrades lifted him onto the well-polished wagon.</span></p>
+      <p class="verse"><span class="num">591</span><span class="greek" lang="grc">ᾤμωξέν τʼ ἄρʼ ἔπειτα, φίλον δʼ ὀνόμηνεν ἑταῖρον·</span><br><span class="eng">And he groaned then, and called his dear comrade by name:</span></p>
+      <p class="verse"><span class="num">592</span><span class="greek" lang="grc">μή μοι Πάτροκλε σκυδμαινέμεν, αἴ κε πύθηαι</span><br><span class="eng">Be not angry with me, Patroclus, if you learn,</span></p>
+      <p class="verse"><span class="num">593</span><span class="greek" lang="grc">εἰν Ἄιδός περ ἐὼν ὅτι Ἕκτορα δῖον ἔλυσα</span><br><span class="eng">even in Hades, that I released godlike Hector</span></p>
+      <p class="verse"><span class="num">594</span><span class="greek" lang="grc">πατρὶ φίλῳ, ἐπεὶ οὔ μοι ἀεικέα δῶκεν ἄποινα.</span><br><span class="eng">to his dear father, since he gave me no unseemly ransom;</span></p>
+      <p class="verse"><span class="num">595</span><span class="greek" lang="grc">σοὶ δʼ αὖ ἐγὼ καὶ τῶνδʼ ἀποδάσσομαι ὅσσʼ ἐπέοικεν.</span><br><span class="eng">and of this too I will give you your share, as is fitting.</span></p>
+      <p class="verse"><span class="num">596</span><span class="greek" lang="grc">Ἦ ῥα, καὶ ἐς κλισίην πάλιν ἤιε δῖος Ἀχιλλεύς,</span><br><span class="eng">He spoke, and godlike Achilles went back to the hut,</span></p>
+      <p class="verse"><span class="num">597</span><span class="greek" lang="grc">ἕζετο δʼ ἐν κλισμῷ πολυδαιδάλῳ ἔνθεν ἀνέστη</span><br><span class="eng">and sat on the finely wrought chair from which he had risen,</span></p>
+      <p class="verse"><span class="num">598</span><span class="greek" lang="grc">τοίχου τοῦ ἑτέρου, ποτὶ δὲ Πρίαμον φάτο μῦθον·</span><br><span class="eng">by the opposite wall, and spoke a word to Priam:</span></p>
+      <p class="verse"><span class="num">599</span><span class="greek" lang="grc">υἱὸς μὲν δή τοι λέλυται γέρον ὡς ἐκέλευες,</span><br><span class="eng">Your son is released, old man, as you bade,</span></p>
+      <p class="verse"><span class="num">600</span><span class="greek" lang="grc">κεῖται δʼ ἐν λεχέεσσʼ· ἅμα δʼ ἠοῖ φαινομένηφιν</span><br><span class="eng">and lies on a bier; and with the rising dawn</span></p>
+      <p class="verse"><span class="num">601</span><span class="greek" lang="grc">ὄψεαι αὐτὸς ἄγων· νῦν δὲ μνησώμεθα δόρπου.</span><br><span class="eng">you will see him yourself as you take him; but now let us think of supper.</span></p>
+      <p class="verse"><span class="num">602</span><span class="greek" lang="grc">καὶ γάρ τʼ ἠΰκομος Νιόβη ἐμνήσατο σίτου,</span><br><span class="eng">For even fair-haired Niobe thought of food,</span></p>
+      <p class="verse"><span class="num">603</span><span class="greek" lang="grc">τῇ περ δώδεκα παῖδες ἐνὶ μεγάροισιν ὄλοντο</span><br><span class="eng">whose twelve children perished in her halls,</span></p>
+      <p class="verse"><span class="num">604</span><span class="greek" lang="grc">ἓξ μὲν θυγατέρες, ἓξ δʼ υἱέες ἡβώοντες.</span><br><span class="eng">six daughters and six sons in the prime of youth.</span></p>
+      <p class="verse"><span class="num">605</span><span class="greek" lang="grc">τοὺς μὲν Ἀπόλλων πέφνεν ἀπʼ ἀργυρέοιο βιοῖο</span><br><span class="eng">The sons Apollo killed with his silver bow,</span></p>
+      <p class="verse"><span class="num">606</span><span class="greek" lang="grc">χωόμενος Νιόβῃ, τὰς δʼ Ἄρτεμις ἰοχέαιρα,</span><br><span class="eng">angered at Niobe, and the daughters arrow-pouring Artemis,</span></p>
+      <p class="verse"><span class="num">607</span><span class="greek" lang="grc">οὕνεκʼ ἄρα Λητοῖ ἰσάσκετο καλλιπαρῄῳ·</span><br><span class="eng">because she compared herself to Leto of the fair cheeks;</span></p>
+      <p class="verse"><span class="num">608</span><span class="greek" lang="grc">φῆ δοιὼ τεκέειν, ἣ δʼ αὐτὴ γείνατο πολλούς·</span><br><span class="eng">she said she had borne two, but she herself bore many;</span></p>
+      <p class="verse"><span class="num">609</span><span class="greek" lang="grc">τὼ δʼ ἄρα καὶ δοιώ περ ἐόντʼ ἀπὸ πάντας ὄλεσσαν.</span><br><span class="eng">and they, though only two, destroyed them all.</span></p>
+      <p class="verse"><span class="num">610</span><span class="greek" lang="grc">οἳ μὲν ἄρʼ ἐννῆμαρ κέατʼ ἐν φόνῳ, οὐδέ τις ἦεν</span><br><span class="eng">These lay nine days in blood, and there was none</span></p>
+      <p class="verse"><span class="num">611</span><span class="greek" lang="grc">κατθάψαι, λαοὺς δὲ λίθους ποίησε Κρονίων·</span><br><span class="eng">to bury them, for the son of Cronus made the people stones;</span></p>
+      <p class="verse"><span class="num">612</span><span class="greek" lang="grc">τοὺς δʼ ἄρα τῇ δεκάτῃ θάψαν θεοὶ Οὐρανίωνες.</span><br><span class="eng">but on the tenth the heavenly gods buried them.</span></p>
+      <p class="verse"><span class="num">613</span><span class="greek" lang="grc">ἣ δʼ ἄρα σίτου μνήσατʼ, ἐπεὶ κάμε δάκρυ χέουσα.</span><br><span class="eng">And she thought of food, when she was worn out with weeping.</span></p>
+      <p class="verse"><span class="num">614</span><span class="greek" lang="grc">νῦν δέ που ἐν πέτρῃσιν ἐν οὔρεσιν οἰοπόλοισιν</span><br><span class="eng">And now somewhere among the rocks in the lonely mountains,</span></p>
+      <p class="verse"><span class="num">615</span><span class="greek" lang="grc">ἐν Σιπύλῳ, ὅθι φασὶ θεάων ἔμμεναι εὐνὰς</span><br><span class="eng">on Sipylus, where they say are the couches of the goddesses,</span></p>
+      <p class="verse"><span class="num">616</span><span class="greek" lang="grc">νυμφάων, αἵ τʼ ἀμφʼ Ἀχελώιον ἐρρώσαντο,</span><br><span class="eng">the nymphs, who dance around the Achelous,</span></p>
+      <p class="verse"><span class="num">617</span><span class="greek" lang="grc">ἔνθα λίθος περ ἐοῦσα θεῶν ἐκ κήδεα πέσσει.</span><br><span class="eng">there, a stone, she broods over the griefs from the gods.</span></p>
+      <p class="verse"><span class="num">618</span><span class="greek" lang="grc">ἀλλʼ ἄγε δὴ καὶ νῶι μεδώμεθα δῖε γεραιὲ</span><br><span class="eng">But come, noble old man, let us too think</span></p>
+      <p class="verse"><span class="num">619</span><span class="greek" lang="grc">σίτου· ἔπειτά κεν αὖτε φίλον παῖδα κλαίοισθα</span><br><span class="eng">of food; and afterwards you may weep for your dear son,</span></p>
+      <p class="verse"><span class="num">620</span><span class="greek" lang="grc">Ἴλιον εἰσαγαγών· πολυδάκρυτος δέ τοι ἔσται.</span><br><span class="eng">taking him to Ilios; he will be much wept.</span></p>
+      <p class="verse"><span class="num">621</span><span class="greek" lang="grc">Ἦ καὶ ἀναΐξας ὄιν ἄργυφον ὠκὺς Ἀχιλλεὺς</span><br><span class="eng">He spoke, and swift Achilles, leaping up, slaughtered a white sheep;</span></p>
+      <p class="verse"><span class="num">622</span><span class="greek" lang="grc">σφάξʼ· ἕταροι δʼ ἔδερόν τε καὶ ἄμφεπον εὖ κατὰ κόσμον,</span><br><span class="eng">and his comrades flayed it and dressed it well in order,</span></p>
+      <p class="verse"><span class="num">623</span><span class="greek" lang="grc">μίστυλλόν τʼ ἄρʼ ἐπισταμένως πεῖράν τʼ ὀβελοῖσιν,</span><br><span class="eng">and cut it up skilfully and pierced it on spits,</span></p>
+      <p class="verse"><span class="num">624</span><span class="greek" lang="grc">ὄπτησάν τε περιφραδέως, ἐρύσαντό τε πάντα.</span><br><span class="eng">and roasted it carefully, and drew it all off.</span></p>
+      <p class="verse"><span class="num">625</span><span class="greek" lang="grc">Αὐτομέδων δʼ ἄρα σῖτον ἑλὼν ἐπένειμε τραπέζῃ</span><br><span class="eng">And Automedon took bread and set it out on the table</span></p>
+      <p class="verse"><span class="num">626</span><span class="greek" lang="grc">καλοῖς ἐν κανέοισιν· ἀτὰρ κρέα νεῖμεν Ἀχιλλεύς.</span><br><span class="eng">in fair baskets; and Achilles dealt out the meat.</span></p>
+      <p class="verse"><span class="num">627</span><span class="greek" lang="grc">οἳ δʼ ἐπʼ ὀνείαθʼ ἑτοῖμα προκείμενα χεῖρας ἴαλλον.</span><br><span class="eng">And they put out their hands to the good things lying ready before them.</span></p>
+      <p class="verse"><span class="num">628</span><span class="greek" lang="grc">αὐτὰρ ἐπεὶ πόσιος καὶ ἐδητύος ἐξ ἔρον ἕντο,</span><br><span class="eng">But when they had put away desire of drink and food,</span></p>
+      <p class="verse"><span class="num">629</span><span class="greek" lang="grc">ἤτοι Δαρδανίδης Πρίαμος θαύμαζʼ Ἀχιλῆα</span><br><span class="eng">Dardanian Priam marvelled at Achilles,</span></p>
+      <p class="verse"><span class="num">630</span><span class="greek" lang="grc">ὅσσος ἔην οἷός τε· θεοῖσι γὰρ ἄντα ἐῴκει·</span><br><span class="eng">how great he was and what manner of man; for he was like the gods;</span></p>
+      <p class="verse"><span class="num">631</span><span class="greek" lang="grc">αὐτὰρ ὃ Δαρδανίδην Πρίαμον θαύμαζεν Ἀχιλλεὺς</span><br><span class="eng">and Achilles marvelled at Dardanian Priam,</span></p>
+      <p class="verse"><span class="num">632</span><span class="greek" lang="grc">εἰσορόων ὄψίν τʼ ἀγαθὴν καὶ μῦθον ἀκούων.</span><br><span class="eng">looking at his noble look and hearing his speech.</span></p>
+      <p class="verse"><span class="num">633</span><span class="greek" lang="grc">αὐτὰρ ἐπεὶ τάρπησαν ἐς ἀλλήλους ὁρόωντες,</span><br><span class="eng">But when they had had their fill of gazing at each other,</span></p>
+      <p class="verse"><span class="num">634</span><span class="greek" lang="grc">τὸν πρότερος προσέειπε γέρων Πρίαμος θεοειδής·</span><br><span class="eng">first Priam, the old man, godlike, spoke to him:</span></p>
+      <p class="verse"><span class="num">635</span><span class="greek" lang="grc">λέξον νῦν με τάχιστα διοτρεφές, ὄφρα καὶ ἤδη</span><br><span class="eng">Lay me down now quickly, Zeus-nurtured, that even now</span></p>
+      <p class="verse"><span class="num">636</span><span class="greek" lang="grc">ὕπνῳ ὕπο γλυκερῷ ταρπώμεθα κοιμηθέντες·</span><br><span class="eng">we may take our fill of sweet sleep, lying down;</span></p>
+      <p class="verse"><span class="num">637</span><span class="greek" lang="grc">οὐ γάρ πω μύσαν ὄσσε ὑπὸ βλεφάροισιν ἐμοῖσιν</span><br><span class="eng">for not yet have my eyes closed beneath my eyelids</span></p>
+      <p class="verse"><span class="num">638</span><span class="greek" lang="grc">ἐξ οὗ σῇς ὑπὸ χερσὶν ἐμὸς πάις ὤλεσε θυμόν,</span><br><span class="eng">since my son lost his life at your hands,</span></p>
+      <p class="verse"><span class="num">639</span><span class="greek" lang="grc">ἀλλʼ αἰεὶ στενάχω καὶ κήδεα μυρία πέσσω</span><br><span class="eng">but always I groan and brood over countless griefs,</span></p>
+      <p class="verse"><span class="num">640</span><span class="greek" lang="grc">αὐλῆς ἐν χόρτοισι κυλινδόμενος κατὰ κόπρον.</span><br><span class="eng">rolling in the dung of the court.</span></p>
+      <p class="verse"><span class="num">641</span><span class="greek" lang="grc">νῦν δὴ καὶ σίτου πασάμην καὶ αἴθοπα οἶνον</span><br><span class="eng">Now I have tasted food, and let bright wine</span></p>
+      <p class="verse"><span class="num">642</span><span class="greek" lang="grc">λαυκανίης καθέηκα· πάρος γε μὲν οὔ τι πεπάσμην.</span><br><span class="eng">down my throat; before I had not tasted.</span></p>
+      <p class="verse"><span class="num">643</span><span class="greek" lang="grc">Ἦ ῥʼ, Ἀχιλεὺς δʼ ἑτάροισιν ἰδὲ δμῳῇσι κέλευσε</span><br><span class="eng">He spoke, and Achilles bade his comrades and handmaids</span></p>
+      <p class="verse"><span class="num">644</span><span class="greek" lang="grc">δέμνιʼ ὑπʼ αἰθούσῃ θέμεναι καὶ ῥήγεα καλὰ</span><br><span class="eng">set beds under the portico and lay fair purple</span></p>
+      <p class="verse"><span class="num">645</span><span class="greek" lang="grc">πορφύρεʼ ἐμβαλέειν, στορέσαι τʼ ἐφύπερθε τάπητας,</span><br><span class="eng">blankets on them, and spread rugs above,</span></p>
+      <p class="verse"><span class="num">646</span><span class="greek" lang="grc">χλαίνας τʼ ἐνθέμεναι οὔλας καθύπερθεν ἕσασθαι.</span><br><span class="eng">and put woolly cloaks over them to be worn.</span></p>
+      <p class="verse"><span class="num">647</span><span class="greek" lang="grc">αἳ δʼ ἴσαν ἐκ μεγάροιο δάος μετὰ χερσὶν ἔχουσαι,</span><br><span class="eng">And they went from the hall with torches in their hands,</span></p>
+      <p class="verse"><span class="num">648</span><span class="greek" lang="grc">αἶψα δʼ ἄρα στόρεσαν δοιὼ λέχεʼ ἐγκονέουσαι.</span><br><span class="eng">and quickly spread two beds, hurrying.</span></p>
+      <p class="verse"><span class="num">649</span><span class="greek" lang="grc">τὸν δʼ ἐπικερτομέων προσέφη πόδας ὠκὺς Ἀχιλλεύς·</span><br><span class="eng">And taunting him, swift-footed Achilles said:</span></p>
+      <p class="verse"><span class="num">650</span><span class="greek" lang="grc">ἐκτὸς μὲν δὴ λέξο γέρον φίλε, μή τις Ἀχαιῶν</span><br><span class="eng">Lie outside, dear old man, lest some counsellor</span></p>
+      <p class="verse"><span class="num">651</span><span class="greek" lang="grc">ἐνθάδʼ ἐπέλθῃσιν βουληφόρος, οἵ τέ μοι αἰεὶ</span><br><span class="eng">of the Achaeans come here, who are always</span></p>
+      <p class="verse"><span class="num">652</span><span class="greek" lang="grc">βουλὰς βουλεύουσι παρήμενοι, ἣ θέμις ἐστί·</span><br><span class="eng">sitting by me planning counsels, as is right;</span></p>
+      <p class="verse"><span class="num">653</span><span class="greek" lang="grc">τῶν εἴ τίς σε ἴδοιτο θοὴν διὰ νύκτα μέλαιναν,</span><br><span class="eng">if one of them should see you through the swift black night,</span></p>
+      <p class="verse"><span class="num">654</span><span class="greek" lang="grc">αὐτίκʼ ἂν ἐξείποι Ἀγαμέμνονι ποιμένι λαῶν,</span><br><span class="eng">at once he would tell Agamemnon, shepherd of the people,</span></p>
+      <p class="verse"><span class="num">655</span><span class="greek" lang="grc">καί κεν ἀνάβλησις λύσιος νεκροῖο γένηται.</span><br><span class="eng">and there might be a delay in the ransoming of the corpse.</span></p>
+      <p class="verse"><span class="num">656</span><span class="greek" lang="grc">ἀλλʼ ἄγε μοι τόδε εἰπὲ καὶ ἀτρεκέως κατάλεξον,</span><br><span class="eng">But come, tell me this and relate it truly:</span></p>
+      <p class="verse"><span class="num">657</span><span class="greek" lang="grc">ποσσῆμαρ μέμονας κτερεϊζέμεν Ἕκτορα δῖον,</span><br><span class="eng">how many days do you intend to give godlike Hector funeral rites,</span></p>
+      <p class="verse"><span class="num">658</span><span class="greek" lang="grc">ὄφρα τέως αὐτός τε μένω καὶ λαὸν ἐρύκω.</span><br><span class="eng">that I may wait so long myself and hold back the people.</span></p>
+      <p class="verse"><span class="num">659</span><span class="greek" lang="grc">Τὸν δʼ ἠμείβετʼ ἔπειτα γέρων Πρίαμος θεοειδής·</span><br><span class="eng">And Priam, the old man, godlike, answered him then:</span></p>
+      <p class="verse"><span class="num">660</span><span class="greek" lang="grc">εἰ μὲν δή μʼ ἐθέλεις τελέσαι τάφον Ἕκτορι δίῳ,</span><br><span class="eng">If you really wish me to complete the burial of godlike Hector,</span></p>
+      <p class="verse"><span class="num">661</span><span class="greek" lang="grc">ὧδέ κέ μοι ῥέζων Ἀχιλεῦ κεχαρισμένα θείης.</span><br><span class="eng">doing thus, Achilles, you would give me favor.</span></p>
+      <p class="verse"><span class="num">662</span><span class="greek" lang="grc">οἶσθα γὰρ ὡς κατὰ ἄστυ ἐέλμεθα, τηλόθι δʼ ὕλη</span><br><span class="eng">For you know how we are shut up in the city, and the wood is</span></p>
+      <p class="verse"><span class="num">663</span><span class="greek" lang="grc">ἀξέμεν ἐξ ὄρεος, μάλα δὲ Τρῶες δεδίασιν.</span><br><span class="eng">far to fetch from the mountain, and the Trojans are very afraid.</span></p>
+      <p class="verse"><span class="num">664</span><span class="greek" lang="grc">ἐννῆμαρ μέν κʼ αὐτὸν ἐνὶ μεγάροις γοάοιμεν,</span><br><span class="eng">Nine days we would mourn him in our halls,</span></p>
+      <p class="verse"><span class="num">665</span><span class="greek" lang="grc">τῇ δεκάτῃ δέ κε θάπτοιμεν δαινῦτό τε λαός,</span><br><span class="eng">and on the tenth bury him and let the people feast,</span></p>
+      <p class="verse"><span class="num">666</span><span class="greek" lang="grc">ἑνδεκάτῃ δέ κε τύμβον ἐπʼ αὐτῷ ποιήσαιμεν,</span><br><span class="eng">and on the eleventh make a mound over him,</span></p>
+      <p class="verse"><span class="num">667</span><span class="greek" lang="grc">τῇ δὲ δυωδεκάτῃ πολεμίξομεν εἴ περ ἀνάγκη.</span><br><span class="eng">and on the twelfth we will fight, if we must.</span></p>
+      <p class="verse"><span class="num">668</span><span class="greek" lang="grc">Τὸν δʼ αὖτε προσέειπε ποδάρκης δῖος Ἀχιλλεύς·</span><br><span class="eng">And swift-footed godlike Achilles answered him in turn:</span></p>
+      <p class="verse"><span class="num">669</span><span class="greek" lang="grc">ἔσται τοι καὶ ταῦτα γέρον Πρίαμʼ ὡς σὺ κελεύεις·</span><br><span class="eng">This too shall be, old Priam, as you bid;</span></p>
+      <p class="verse"><span class="num">670</span><span class="greek" lang="grc">σχήσω γὰρ πόλεμον τόσσον χρόνον ὅσσον ἄνωγας.</span><br><span class="eng">for I will hold back the war as long as you ask.</span></p>
+      <p class="verse"><span class="num">671</span><span class="greek" lang="grc">Ὣς ἄρα φωνήσας ἐπὶ καρπῷ χεῖρα γέροντος</span><br><span class="eng">So speaking he grasped the old man&#x27;s right hand</span></p>
+      <p class="verse"><span class="num">672</span><span class="greek" lang="grc">ἔλλαβε δεξιτερήν, μή πως δείσειʼ ἐνὶ θυμῷ.</span><br><span class="eng">at the wrist, so that he might not fear in his heart.</span></p>
+      <p class="verse"><span class="num">673</span><span class="greek" lang="grc">οἳ μὲν ἄρʼ ἐν προδόμῳ δόμου αὐτόθι κοιμήσαντο</span><br><span class="eng">So they slept there in the forepart of the house,</span></p>
+      <p class="verse"><span class="num">674</span><span class="greek" lang="grc">κῆρυξ καὶ Πρίαμος πυκινὰ φρεσὶ μήδεʼ ἔχοντες,</span><br><span class="eng">the herald and Priam, with shrewd counsels in their wits;</span></p>
+      <p class="verse"><span class="num">675</span><span class="greek" lang="grc">αὐτὰρ Ἀχιλλεὺς εὗδε μυχῷ κλισίης ἐϋπήκτου·</span><br><span class="eng">but Achilles slept in the inner part of the well-built hut,</span></p>
+      <p class="verse"><span class="num">676</span><span class="greek" lang="grc">τῷ δὲ Βρισηὶς παρελέξατο καλλιπάρῃος.</span><br><span class="eng">and beside him lay Briseis of the fair cheeks.</span></p>
+      <p class="verse"><span class="num">677</span><span class="greek" lang="grc">Ἄλλοι μέν ῥα θεοί τε καὶ ἀνέρες ἱπποκορυσταὶ</span><br><span class="eng">The other gods and horse-helmeted men</span></p>
+      <p class="verse"><span class="num">678</span><span class="greek" lang="grc">εὗδον παννύχιοι μαλακῷ δεδμημένοι ὕπνῳ·</span><br><span class="eng">slept all night, overcome by soft sleep;</span></p>
+      <p class="verse"><span class="num">679</span><span class="greek" lang="grc">ἀλλʼ οὐχ Ἑρμείαν ἐριούνιον ὕπνος ἔμαρπτεν</span><br><span class="eng">but sleep did not seize Hermes, the greatly helpful,</span></p>
+      <p class="verse"><span class="num">680</span><span class="greek" lang="grc">ὁρμαίνοντʼ ἀνὰ θυμὸν ὅπως Πρίαμον βασιλῆα</span><br><span class="eng">as he pondered in his heart how he might send Priam the king</span></p>
+      <p class="verse"><span class="num">681</span><span class="greek" lang="grc">νηῶν ἐκπέμψειε λαθὼν ἱεροὺς πυλαωρούς.</span><br><span class="eng">away from the ships, unseen by the holy gate-guards.</span></p>
+      <p class="verse"><span class="num">682</span><span class="greek" lang="grc">στῆ δʼ ἄρʼ ὑπὲρ κεφαλῆς καί μιν πρὸς μῦθον ἔειπεν·</span><br><span class="eng">He stood above his head and spoke a word to him:</span></p>
+      <p class="verse"><span class="num">683</span><span class="greek" lang="grc">ὦ γέρον οὔ νύ τι σοί γε μέλει κακόν, οἷον ἔθʼ εὕδεις</span><br><span class="eng">Old man, you have no care of evil, that you still sleep</span></p>
+      <p class="verse"><span class="num">684</span><span class="greek" lang="grc">ἀνδράσιν ἐν δηίοισιν, ἐπεί σʼ εἴασεν Ἀχιλλεύς.</span><br><span class="eng">among hostile men, since Achilles spared you.</span></p>
+      <p class="verse"><span class="num">685</span><span class="greek" lang="grc">καὶ νῦν μὲν φίλον υἱὸν ἐλύσαο, πολλὰ δʼ ἔδωκας·</span><br><span class="eng">Now you have ransomed your dear son, and given much;</span></p>
+      <p class="verse"><span class="num">686</span><span class="greek" lang="grc">σεῖο δέ κε ζωοῦ καὶ τρὶς τόσα δοῖεν ἄποινα</span><br><span class="eng">but for you alive three times as much ransom would the sons</span></p>
+      <p class="verse"><span class="num">687</span><span class="greek" lang="grc">παῖδες τοὶ μετόπισθε λελειμμένοι, αἴ κʼ Ἀγαμέμνων</span><br><span class="eng">left behind give, if Agamemnon son of Atreus</span></p>
+      <p class="verse"><span class="num">688</span><span class="greek" lang="grc">γνώῃ σʼ Ἀτρεΐδης, γνώωσι δὲ πάντες Ἀχαιοί.</span><br><span class="eng">should know you, and all the Achaeans know.</span></p>
+      <p class="verse"><span class="num">689</span><span class="greek" lang="grc">Ὣς ἔφατʼ, ἔδεισεν δʼ ὃ γέρων, κήρυκα δʼ ἀνίστη.</span><br><span class="eng">So he spoke, and the old man feared, and roused the herald.</span></p>
+      <p class="verse"><span class="num">690</span><span class="greek" lang="grc">τοῖσιν δʼ Ἑρμείας ζεῦξʼ ἵππους ἡμιόνους τε,</span><br><span class="eng">And for them Hermes yoked the horses and mules,</span></p>
+      <p class="verse"><span class="num">691</span><span class="greek" lang="grc">ῥίμφα δʼ ἄρʼ αὐτὸς ἔλαυνε κατὰ στρατόν, οὐδέ τις ἔγνω.</span><br><span class="eng">and himself drove swiftly through the host, and none knew.</span></p>
+      <p class="verse"><span class="num">692</span><span class="greek" lang="grc">Ἀλλʼ ὅτε δὴ πόρον ἷξον ἐϋρρεῖος ποταμοῖο</span><br><span class="eng">But when they came to the ford of the fair-flowing river,</span></p>
+      <p class="verse"><span class="num">693</span><span class="greek" lang="grc">Ξάνθου δινήεντος, ὃν ἀθάνατος τέκετο Ζεύς,</span><br><span class="eng">eddying Xanthus, whom immortal Zeus begot,</span></p>
+      <p class="verse"><span class="num">694</span><span class="greek" lang="grc">Ἑρμείας μὲν ἔπειτʼ ἀπέβη πρὸς μακρὸν Ὄλυμπον,</span><br><span class="eng">Hermes then went off to high Olympus,</span></p>
+      <p class="verse"><span class="num">695</span><span class="greek" lang="grc">Ἠὼς δὲ κροκόπεπλος ἐκίδνατο πᾶσαν ἐπʼ αἶαν,</span><br><span class="eng">and saffron-robed Dawn spread over all the earth;</span></p>
+      <p class="verse"><span class="num">696</span><span class="greek" lang="grc">οἳ δʼ εἰς ἄστυ ἔλων οἰμωγῇ τε στοναχῇ τε</span><br><span class="eng">and they drove to the city with wailing and groaning</span></p>
+      <p class="verse"><span class="num">697</span><span class="greek" lang="grc">ἵππους, ἡμίονοι δὲ νέκυν φέρον. οὐδέ τις ἄλλος</span><br><span class="eng">the horses, and the mules carried the corpse. Nor did any other</span></p>
+      <p class="verse"><span class="num">698</span><span class="greek" lang="grc">ἔγνω πρόσθʼ ἀνδρῶν καλλιζώνων τε γυναικῶν,</span><br><span class="eng">know it first of men and fair-girdled women,</span></p>
+      <p class="verse"><span class="num">699</span><span class="greek" lang="grc">ἀλλʼ ἄρα Κασσάνδρη ἰκέλη χρυσῇ Ἀφροδίτῃ</span><br><span class="eng">but Cassandra, like golden Aphrodite,</span></p>
+      <p class="verse"><span class="num">700</span><span class="greek" lang="grc">Πέργαμον εἰσαναβᾶσα φίλον πατέρʼ εἰσενόησεν</span><br><span class="eng">having gone up Pergamus, saw her dear father</span></p>
+      <p class="verse"><span class="num">701</span><span class="greek" lang="grc">ἑσταότʼ ἐν δίφρῳ, κήρυκά τε ἀστυβοώτην·</span><br><span class="eng">standing in the chariot, and the city-crying herald;</span></p>
+      <p class="verse"><span class="num">702</span><span class="greek" lang="grc">τὸν δʼ ἄρʼ ἐφʼ ἡμιόνων ἴδε κείμενον ἐν λεχέεσσι·</span><br><span class="eng">and him she saw on the mules, lying on the bier;</span></p>
+      <p class="verse"><span class="num">703</span><span class="greek" lang="grc">κώκυσέν τʼ ἄρʼ ἔπειτα γέγωνέ τε πᾶν κατὰ ἄστυ·</span><br><span class="eng">and she cried out, and called through all the city:</span></p>
+      <p class="verse"><span class="num">704</span><span class="greek" lang="grc">ὄψεσθε Τρῶες καὶ Τρῳάδες Ἕκτορʼ ἰόντες,</span><br><span class="eng">Come and see Hector, Trojan men and women,</span></p>
+      <p class="verse"><span class="num">705</span><span class="greek" lang="grc">εἴ ποτε καὶ ζώοντι μάχης ἐκνοστήσαντι</span><br><span class="eng">if ever you rejoiced when he came home alive from battle;</span></p>
+      <p class="verse"><span class="num">706</span><span class="greek" lang="grc">χαίρετʼ, ἐπεὶ μέγα χάρμα πόλει τʼ ἦν παντί τε δήμῳ.</span><br><span class="eng">for he was a great joy to the city and all the people.</span></p>
+      <p class="verse"><span class="num">707</span><span class="greek" lang="grc">Ὣς ἔφατʼ, οὐδέ τις αὐτόθʼ ἐνὶ πτόλεϊ λίπετʼ ἀνὴρ</span><br><span class="eng">So she spoke, and no man was left there in the city,</span></p>
+      <p class="verse"><span class="num">708</span><span class="greek" lang="grc">οὐδὲ γυνή· πάντας γὰρ ἀάσχετον ἵκετο πένθος·</span><br><span class="eng">nor woman; for unbearable grief came on all;</span></p>
+      <p class="verse"><span class="num">709</span><span class="greek" lang="grc">ἀγχοῦ δὲ ξύμβληντο πυλάων νεκρὸν ἄγοντι.</span><br><span class="eng">and near the gates they met him bringing the corpse.</span></p>
+      <p class="verse"><span class="num">710</span><span class="greek" lang="grc">πρῶται τόν γʼ ἄλοχός τε φίλη καὶ πότνια μήτηρ</span><br><span class="eng">First his dear wife and lady mother</span></p>
+      <p class="verse"><span class="num">711</span><span class="greek" lang="grc">τιλλέσθην ἐπʼ ἄμαξαν ἐΰτροχον ἀΐξασαι</span><br><span class="eng">tore their hair, rushing at the well-wheeled wagon,</span></p>
+      <p class="verse"><span class="num">712</span><span class="greek" lang="grc">ἁπτόμεναι κεφαλῆς· κλαίων δʼ ἀμφίσταθʼ ὅμιλος.</span><br><span class="eng">touching his head; and the crowd stood weeping about.</span></p>
+      <p class="verse"><span class="num">713</span><span class="greek" lang="grc">καί νύ κε δὴ πρόπαν ἦμαρ ἐς ἠέλιον καταδύντα</span><br><span class="eng">And now all day long till the setting of the sun</span></p>
+      <p class="verse"><span class="num">714</span><span class="greek" lang="grc">Ἕκτορα δάκρυ χέοντες ὀδύροντο πρὸ πυλάων,</span><br><span class="eng">they would have wept for Hector, shedding tears before the gates,</span></p>
+      <p class="verse"><span class="num">715</span><span class="greek" lang="grc">εἰ μὴ ἄρʼ ἐκ δίφροιο γέρων λαοῖσι μετηύδα·</span><br><span class="eng">had not the old man spoken to the people from the chariot:</span></p>
+      <p class="verse"><span class="num">716</span><span class="greek" lang="grc">εἴξατέ μοι οὐρεῦσι διελθέμεν· αὐτὰρ ἔπειτα</span><br><span class="eng">Make way for the mules to pass; and afterwards</span></p>
+      <p class="verse"><span class="num">717</span><span class="greek" lang="grc">ἄσεσθε κλαυθμοῖο, ἐπὴν ἀγάγωμι δόμον δέ.</span><br><span class="eng">you shall be glutted with weeping, when I have brought him home.</span></p>
+      <p class="verse"><span class="num">718</span><span class="greek" lang="grc">Ὣς ἔφαθʼ, οἳ δὲ διέστησαν καὶ εἶξαν ἀπήνῃ.</span><br><span class="eng">So he spoke, and they stood apart and made way for the wagon.</span></p>
+      <p class="verse"><span class="num">719</span><span class="greek" lang="grc">οἳ δʼ ἐπεὶ εἰσάγαγον κλυτὰ δώματα, τὸν μὲν ἔπειτα</span><br><span class="eng">And when they had brought him into the famous house, they laid him</span></p>
+      <p class="verse"><span class="num">720</span><span class="greek" lang="grc">τρητοῖς ἐν λεχέεσσι θέσαν, παρὰ δʼ εἷσαν ἀοιδοὺς</span><br><span class="eng">on a corded bed, and beside him set singers,</span></p>
+      <p class="verse"><span class="num">721</span><span class="greek" lang="grc">θρήνων ἐξάρχους, οἵ τε στονόεσσαν ἀοιδὴν</span><br><span class="eng">leaders of dirges, who sang a mournful song;</span></p>
+      <p class="verse"><span class="num">722</span><span class="greek" lang="grc">οἳ μὲν ἄρʼ ἐθρήνεον, ἐπὶ δὲ στενάχοντο γυναῖκες.</span><br><span class="eng">they sang the dirge, and the women groaned in answer.</span></p>
+      <p class="verse"><span class="num">723</span><span class="greek" lang="grc">τῇσιν δʼ Ἀνδρομάχη λευκώλενος ἦρχε γόοιο</span><br><span class="eng">And among them white-armed Andromache led the lament,</span></p>
+      <p class="verse"><span class="num">724</span><span class="greek" lang="grc">Ἕκτορος ἀνδροφόνοιο κάρη μετὰ χερσὶν ἔχουσα·</span><br><span class="eng">holding the head of man-slaying Hector in her hands:</span></p>
+      <p class="verse"><span class="num">725</span><span class="greek" lang="grc">ἆνερ ἀπʼ αἰῶνος νέος ὤλεο, κὰδ δέ με χήρην</span><br><span class="eng">Husband, you have perished young from life, and you leave me a widow</span></p>
+      <p class="verse"><span class="num">726</span><span class="greek" lang="grc">λείπεις ἐν μεγάροισι· πάις δʼ ἔτι νήπιος αὔτως</span><br><span class="eng">in the halls; and the child is still an infant,</span></p>
+      <p class="verse"><span class="num">727</span><span class="greek" lang="grc">ὃν τέκομεν σύ τʼ ἐγώ τε δυσάμμοροι, οὐδέ μιν οἴω</span><br><span class="eng">whom you and I, ill-fated, begot; nor do I think he will</span></p>
+      <p class="verse"><span class="num">728</span><span class="greek" lang="grc">ἥβην ἵξεσθαι· πρὶν γὰρ πόλις ἧδε κατʼ ἄκρης</span><br><span class="eng">reach manhood; for before that this city will be utterly</span></p>
+      <p class="verse"><span class="num">729</span><span class="greek" lang="grc">πέρσεται· ἦ γὰρ ὄλωλας ἐπίσκοπος, ὅς τέ μιν αὐτὴν</span><br><span class="eng">sacked; for you, its guardian, have perished, who</span></p>
+      <p class="verse"><span class="num">730</span><span class="greek" lang="grc">ῥύσκευ, ἔχες δʼ ἀλόχους κεδνὰς καὶ νήπια τέκνα,</span><br><span class="eng">protected it, and kept its noble wives and infant children,</span></p>
+      <p class="verse"><span class="num">731</span><span class="greek" lang="grc">αἳ δή τοι τάχα νηυσὶν ὀχήσονται γλαφυρῇσι,</span><br><span class="eng">who soon will be carried off in the hollow ships,</span></p>
+      <p class="verse"><span class="num">732</span><span class="greek" lang="grc">καὶ μὲν ἐγὼ μετὰ τῇσι· σὺ δʼ αὖ τέκος ἢ ἐμοὶ αὐτῇ</span><br><span class="eng">and I among them; and you, child, will either follow me</span></p>
+      <p class="verse"><span class="num">733</span><span class="greek" lang="grc">ἕψεαι, ἔνθά κεν ἔργα ἀεικέα ἐργάζοιο</span><br><span class="eng">where you will do unseemly work,</span></p>
+      <p class="verse"><span class="num">734</span><span class="greek" lang="grc">ἀθλεύων πρὸ ἄνακτος ἀμειλίχου, ἤ τις Ἀχαιῶν</span><br><span class="eng">toiling before a harsh master, or some Achaean</span></p>
+      <p class="verse"><span class="num">735</span><span class="greek" lang="grc">ῥίψει χειρὸς ἑλὼν ἀπὸ πύργου λυγρὸν ὄλεθρον</span><br><span class="eng">will take you by the hand and hurl you from a tower to a grievous death,</span></p>
+      <p class="verse"><span class="num">736</span><span class="greek" lang="grc">χωόμενος, ᾧ δή που ἀδελφεὸν ἔκτανεν Ἕκτωρ</span><br><span class="eng">angered because Hector killed his brother,</span></p>
+      <p class="verse"><span class="num">737</span><span class="greek" lang="grc">ἢ πατέρʼ ἠὲ καὶ υἱόν, ἐπεὶ μάλα πολλοὶ Ἀχαιῶν</span><br><span class="eng">or father, or son, since very many of the Achaeans</span></p>
+      <p class="verse"><span class="num">738</span><span class="greek" lang="grc">Ἕκτορος ἐν παλάμῃσιν ὀδὰξ ἕλον ἄσπετον οὖδας.</span><br><span class="eng">in Hector&#x27;s hands bit the boundless earth with their teeth.</span></p>
+      <p class="verse"><span class="num">739</span><span class="greek" lang="grc">οὐ γὰρ μείλιχος ἔσκε πατὴρ τεὸς ἐν δαῒ λυγρῇ·</span><br><span class="eng">For your father was not gentle in grievous battle;</span></p>
+      <p class="verse"><span class="num">740</span><span class="greek" lang="grc">τὼ καί μιν λαοὶ μὲν ὀδύρονται κατὰ ἄστυ,</span><br><span class="eng">therefore the people mourn him through the city,</span></p>
+      <p class="verse"><span class="num">741</span><span class="greek" lang="grc">ἀρητὸν δὲ τοκεῦσι γόον καὶ πένθος ἔθηκας</span><br><span class="eng">and you have brought parents a curse and grief</span></p>
+      <p class="verse"><span class="num">742</span><span class="greek" lang="grc">Ἕκτορ· ἐμοὶ δὲ μάλιστα λελείψεται ἄλγεα λυγρά.</span><br><span class="eng">not to be borne, Hector; and to me most of all grievous pains will be left.</span></p>
+      <p class="verse"><span class="num">743</span><span class="greek" lang="grc">οὐ γάρ μοι θνῄσκων λεχέων ἐκ χεῖρας ὄρεξας,</span><br><span class="eng">For dying you did not stretch out your hands to me from bed,</span></p>
+      <p class="verse"><span class="num">744</span><span class="greek" lang="grc">οὐδέ τί μοι εἶπες πυκινὸν ἔπος, οὗ τέ κεν αἰεὶ</span><br><span class="eng">nor did you say to me a wise word, which I might</span></p>
+      <p class="verse"><span class="num">745</span><span class="greek" lang="grc">μεμνῄμην νύκτάς τε καὶ ἤματα δάκρυ χέουσα.</span><br><span class="eng">always remember night and day, shedding tears.</span></p>
+      <p class="verse"><span class="num">746</span><span class="greek" lang="grc">Ὣς ἔφατο κλαίουσʼ, ἐπὶ δὲ στενάχοντο γυναῖκες.</span><br><span class="eng">So she spoke weeping, and the women groaned in answer.</span></p>
+      <p class="verse"><span class="num">747</span><span class="greek" lang="grc">τῇσιν δʼ αὖθʼ Ἑκάβη ἁδινοῦ ἐξῆρχε γόοιο·</span><br><span class="eng">And among them Hecuba led the thick lament:</span></p>
+      <p class="verse"><span class="num">748</span><span class="greek" lang="grc">Ἕκτορ ἐμῷ θυμῷ πάντων πολὺ φίλτατε παίδων,</span><br><span class="eng">Hector, far dearest to my heart of all my sons,</span></p>
+      <p class="verse"><span class="num">749</span><span class="greek" lang="grc">ἦ μέν μοι ζωός περ ἐὼν φίλος ἦσθα θεοῖσιν·</span><br><span class="eng">truly while you lived you were dear to the gods,</span></p>
+      <p class="verse"><span class="num">750</span><span class="greek" lang="grc">οἳ δʼ ἄρα σεῦ κήδοντο καὶ ἐν θανάτοιό περ αἴσῃ.</span><br><span class="eng">and they cared for you even in the lot of death.</span></p>
+      <p class="verse"><span class="num">751</span><span class="greek" lang="grc">ἄλλους μὲν γὰρ παῖδας ἐμοὺς πόδας ὠκὺς Ἀχιλλεὺς</span><br><span class="eng">For other sons of mine swift-footed Achilles</span></p>
+      <p class="verse"><span class="num">752</span><span class="greek" lang="grc">πέρνασχʼ ὅν τινʼ ἕλεσκε πέρην ἁλὸς ἀτρυγέτοιο,</span><br><span class="eng">sold, whomever he took, over the unharvested sea,</span></p>
+      <p class="verse"><span class="num">753</span><span class="greek" lang="grc">ἐς Σάμον ἔς τʼ Ἴμβρον καὶ Λῆμνον ἀμιχθαλόεσσαν·</span><br><span class="eng">to Samos and Imbros and misty Lemnos;</span></p>
+      <p class="verse"><span class="num">754</span><span class="greek" lang="grc">σεῦ δʼ ἐπεὶ ἐξέλετο ψυχὴν ταναήκεϊ χαλκῷ,</span><br><span class="eng">but you, when he took your life with long-edged bronze,</span></p>
+      <p class="verse"><span class="num">755</span><span class="greek" lang="grc">πολλὰ ῥυστάζεσκεν ἑοῦ περὶ σῆμʼ ἑτάροιο</span><br><span class="eng">he dragged many times around the tomb of his comrade</span></p>
+      <p class="verse"><span class="num">756</span><span class="greek" lang="grc">Πατρόκλου, τὸν ἔπεφνες· ἀνέστησεν δέ μιν οὐδʼ ὧς.</span><br><span class="eng">Patroclus, whom you killed; yet he did not raise him thus.</span></p>
+      <p class="verse"><span class="num">757</span><span class="greek" lang="grc">νῦν δέ μοι ἑρσήεις καὶ πρόσφατος ἐν μεγάροισι</span><br><span class="eng">Now dewy and fresh you lie in my halls,</span></p>
+      <p class="verse"><span class="num">758</span><span class="greek" lang="grc">κεῖσαι, τῷ ἴκελος ὅν τʼ ἀργυρότοξος Ἀπόλλων</span><br><span class="eng">like one whom silver-bowed Apollo</span></p>
+      <p class="verse"><span class="num">759</span><span class="greek" lang="grc">οἷς ἀγανοῖσι βέλεσσιν ἐποιχόμενος κατέπεφνεν.</span><br><span class="eng">approached and slew with his gentle arrows.</span></p>
+      <p class="verse"><span class="num">760</span><span class="greek" lang="grc">Ὣς ἔφατο κλαίουσα, γόον δʼ ἀλίαστον ὄρινε.</span><br><span class="eng">So she spoke weeping, and stirred unceasing lament.</span></p>
+      <p class="verse"><span class="num">761</span><span class="greek" lang="grc">τῇσι δʼ ἔπειθʼ Ἑλένη τριτάτη ἐξῆρχε γόοιο·</span><br><span class="eng">And then Helen, third, led the lament:</span></p>
+      <p class="verse"><span class="num">762</span><span class="greek" lang="grc">Ἕκτορ ἐμῷ θυμῷ δαέρων πολὺ φίλτατε πάντων,</span><br><span class="eng">Hector, far dearest to my heart of all my husband&#x27;s brothers,</span></p>
+      <p class="verse"><span class="num">763</span><span class="greek" lang="grc">ἦ μέν μοι πόσις ἐστὶν Ἀλέξανδρος θεοειδής,</span><br><span class="eng">my husband is godlike Alexander,</span></p>
+      <p class="verse"><span class="num">764</span><span class="greek" lang="grc">ὅς μʼ ἄγαγε Τροίηνδʼ· ὡς πρὶν ὤφελλον ὀλέσθαι.</span><br><span class="eng">who brought me to Troy; would that I had perished before.</span></p>
+      <p class="verse"><span class="num">765</span><span class="greek" lang="grc">ἤδη γὰρ νῦν μοι τόδε εἰκοστὸν ἔτος ἐστὶν</span><br><span class="eng">For this is now the twentieth year for me</span></p>
+      <p class="verse"><span class="num">766</span><span class="greek" lang="grc">ἐξ οὗ κεῖθεν ἔβην καὶ ἐμῆς ἀπελήλυθα πάτρης·</span><br><span class="eng">since I went from there and left my native land;</span></p>
+      <p class="verse"><span class="num">767</span><span class="greek" lang="grc">ἀλλʼ οὔ πω σεῦ ἄκουσα κακὸν ἔπος οὐδʼ ἀσύφηλον·</span><br><span class="eng">but never yet did I hear from you a bad word nor a scornful one;</span></p>
+      <p class="verse"><span class="num">768</span><span class="greek" lang="grc">ἀλλʼ εἴ τίς με καὶ ἄλλος ἐνὶ μεγάροισιν ἐνίπτοι</span><br><span class="eng">but if anyone else in the halls reproached me,</span></p>
+      <p class="verse"><span class="num">769</span><span class="greek" lang="grc">δαέρων ἢ γαλόων ἢ εἰνατέρων εὐπέπλων,</span><br><span class="eng">of my husband&#x27;s brothers or sisters or fair-robed brothers&#x27; wives,</span></p>
+      <p class="verse"><span class="num">770</span><span class="greek" lang="grc">ἢ ἑκυρή, ἑκυρὸς δὲ πατὴρ ὣς ἤπιος αἰεί,</span><br><span class="eng">or my mother-in-law — but my father-in-law was ever gentle as a father —</span></p>
+      <p class="verse"><span class="num">771</span><span class="greek" lang="grc">ἀλλὰ σὺ τὸν ἐπέεσσι παραιφάμενος κατέρυκες</span><br><span class="eng">you would speak to him and restrain him,</span></p>
+      <p class="verse"><span class="num">772</span><span class="greek" lang="grc">σῇ τʼ ἀγανοφροσύνῃ καὶ σοῖς ἀγανοῖς ἐπέεσσι.</span><br><span class="eng">by your gentle-mindedness and your gentle words.</span></p>
+      <p class="verse"><span class="num">773</span><span class="greek" lang="grc">τὼ σέ θʼ ἅμα κλαίω καὶ ἔμʼ ἄμμορον ἀχνυμένη κῆρ·</span><br><span class="eng">Therefore I weep for you and for my ill-fated self together, grieving at heart;</span></p>
+      <p class="verse"><span class="num">774</span><span class="greek" lang="grc">οὐ γάρ τίς μοι ἔτʼ ἄλλος ἐνὶ Τροίῃ εὐρείῃ</span><br><span class="eng">for there is no other in broad Troy now</span></p>
+      <p class="verse"><span class="num">775</span><span class="greek" lang="grc">ἤπιος οὐδὲ φίλος, πάντες δέ με πεφρίκασιν.</span><br><span class="eng">gentle or friendly to me, but all shrink from me.</span></p>
+      <p class="verse"><span class="num">776</span><span class="greek" lang="grc">Ὣς ἔφατο κλαίουσʼ, ἐπὶ δʼ ἔστενε δῆμος ἀπείρων.</span><br><span class="eng">So she spoke weeping, and the boundless people groaned.</span></p>
+      <p class="verse"><span class="num">777</span><span class="greek" lang="grc">λαοῖσιν δʼ ὃ γέρων Πρίαμος μετὰ μῦθον ἔειπεν·</span><br><span class="eng">And old Priam spoke a word to the people:</span></p>
+      <p class="verse"><span class="num">778</span><span class="greek" lang="grc">ἄξετε νῦν Τρῶες ξύλα ἄστυ δέ, μὴ δέ τι θυμῷ</span><br><span class="eng">Bring wood to the city now, Trojans, and do not fear</span></p>
+      <p class="verse"><span class="num">779</span><span class="greek" lang="grc">δείσητʼ Ἀργείων πυκινὸν λόχον· ἦ γὰρ Ἀχιλλεὺς</span><br><span class="eng">in your hearts a thick ambush of the Argives; for Achilles</span></p>
+      <p class="verse"><span class="num">780</span><span class="greek" lang="grc">πέμπων μʼ ὧδʼ ἐπέτελλε μελαινάων ἀπὸ νηῶν</span><br><span class="eng">when he sent me from the black ships charged me</span></p>
+      <p class="verse"><span class="num">781</span><span class="greek" lang="grc">μὴ πρὶν πημανέειν πρὶν δωδεκάτη μόλῃ ἠώς.</span><br><span class="eng">not to harm us until the twelfth dawn should come.</span></p>
+      <p class="verse"><span class="num">782</span><span class="greek" lang="grc">Ὣς ἔφαθʼ, οἳ δʼ ὑπʼ ἀμάξῃσιν βόας ἡμιόνους τε</span><br><span class="eng">So he spoke, and they yoked oxen and mules</span></p>
+      <p class="verse"><span class="num">783</span><span class="greek" lang="grc">ζεύγνυσαν, αἶψα δʼ ἔπειτα πρὸ ἄστεος ἠγερέθοντο.</span><br><span class="eng">under the wagons, and quickly gathered before the city.</span></p>
+      <p class="verse"><span class="num">784</span><span class="greek" lang="grc">ἐννῆμαρ μὲν τοί γε ἀγίνεον ἄσπετον ὕλην·</span><br><span class="eng">Nine days they brought boundless wood;</span></p>
+      <p class="verse"><span class="num">785</span><span class="greek" lang="grc">ἀλλʼ ὅτε δὴ δεκάτη ἐφάνη φαεσίμβροτος ἠώς,</span><br><span class="eng">but when the tenth light-giving-to-mortals dawn appeared,</span></p>
+      <p class="verse"><span class="num">786</span><span class="greek" lang="grc">καὶ τότʼ ἄρʼ ἐξέφερον θρασὺν Ἕκτορα δάκρυ χέοντες,</span><br><span class="eng">then they carried out bold Hector, shedding tears,</span></p>
+      <p class="verse"><span class="num">787</span><span class="greek" lang="grc">ἐν δὲ πυρῇ ὑπάτῃ νεκρὸν θέσαν, ἐν δʼ ἔβαλον πῦρ.</span><br><span class="eng">and laid the corpse on the top of the pyre, and put in fire.</span></p>
+      <p class="verse"><span class="num">788</span><span class="greek" lang="grc">Ἦμος δʼ ἠριγένεια φάνη ῥοδοδάκτυλος Ἠώς,</span><br><span class="eng">And when early-born rosy-fingered Dawn appeared,</span></p>
+      <p class="verse"><span class="num">789</span><span class="greek" lang="grc">τῆμος ἄρʼ ἀμφὶ πυρὴν κλυτοῦ Ἕκτορος ἔγρετο λαός.</span><br><span class="eng">then the people gathered about the pyre of famed Hector.</span></p>
+      <p class="verse"><span class="num">790</span><span class="greek" lang="grc">αὐτὰρ ἐπεί ῥʼ ἤγερθεν ὁμηγερέες τʼ ἐγένοντο</span><br><span class="eng">And when they were gathered and had come together,</span></p>
+      <p class="verse"><span class="num">791</span><span class="greek" lang="grc">πρῶτον μὲν κατὰ πυρκαϊὴν σβέσαν αἴθοπι οἴνῳ</span><br><span class="eng">first they quenched the whole pyre with gleaming wine,</span></p>
+      <p class="verse"><span class="num">792</span><span class="greek" lang="grc">πᾶσαν, ὁπόσσον ἐπέσχε πυρὸς μένος· αὐτὰρ ἔπειτα</span><br><span class="eng">as far as the force of fire reached; and then</span></p>
+      <p class="verse"><span class="num">793</span><span class="greek" lang="grc">ὀστέα λευκὰ λέγοντο κασίγνητοί θʼ ἕταροί τε</span><br><span class="eng">his brothers and comrades gathered the white bones,</span></p>
+      <p class="verse"><span class="num">794</span><span class="greek" lang="grc">μυρόμενοι, θαλερὸν δὲ κατείβετο δάκρυ παρειῶν.</span><br><span class="eng">mourning, and warm tears flowed down their cheeks.</span></p>
+      <p class="verse"><span class="num">795</span><span class="greek" lang="grc">καὶ τά γε χρυσείην ἐς λάρνακα θῆκαν ἑλόντες</span><br><span class="eng">And taking them they laid them in a golden chest,</span></p>
+      <p class="verse"><span class="num">796</span><span class="greek" lang="grc">πορφυρέοις πέπλοισι καλύψαντες μαλακοῖσιν.</span><br><span class="eng">covering them with soft purple robes.</span></p>
+      <p class="verse"><span class="num">797</span><span class="greek" lang="grc">αἶψα δʼ ἄρʼ ἐς κοίλην κάπετον θέσαν, αὐτὰρ ὕπερθε</span><br><span class="eng">And quickly they placed it in a hollow grave, and above</span></p>
+      <p class="verse"><span class="num">798</span><span class="greek" lang="grc">πυκνοῖσιν λάεσσι κατεστόρεσαν μεγάλοισι·</span><br><span class="eng">they piled close-set great stones;</span></p>
+      <p class="verse"><span class="num">799</span><span class="greek" lang="grc">ῥίμφα δὲ σῆμʼ ἔχεαν, περὶ δὲ σκοποὶ ἥατο πάντῃ,</span><br><span class="eng">and swiftly they heaped the mound, and watchmen sat all around,</span></p>
+      <p class="verse"><span class="num">800</span><span class="greek" lang="grc">μὴ πρὶν ἐφορμηθεῖεν ἐϋκνήμιδες Ἀχαιοί.</span><br><span class="eng">lest the well-greaved Achaeans attack before the time.</span></p>
+      <p class="verse"><span class="num">801</span><span class="greek" lang="grc">χεύαντες δὲ τὸ σῆμα πάλιν κίον· αὐτὰρ ἔπειτα</span><br><span class="eng">And having heaped the mound they went back; and then</span></p>
+      <p class="verse"><span class="num">802</span><span class="greek" lang="grc">εὖ συναγειρόμενοι δαίνυντʼ ἐρικυδέα δαῖτα</span><br><span class="eng">well gathered they feasted a glorious feast</span></p>
+      <p class="verse"><span class="num">803</span><span class="greek" lang="grc">δώμασιν ἐν Πριάμοιο διοτρεφέος βασιλῆος.</span><br><span class="eng">in the house of Priam, Zeus-nurtured king.</span></p>
+      <p class="verse"><span class="num">804</span><span class="greek" lang="grc">Ὣς οἵ γʼ ἀμφίεπον τάφον Ἕκτορος ἱπποδάμοιο.</span><br><span class="eng">So they attended the burial of Hector, tamer of horses.</span></p>
+</main>
+<h2>Chapter notes</h2>
+<div class="notes">
+<p><strong>Line numbering.</strong> The standard count for Book 24 is 804 lines. The base text has 804 numbered lines, 1–804, with no gaps, duplicates or corruptions found. No lines were recovered, so none are marked RECOVERED. This is the final book, so it has no Next link.</p>
+<ul>
+<li><strong>-que rule.</strong> This book is Greek, so the Latin rule does not apply. Greek τε and καί are rendered "and" or "both … and". The exception is book-wide.</li>
+<li><strong>Repeated lines.</strong> Within the book: 77 repeats as 159; 114 as 135; 118 as 146 and 195; 119 as 147, 176 and 196; 148 as 177; 150–151 as 179–180; 155–156 as 184–185; 158 as 187; 204 as 520; 256 as 494; 282 as 674; 293–294 as 311–312; 366 as 653; 380 as 656; and the formulaic line introducing a reply recurs at 372, 386, 405, 552 and 659 and at 378, 389, 410 and 432. With other books: 64 repeats 22.182; 103 repeats 22.167; 517 repeats 21.73; 559 repeats 22.260; 591 repeats 23.178; 628 repeats 23.57; 682 repeats 23.68; 692–693 repeat 21.1–2; 791–792 repeat 23.250 and 238. Exact repeats are translated identically.</li>
+<li><strong>Consistency with Books 14–23.</strong> εὐρύοπα (98, 296, 331) is "wide-voiced"; νεφεληγερέτα (64) is "cloud-gathering"; ποδάρκης (668) and ποδώκης (458) are "swift-footed"; δαΐφρων (325) is "war-minded"; ἀργυρότοξος is "silver-bowed"; ἰοχέαιρα (606) is "arrow-pouring"; ῥοδοδάκτυλος (788) is "rosy-fingered"; κροκόπεπλος (695) is "saffron-robed"; ἐριούνιος (360, 440, 457, 679) is "greatly helpful"; Ἀργεϊφόντης is "Argus-slayer"; ἱπποδάμοιο (804) is "tamer of horses"; ἰσόθεος is "godlike".</li>
+<li><strong>Tentative.</strong> ἀμιχθαλόεσσαν (753), "misty": the root is unclear, so it is kept by sense. ἑλίκωπες (402), "rolling-eyed": ἕλιξ "turning" plus ὤψ "eye"; the exact sense (dark or quick-moving eyes) is uncertain. κατηφόνες (253), "shameful ones": the root is unclear, so it is rendered by context. αἰσυμνητῆρι (347), "young prince": from αἰσυμνήτης "ruler", root unclear. ἀσύφηλον (767), "scornful": rendered by sense. γλήνεα (192), "treasures": kept by sense. Names are transliterated.</li>
+</ul>
+<p><strong>Etymological renderings (roots analysed, not conventional glosses).</strong></p>
+<ul>
+<li><strong>5.</strong> πανδαμάτωρ, "all-subduing": πᾶν plus δαμάζω "subdue".</li>
+<li><strong>7.</strong> τολύπευσε, "carried through": from τολύπη "ball of wool", the sense of winding off to the end.</li>
+<li><strong>24, 109.</strong> ἐΰσκοπον, "keen-sighted": εὖ plus σκοπέω "watch".</li>
+<li><strong>30.</strong> μαχλοσύνην, "lewdness": from μάχλος "lustful".</li>
+<li><strong>33.</strong> δηλήμονες, "harmful": from δηλέομαι "harm".</li>
+<li><strong>40.</strong> ἐναίσιμοι, "fitting": ἐν plus αἶσα "due share".</li>
+<li><strong>41.</strong> γναμπτόν, "that bends": from γνάμπτω "bend".</li>
+<li><strong>45.</strong> σίνεται, "harms": from σίνομαι "hurt". ὀνίνησι, "benefits": from ὀνίνημι "benefit".</li>
+<li><strong>47.</strong> ὁμογάστριον, "of the same womb": ὁμός plus γαστήρ.</li>
+<li><strong>56.</strong> ἀργυρότοξε, "silver-bowed": ἄργυρος plus τόξον.</li>
+<li><strong>77, 159.</strong> ἀελλόπος, "storm-footed": ἄελλα "storm" plus πούς.</li>
+<li><strong>78.</strong> παιπαλοέσσης, "rugged": kept by sense.</li>
+<li><strong>80.</strong> μολυβδαίνῃ, "lead weight": from μόλυβδος "lead".</li>
+<li><strong>82.</strong> ὠμηστῇσιν, "raw-eating": ὠμός "raw" plus the root of ἔδω "eat".</li>
+<li><strong>84.</strong> ἅλιαι, "sea-goddesses": from ἅλς "sea".</li>
+<li><strong>89, 120.</strong> ἀργυρόπεζα, "silver-footed": ἄργυρος plus πέζα "foot".</li>
+<li><strong>95.</strong> ποδήνεμος, "wind-footed": πούς plus ἄνεμος "wind".</li>
+<li><strong>88.</strong> ἄφθιτα, "unwithering": ἀ- plus φθίνω "wither".</li>
+<li><strong>91.</strong> ἄκριτα, "untold": ἀ- plus κρίνω "separate, judge".</li>
+<li><strong>108.</strong> πτολιπόρθῳ, "sacker of cities": πτόλις plus πέρθω "sack".</li>
+<li><strong>125.</strong> λάσιος, "shaggy": kept by sense.</li>
+<li><strong>150.</strong> ἐΰτροχον, "well-wheeled": εὖ plus τροχός.</li>
+<li><strong>190.</strong> πείρινθα, "wicker box": kept by sense.</li>
+<li><strong>191.</strong> κηώεντα, "fragrant": from κῆος "burning, fragrant incense".</li>
+<li><strong>192.</strong> ὑψόροφον, "high-roofed": ὑψι- plus ὀροφή "roof".</li>
+<li><strong>221.</strong> θυοσκόοι, "who watch sacrifices": θύος "offering" plus σκοπέω "watch".</li>
+<li><strong>230.</strong> ἁπλοΐδας, "single": from ἁπλόος "single".</li>
+<li><strong>233.</strong> αἴθωνας, "blazing": from αἴθω "burn".</li>
+<li><strong>235.</strong> ἐξεσίην, "embassy": from ἐξίημι "send out".</li>
+<li><strong>239.</strong> λωβητῆρες, "disgraceful wretches": from λώβη "outrage".</li>
+<li><strong>247.</strong> σκηπανίῳ, "staff": from σκήπτω "lean".</li>
+<li><strong>257.</strong> ἱππιοχάρμην, "chariot-fighter": ἵππος plus χάρμη "battle-joy".</li>
+<li><strong>261.</strong> χοροιτυπίῃσιν, "stamping the dance": χορός plus τύπτω "strike".</li>
+<li><strong>262.</strong> ἐπιδήμιοι, "from their own people": ἐπί plus δῆμος "people".</li>
+<li><strong>267.</strong> πρωτοπαγέα, "newly joined": πρῶτος plus πήγνυμι "fasten".</li>
+<li><strong>269.</strong> ὀμφαλόεν, "knobbed": from ὀμφαλός "navel, knob".</li>
+<li><strong>270.</strong> ζυγόδεσμον, "yoke-band": ζυγόν plus δέσμος "band". ἐννεάπηχυ, "nine-cubit": ἐννέα plus πῆχυς "forearm".</li>
+<li><strong>277.</strong> κρατερώνυχας, "strong-hooved": κρατερός plus ὄνυξ "hoof". ἐντεσιεργούς, "harness-working": ἔντεα "gear" plus ἔργον.</li>
+<li><strong>284.</strong> μελίφρονα, "honey-sweet": μέλι "honey" plus φρήν "mind, heart".</li>
+<li><strong>290.</strong> κελαινεφέι, "dark-clouded": κελαινός plus νέφος.</li>
+<li><strong>295.</strong> ταχυπώλων, "swift-foaled": ταχύς plus πῶλος "foal".</li>
+<li><strong>304.</strong> χέρνιβον, "basin": χείρ "hand" plus νίπτω "wash".</li>
+<li><strong>315.</strong> τελειότατον, "most perfect": from τέλος "end, completion".</li>
+<li><strong>316.</strong> μόρφνον, "dusky": kept by sense.</li>
+<li><strong>323.</strong> ἐριδούπου, "loud-resounding": ἐρι- plus δοῦπος "thud".</li>
+<li><strong>324.</strong> τετράκυκλον, "four-wheeled": τέτρα- plus κύκλος.</li>
+<li><strong>339.</strong> διάκτορος, "guide": from διάγω "lead through".</li>
+<li><strong>341.</strong> ἀμβρόσια, "ambrosial": ἀ- plus βροτός "mortal".</li>
+<li><strong>348.</strong> ὑπηνήτῃ, "with first beard": from ὑπήνη "beard".</li>
+<li><strong>365.</strong> ἀνάρσιοι, "unfriendly": ἀ- plus the root of ἀραρίσκω "fit".</li>
+<li><strong>367.</strong> ὀνείατα, "goods": from ὀνίνημι "benefit".</li>
+<li><strong>391.</strong> κυδιανείρῃ, "man-glorifying": κῦδος "glory" plus ἀνήρ "man".</li>
+<li><strong>396.</strong> εὐεργής, "well-built": εὖ plus ἔργον.</li>
+<li><strong>414.</strong> εὐλαί, "worms": kept by sense.</li>
+<li><strong>419.</strong> ἐερσήεις, "dewy": from ἔρση "dew".</li>
+<li><strong>453.</strong> ἐπιβλής, "bar": from ἐπιβάλλω "throw upon".</li>
+<li><strong>451.</strong> λαχνήεντα, "shaggy": from λάχνη "wool, down".</li>
+<li><strong>466.</strong> ἠϋκόμοιο, "fair-haired": εὖ plus κόμη "hair".</li>
+<li><strong>479.</strong> ἀνδροφόνους, "man-slaying": ἀνήρ plus φόνος.</li>
+<li><strong>487.</strong> ὀλοῷ, "deadly": from ὄλλυμι "destroy".</li>
+<li><strong>506.</strong> παιδοφόνοιο, "who killed my children": παῖς plus φόνος.</li>
+<li><strong>529.</strong> τερπικέραυνος, "who delights in thunder": τέρπω "delight" plus κεραυνός "thunderbolt".</li>
+<li><strong>532.</strong> βούβρωστις, "hunger": βοῦς "ox" plus βρῶσις "eating", the ox-devouring hunger.</li>
+<li><strong>540.</strong> παναώριον, "wholly untimely": πᾶν plus ὥρα "season, time".</li>
+<li><strong>547.</strong> Οὐρανίωνες, "sons of Heaven": from Οὐρανός.</li>
+<li><strong>549.</strong> ἀλίαστον, "unceasingly": ἀ- plus λιάζομαι "give way".</li>
+<li><strong>559.</strong> ὑπόδρα, "looking darkly": ὑπό plus δέρκομαι "look".</li>
+<li><strong>607.</strong> καλλιπαρῄῳ, "of the fair cheeks": καλός plus παρειά "cheek".</li>
+<li><strong>614.</strong> οἰοπόλοισιν, "lonely": οἶος "alone" plus πολέω "go about".</li>
+<li><strong>621.</strong> ἄργυφον, "white": from ἀργός "bright, white".</li>
+<li><strong>623.</strong> ὀβελοῖσιν, "spits": from ὀβελός "spit".</li>
+<li><strong>649.</strong> ἐπικερτομέων, "taunting": ἐπί plus κερτομέω "cut at the heart".</li>
+<li><strong>651.</strong> βουληφόρος, "counsellor": βουλή plus φέρω.</li>
+<li><strong>657.</strong> κτερεϊζέμεν, "to give funeral rites": from κτέρας "funeral gift".</li>
+<li><strong>677.</strong> ἱπποκορυσταί, "horse-helmeted": ἵππος plus κορύσσω "arm with a helmet".</li>
+<li><strong>681.</strong> πυλαωρούς, "gate-guards": πύλη plus ὥρα "care".</li>
+<li><strong>695.</strong> κροκόπεπλος, "saffron-robed": κρόκος plus πέπλος.</li>
+<li><strong>701.</strong> ἀστυβοώτην, "city-crying": ἄστυ plus βοάω "shout".</li>
+<li><strong>720.</strong> τρητοῖς, "corded": from τρητός "pierced".</li>
+<li><strong>727.</strong> δυσάμμοροι, "ill-fated": δυσ- plus ἄμμορος "without share".</li>
+<li><strong>734.</strong> ἀμειλίχου, "harsh": ἀ- plus μειλίσσω "soften".</li>
+<li><strong>752.</strong> ἀτρυγέτοιο, "unharvested": ἀ- plus τρυγάω "reap".</li>
+<li><strong>754.</strong> ταναήκεϊ, "long-edged": τανυ- "stretched" plus ἀκή "point".</li>
+<li><strong>772.</strong> ἀγανοφροσύνῃ, "gentle-mindedness": ἀγανός "gentle" plus φρήν.</li>
+<li><strong>785.</strong> φαεσίμβροτος, "light-giving-to-mortals": φάος "light" plus βροτός.</li>
+<li><strong>788.</strong> ἠριγένεια, "early-born": ἦρι "early" plus γίγνομαι "be born".</li>
+<li><strong>800.</strong> ἐϋκνήμιδες, "well-greaved": εὖ plus κνημίς "greave".</li>
+</ul>
+<p><strong>Method.</strong> Roots were analysed directly from the Greek elements of each word, following the project rule to resolve doubtful meanings by etymology. They were not looked up in a lexicon.</p>
+</div>
+<nav><a href="iliad_ch23.html">← Previous</a><a href="../index.html">Index</a></nav>
+</body>
+</html>
