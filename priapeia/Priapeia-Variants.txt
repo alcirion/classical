@@ -1,0 +1,991 @@
+PRIAPEA
+sive diversorum poetarum in Priapum lusus
+
+Text and complete critical apparatus after Friedrich Vollmer, Poetae Latini Minores II.2 (Teubner, 1923), pp. 43-73.
+Numbering is Vollmer's: I is the proem (often unnumbered), II = 1 in many editions, etc.
+[LXXXI] is bracketed by Vollmer as spurious/deleted; obeli (†) retained.
+Under each poem, 'apparatus:' gives all recorded variants, omissions (om.), deletions, erasures and conjectures in Vollmer's apparatus. Testimonia/parallels apparatus excluded.
+Sigla: A B H L V are the principal manuscripts (A = Laur. 33,31; L = Laur. 39,34; V = Voss. lat. 8vo 81); F, M, m, n, o, B, H are used for LXXXII-LXXXIII; ϛ = recentiores (later manuscripts); α, φ, ψ, μ = early printed editions. Büch. = Bücheler, Bae. = Baehrens, Scal. = Scaliger.
+LXXXIV-LXXXVI (Priapea Vergili) appended from Ellis, Appendix Vergiliana (1907); Vollmer vol. I not available in scan.
+Transcribed from the archive.org OCR of Vollmer; obvious OCR errors corrected, small-type sigla occasionally uncertain.
+
+I
+Carminis incompti lusus lecture procaces,
+conveniens Latio pone supercilium.
+non soror hoc habitat Phoebi, non Vesta sacello,
+nec quae de patrio vertice nata dea est,
+sed ruber hortorum custos, membrosior aequo,
+qui tectum nullis vestibus inguen habet.
+aut igitur tunicam parti praetende tegendae,
+aut quibus hanc oculis aspicis, ista lege.
+
+apparatus:
+DIVERSORVM AVCTORVM PRIAPEIA INCIPIT A, PVBLII VIRGILII MANTVANI POETAE PRIAPEIA INCIPIT H, sine titulo L, P- V- MA (media erasa) PRIAPEA INCIPIT V, EXCERPTA EX PRIAPEIA Wrat. 1,2 latio AB, Latio Holsten 3 hoc AB, hic ς 4 Nec AB, Non V 7 tegendae AB, pudendae Scal. 8 hanc HV, hec AL
+
+II
+Ludens haec ego teste te, Priape,
+horto carmina digna, non libello,
+scripsi non nimium laboriose.
+nec musas tamen, ut solent poetae,
+ad non virgineum locum vocavi.
+nam sensus mihi corque defuisset,
+castas, Pierium chorum, sorores
+auso ducere mentulam ad Priapi.
+ergo quidquid id est, quod otiosus
+templi parietibus tui notavi,
+in partem accipias bonam, rogamus.
+
+apparatus:
+2,1 priape B, -po A 5 virgineum ALV¹, ingenuum V², inguen H locum (V¹ erasa) B, corum A, chorum V² ex v.7 7 pierium (py- A) AL, pieridum V, pyeridum H 10 tuis L
+
+III
+Obscure poteram tibi dicere: 'da mihi, quod tu
+des licet assidue, nil tamen inde perit.
+da mihi, quod cupies frustra dare forsitan olim,
+cum tenet obsessas invida barba genas,
+quodque Iovi dederat qui raptus ab alite sacra
+miscet amatori pocula grata suo,
+quod virgo prima cupido dat nocte marito,
+dum timet alterius volnus inepta loci.'
+simplicius multo est 'da pedicare' Latine
+dicere. quid faciam? crassa Minerva mea est.
+
+apparatus:
+3,2 parit V 3 quod AB, que Hς 4 Cum A, Quom V, Dum HL tenet ABς, teget ς 6 grata HL, sacra AV ex v.5 8 alterius Hς, illius ALV 9 latine ς, -no AB 10 minerua AB, puella (sed minerua ipsa L¹ in marg. correxit) L
+
+IIII
+Obscaenas rigido deo tabellas
+dicans ex Elephantidos libellis
+dat donum Lalage rogatque, temptes,
+si pictas opus edat ad figuras.
+
+apparatus:
+4,2 Dicans LVCors., Dicens A, Ducens Hς elephantidos B, elifanticos A 4 pictas A
+
+V
+Quam puero legem fertur dixisse Priapus,
+versibus his infra scripta duobus erit:
+'quod meus hortus habet sumas inpune licebit,
+si dederis nobis quod tuos hortus habet.'
+
+apparatus:
+5,2 his LV, hic H, hec A 4 Si mihi tu dederis H
+
+VI
+Quod sum ligneus, ut vides, Priapus
+et falx lignea ligneusque penis,
+prendam te tamen et tenebo prensum
+totamque hanc sine fraude, quantacunque est,
+tormento citharaque tensiorem
+ad costam tibi septimam recondam.
+
+apparatus:
+6,1 Quod AB, Qui L¹ in marg. sim V 3 tenebo HLV², tenendo AV¹ prensum L, pressam AV¹, prensam HV² 5 tentiorem Hς 6 septa A
+
+VII
+Cum loquor, una mihi peccatur littera; nam T
+P dico semper blaesaque lingua mihi est.
+
+apparatus:
+7,1 loquor B, -ar A te A, T HL, et V 2 Pedico HV, Pdico L, Podico A mihi AB, mea Wrat. ς
+
+VIII
+Matronae procul hinc abite castae:
+turpe est vos legere inpudica verba. —
+non assis faciunt euntque recta:
+nimirum sapiunt videntque magnam
+matronae quoque mentulam libenter.
+
+apparatus:
+[none in range]
+
+VIIII
+Cur obscaena mihi pars sit sine veste, requirens
+quaere, tegat nullus cur sua tela deus.
+fulmen habens mundi dominus tenet illud aperte;
+nec datur aequoreo fuscina tecta deo.
+nec Mavors illum, per quem valet, occulit ensem;
+nec latet in tepido Palladis hasta sinu.
+num pudet auratas Phoebum portare sagittas?
+clamne solet pharetram ferre Diana suam?
+num tegit Alcides nodosae robora clavae?
+sub tunica virgam num deus ales habet?
+quis Bacchum gracili vestem praetendere thyrso,
+quis te celata cum face vidit, Amor?
+nec mihi sit crimen, quod mentula semper aperta est:
+hoc mihi si telum desit, inermis ero.
+
+apparatus:
+9,1 reqres (i. requirens an -es) A, requiris B: v. Sitz.-Ber. 1918 IV 23 2 Quere sic A, Quero B tela A et L margo et ς, signa B 3 hns (i. habens) A, habet B tonet L 7 Num LV, Non H, Nec A hamatas Hς 8 Clam nec A 9 tegit B, tenet A 10 tunicam LV
+
+X
+Insulsissima quid puella rides?
+non me Praxiteles Scopasve fecit,
+non sum Phidiaca manu politus;
+sed lignum rude vilicus dolavit
+et dixit mihi 'tu Priapus esto'.
+spectas me tamen et subinde rides:
+nimirum tibi salsa res videtur
+adstans inguinibus columna nostris.
+
+apparatus:
+10,2 praxitelex A scopasue ς, copasue ABς 3 Non AB, Nec H phidiaca B, subdiata A 7 salsa ς, falsa AB 8 colum(p)na AB, puella L
+
+XI
+Ne prendare cave. prenso nec fuste nocebo,
+saeva nec incurva volnera falce dabo:
+traiectus conto sic extendere pedali,
+ut culum rugam non habuisse putes.
+
+apparatus:
+11,1 Ne (Nec H) B, Me A prendare Bücheler, prensare AB prenso V, prensus AB, prensos V² mouebo L 4 rugam AB, -as V
+
+XII
+Quaedam iunior Hectoris parente,
+Cumaeae soror, ut puto, Sibyllae,
+aequalis tibi, quam domum revertens
+Theseus repperit in rogo iacentem,
+infirmo solet huc gradu venire
+rugosasque manus ad astra tollens,
+ne desim sibi mentula, rogare.
+hesterna quoque luce dum precatur,
+dentem de tribus excreavit unum.
+'tolle' inquam 'procul et iube latere
+scissa sub tunica stolaque russa,
+ut semper solet et timere lucem
+qui tanto patet indecens hiatu,
+barbato macer eminente naso,
+ut credas Epicuron oscitari.'
+
+apparatus:
+12,1 iunior AB, senior ed. Argent. 1520, senior ς, segnior ς, annosior vel <haut> iunior Heins., putrior Büch. climaca et iocum destruentes 6 Rogosasque A 7 desim Avancius (cf. 57,6), desit AB sibi B, tibi A mentula AB, -lam L rogare B, -te A 8 luce AB, nocte Büch., cf. v.6 et 32,11 procatur A, rogatur precatur L 9 excreauit L, hec creauit A, hic screauit HVς 10 et A, ac B 11 russa A, ruffa B 13 qui i. cunnus, cf. Mart. 3,72,5s; structura est: iube dentem latere et timere lucem, ut semper solet cunnus qui: cf. Sitz.-Ber. 1918 IV 6 15 Epicuron ς, epicurii (i. -rii) A, epicureos (-reo L¹) Bς
+
+XIII
+Percidere puer, moneo: futuere puella:
+barbatum furem tertia poena manet.
+
+apparatus:
+13,1 Percidere Saumaise, Precidere AB, cf. 15,6
+
+XIIII
+Huc huc, quisquis es, in dei salacis
+deverti grave ne puta sacellum.
+et si nocte fuit puella tecum,
+hac re quod metuas adire, non est.
+istud caelitibus datur severis:
+nos vappae sumus et pusilla culti
+ruris numina, nos pudore pulso
+stamus sub Iove coleis apertis.
+ergo quilibet huc licebit intret
+nigri fornicis oblitus favilla.
+
+apparatus:
+14,2 Deuerti lapis, Diuerti AB 4 non est AB, noli lapis 5 istuc H 7 om. L 9 quilibet lapis et AHV², quib; V¹, cuilibet L 10 Nigri sic A, Nigra lapis et B; cf. Mart. 12,61,8 nigri fornicis ebrium poetam fabilla lapis
+
+XV
+Commisso mihi non satis modestas
+quicunque attulerit manus agello,
+is me sentiet esse non spadonem.
+dicat forsitan hoc: 'tibine quisquam
+hic inter frutices loco remoto
+percisum sciat esse me?', sed errat:
+magnis testibus ista res agetur.
+
+apparatus:
+
+
+apparatus: 15,3 sentiet B, -at A 4.5 ordinant AH, 5.4 LV 4 hoc AHL, hec V tibi ne quisquam A, sibi (tibi H) ipse (ee L) nemo B edd. v. Sitz.-Ber. 1918 IV 23 ς 5 Hic ?, Huc AB inter AL, intret H?, intra V 6 Percisum ς, Prec- AB, cf. 13,1 sciat AL, sciet HVς me AB, at te margo A 7 testibus i.e. testiculis, cf. Plaut. Curc. 31 mil. 1420 Mart. 2,72,8
+
+XVI
+Qualibus Hippomenes rapuit Schoeneida pomis,
+qualibus Hesperidum nobilis hortus erat,
+qualia credibile est spatiantem rure paterno
+Nausicaam pleno saepe tulisse sinu,
+quale fuit malum, quod littera pinxit Aconti, 5
+qua lecta est cupido pacta puella viro:
+qualiacunque, pius dominus florentis agelli
+imposuit mensae, nude Priape, tuae.
+apparatus: 16,1 schenelda sic φ, Schoeneida ς, ceneida (-yda A) AB 2 Hesperidum ed. Brix. 1485, et φ, (h)yp(p)omenes AB cnf 4 Na(u)sicam AB 6 lecta est (est om. H) cupido pacta puella uiro (est add. H) B, cupido lecta pacta puella uiro est A 7 Qualiacunq; A (i.e. ὁποῖα ποτοῦν Büch.), Talia cunque (quinque Wrat. Cors.) B pius A, puer B, om. L
+
+XVII
+Quid mecum tibi, circitor moleste?
+ad me quid prohibes venire furem?
+accedat, sine: laxior redibit.
+apparatus: [none printed in range]
+
+XVIII
+Commoditas haec est in nostro maxima pene,
+laxa quod esse mihi femina nulla potest.
+apparatus: 18,2 Laxa AB, Lassa L quod B, q; A
+
+XVIIII
+Hic quando Telethusa circulatrix,
+quae clunem tunica tegente nulla
+exos altius altiusque motat,
+crisabit tibi fluctuante lumbo?
+haec sic non modo te, Priape, posset, 5
+privignum quoque sed movere Phaedrae.
+apparatus: 19,1 Hic AB, Si Bae. 3 Exos Vφ, Extis AB; v. Sitz.-Ber. 1918 IV 25 altius V post corr., Wrat. Vat. 3269, saltius V1, satius HL, scitius sic A, aptius ς altiusque ς, altiusue AB motat sic A, mouet B, mouit Wrat. 4 Crisabit A, Crissabit B, -uit φ 5 Haec sic Bae., Hec si AL, Sic (nil amplius) HV, Sic ut Wrat. posset AB, possit LMul.
+
+XX
+Fulmina sub Iove sunt; Neptuni fuscina telum;
+ense potens Mars est; hasta, Minerva, tua est;
+sutilibus Liber committit proelia thyrsis;
+fertur Apollinea missa sagitta manu;
+Herculis armata est invicti dextera clava: 5
+at me terribilem mentula tenta facit.
+apparatus: 20,3 Sutilibus A, Subti- B, Suti- V post ras. thyrsis A, tyrsis V, tirsis HL 5 inuicti AL, inuicta HV 6 tanta ς [OCR: tanfa]
+
+XXI
+Copia me perdit: tu suffragare rogatus,
+indicio nec nos prode, Priape, tuo,
+quaeque tibi posui tamquam vernacula poma,
+de sacra nulli dixeris esse via.
+apparatus: 21,1 Copia malorum perdit AB i.e. uix effugere possum persecutores; loquitur fur 2 nos (no A2) AHφ, me LV; nos i.e. me et mala 3 Queq; (scr. QA1, fuerit U) A Hec quecunq; tibi posui u.p. L 4 esse furata ex tabernis
+
+XXII
+Femina si furtum faciet mihi virve puerve,
+haec cunnum, caput hic praebeat, ille nates.
+apparatus: 22,1 cohaeret priori in A uirue puerue LMul., uirq; puerq; AB
+
+XXIII
+Quicunque hic violam rosamve carpet
+furtivomve holus aut inempta poma,
+defectus pueroque feminaque
+hac tentigine, quam videtis in me,
+rumpatur, precor, usque mentulaque
+nequiquam sibi pulset umbilicum.
+apparatus: 23,1 rosamue B, rosamq; A 3 pueroque AH, puerq; V, puerue L feminaue L 4 quam H, qua AV, quem L 6 Nequicquam AB
+
+XXIV
+Hic me custodem fecundi vilicus horti
+mandati curam iussit habere loci.
+fur habeas poenam, licet indignere 'feram'que
+'propter holus' dicas 'hoc ego?' 'propter holus'.
+apparatus: [none printed in range]
+
+XXV
+Hoc sceptrum, quod ab arbore est recisum
+nulla et iam poterit virere fronde,
+sceptrum, quod pathicae petunt puellae,
+quod quidam cupiunt tenere reges,
+quoi dant oscula nobiles cinaedi, 5
+intra viscera furis ibit usque
+ad pubem capulumque coleorum.
+apparatus: 25,1 ab AB, ex L, ubi Bae. ab arbore ut recisum est φ edd. 2 et iam Vφ, etiam A, iam B uirere Hφ, reuirere AV, reuire L 4 reges v. Büch. Kl. Schr. 1337
+
+XXVI
+Porro — nam quis erit modus? — Quirites
+aut praecidite seminale membrum,
+quod totis mihi noctibus fatigant
+vicinae sine fine prurientes
+vernis passeribus salaciores, 5
+aut rumpar nec habebitis Priapum.
+ipsi cernitis, effututus ut sim
+confectusque macerque pallidusque,
+qui quondam ruber et valens solebam
+fures caedere quamlibet valentes. 10
+defecit latus et periculosam
+cum tussi miser expuo salivam.
+apparatus: 26 cohaeret priori in A 1 Porro AB, Oro φ modus AB, at metus A in marg. 5 salatiores AV, solatiores HL 6 rumpar B, rumpat A 7 exfututus ut φ, et fututus ut cod. Lindenbrogii, ut fututus ut A, futurus ut L, ut futuiturus V, futuiturus H, fututurus ut ς 9 ualens AB, rigens Büch., vigens LMul., calens Bae. 11 Defecit A, Deficit B
+
+XXVII
+Deliciae populi, magno notissima circo
+Quintia, vibratas docta movere nates,
+cymbala cum crotalis, pruriginis arma, Priapo
+ponit et adducta tympana pulsa manu:
+pro quibus, ut semper placeat spectantibus, orat, 5
+tentaque ad exemplum sit sua turba dei.
+apparatus: 27,4 adducta Wrat. φ, abducta (obd- V) ABφ 6 sit B, fit (c' sit margo) A
+
+XXVIII
+Tu, qui non bene cogitas et aegre
+carpendo tibi temperas ab horto,
+pedicabere fascino pedali.
+quod si tam gravis et molesta poena
+non profecerit, altiora tangam. 5
+apparatus: [none printed in range]
+
+XXVIIII
+Obscaenis, peream, Priape, si non
+uti me pudet inprobisque verbis.
+sed cum tu posito deus pudore
+ostendas mihi coleos patentes,
+cum cunno mihi mentula est vocanda. 5
+apparatus: 29,1 Obscenis AB, Obstrictus L 2 improbisque uerbis Wrat. φ, iniprobris (-bis B) probrisque (probisq; HL) AB 4 Ostendas AL, -dis HV
+
+XXX
+'Falce minax et parte tua maiore, Priape,
+ad fontem, quaeso, dic mihi qua sit iter.'
+vade per has vites, quarum si carpseris uvam,
+cur aliter sumas, hospes, habebis aquam.
+apparatus: 30,1 minax B, minans A Cors. et A2, ex A1B 3 uuam A2B, unam A1φ, uuas φ 4 aquam AL, aquas HV; 'de inquinato ore Priapum cogitare demonstrant Mart. 2,50 et 3,87' Büch. Kl. Schr. I, 338
+
+XXXI
+Donec proterva nil mei manu carpes,
+licebit ipsa sis pudicior Vesta.
+sin, haec mei te ventris arma laxabunt,
+exire ut ipse de tuo queas culo.
+apparatus: 31,1 mei Wrat. φ, mea ABφ, tua LH2, mihi ed. Argent. 1520 2 pudicior L, pudicitior (-cior H) AB ipse Büch., ipsa AB, quo servato cunno proposuit Schoppe
+XXXII
+Uvis aridior puella passis,
+buxo pallidior novaque cera,
+collatas sibi quae suisque membris
+formicas facit altiles videri;
+quoius viscera non aperta Tuscus 5
+per pellem poterit videre aruspex;
+quae suco caret usque putris pumex,
+nemo viderit hanc ut expuentem;
+quam pro sanguine pulverem scobemque
+in venis medici putant habere — 10
+ad me nocte solet venire et affert
+pallorem maciemque larualem.
+ductor ferreus insulariusve
+lanternae videor fricare cornu.
+apparatus: 32,2 Busso AH 3 Collataq; (q; erasa) sibi que (hoc supra versum additum) A, Collatasq; sibi qu? L, Conlatasq; sibi (om. quae) V, Collatas sibiq; H 7 om. A in initio paginae usq; (atq; L) putris (ix- V) pumex (pulmex V) B, usque et usque pumex Cors., ut putrisque pumex φ, usque quaque pumex vel osque putridum fert Büch., Cui suco caret os putrisque pulmo Her. Rhein. Mus. 70,149; sufficitne Quae s. c. est putrisque pumex? 8 ut B, A1 erasa, nisi A2 9 scobemq; Wrat. Cors., scrobemq; AB 12 larualem A 13 insulariusque Bur., insularis eque (?que L) AB; de ductor et insularius v. Büch., Kl. Schr. I 339 14 lantern(a)e AB
+
+XXXIII
+Naidas antiqui Dryadasque habuere Priapi,
+et quo tenta dei vena subiret, erat.
+nunc adeo nihil est, adeo mea plena libido est,
+ut Nymphas omnis interiisse putem.
+turpe quidem factu, sed ne tentigine rumpar, 5
+falce mihi posita fiet amica manus.
+apparatus: 33,1 Nayades A, item -des B, -das ς driadasque A, -desque (que om. V) B 5 dictu L ne AV, si HLς 6 mihi Büch., manu AB
+
+XXXIV
+Cum sacrum fieret deo salaci,
+conducta est pretio puella parvo
+communis satis omnibus futura:
+quae quot nocte viros peregit una,
+tot verpas tibi dedicat salignas. 5
+apparatus: [no separate critical apparatus for this poem in range; apparatus labelled 33 above belongs to preceding poem]
+
+XXXV
+Pedicabere, fur, semel; sed idem
+si prensus fueris bis, irrumabo;
+quod si tertia furta molieris,
+ut poenam patiare et hanc et illam,
+pedicaberis irrumaberisque. 5
+apparatus: 35,2 prensus fueris Wrat. tpe (cf. CIL IV 7038 si presus pueris), precisus (prehensus L, deprehensus ς) eris AB 3 Quod B et A* ut videtur, Et A** 4 patiare** Aς, patiare HV, patiaris L
+
+XXXVI
+Notas habemus quisque corporis formas:
+Phoebus comosus, Hercules lacertosus,
+trahit figuram virginis tener Bacchus,
+Minerva flava, lumine <est> Venus paeto,
+fronte crinitos Arcadas vides Faunos, 5
+habet decentes nuntius deum plantas,
+tutela Lemni dispares movet gressus,
+intonsa semper Aesculapio barba est,
+nemo est feroci pectorosior Marte:
+quod si quis inter haec locus mihi restat, 10
+deus Priapo mentulatior non est.
+apparatus: 36,1 quisque corporis ς, corporis quisque ABς(?) formas AB, formae Thielmann, forma opinor 3 tener AV, sacer (al. tener margo) L, celer Hς 4 flava de Rooy, flauo AB, rauo Haupt est *, om. ABς(?) 5 Fronte (-em ς) crinitos (-dos V**) AB, Frontem cruentos (bicornes Büch., caprinos LMUll?) Scal. arc(h)ades (orc- A) AB 6 nuntius deum (deus V) B, nuntium deus A 10 hec AB, hos ς
+
+XXXVII
+Cur pictum memori sit in tabella
+membrum quaeritis, unde procreamur?
+cum penis mihi forte laesus esset
+chirurgique manum miser timerem,
+dis me legitimis nimisque magnis, 5
+ut Phoebo puta filioque Phoebi,
+curatum dare mentulam verebar;
+huic dixi: 'fer opem, Priape, parti,
+quoius tu, pater, ipse pars videris;
+qua salva sine sectione facta 10
+ponetur tibi picta, quam levaris,
+compar consimilisque concolorque.'
+promisit fore mentulamque movit
+pro nutu deus et rogata fecit
+apparatus: 37,3 mihi forte A, forte mihi B 4 Chirurgique ς et sic vel -amque ?, Cirugique A Cirugicamque (Cy- L) B 5 Diis me legitimis B, Me duci medicis A, Dum divis medicis Bae. 7 Curatum HVς, Curandam AL; cf. Mart. 11,74,1 verebar LV** videbar AHV*ς 9 pars Gronov, par AB 11 quam AHV, qua L 12 Compar Scal., Parue (-ua B) et AB, Parque ς
+
+XXXVIII
+Simpliciter tibi me, quodcunque est, dicere oportet,
+natura est quoniam semper aperta mihi:
+pedicare volo, tu vis decerpere poma;
+quod peto, si dederis, quod petis, accipies.
+apparatus: [none in range]
+
+XXXVIIII
+Forma Mercurius potest placere,
+forma conspiciendus est Apollo,
+formosus quoque pingitur Lyaeus,
+formosissimus omnium est Cupido.
+me pulcra fateor carere forma, 5
+verum mentula luculenta nostra est:
+hanc mavolt sibi quam deos priores
+si qua est non fatui puella cunni.
+apparatus: 39,2 om. V 4 omnium est cupido ed. Argent. 1520, omnium Cupido est ς, est omnium cupido L, omnium est apollo A, est ap(p)ollo omnium HVς
+
+XXXX
+Nota Suburanas inter Telethusa puellas,
+quae, puto, de quaestu libera facta suo est,
+cingit inaurata penem tibi, sancte, corona:
+hoc pathicae summi numinis instar habent.
+apparatus: 40,1 Suburranas ς, sub (suo V) urbanas AB t(h)elet(h)usa B, celesina A, cf. Telesina Mart. 2,49 2 puto AB, puta ? est AL, om. HV 4 hoc A (scil. numen), hunc L, hanc HV
+
+XXXXI
+Quisquis venerit huc, poeta fiat
+et versus mihi dedicet iocosos.
+qui non fecerit, inter eruditos
+ficosissimus ambulet poetas.
+apparatus: 41 totum carmen om. A
+
+XXXXII
+Laetus Aristagoras natis bene vilicus uvis
+de cera †facta dat tibi poma, deus.
+at tu sacrati contentus imagine pomi
+fac veros fructus ille, Priape, ferat.
+apparatus: 42,1 Letus B, Doctus A aristogoras AB, corr. Wrat.ς 2 facta AB, facili ς, flava vel fundi Büch.; an facta <haec>? 4 ille i. uilicus
+
+XXXXIII
+Velle quid hanc dicas, quamvis sim ligneus, hastam,
+oscula dat medio si qua puella mihi?
+augure non opus est: 'in me' mihi credite, dixit
+'utetur veris viribus hasta rudis.'
+apparatus: 43,1 'nescis quid hanc hastam licet ligneam velit puella quae exosculatur eam? in se putat illa legitimo hastae munere functuram esse' Ouwens 3 dixit AB, dicit Bae. 4 utetur AB, utatur Bae. viribus Ouwens, usibus AB
+
+XXXXIV
+Nolite omnia, quae loquor, putare
+per lusum mihi per iocumque dici.
+deprensos ego ter quaterque fures
+omnis, non dubitetis, irrumabo.
+apparatus: 44,1 loquor AV, dico HLς(?) 3 Depre(he)nsos B, Deprendes A 4 non AB, ne ς irrimabo A, irrimando L
+
+XXXXV
+Cum quendam rigidus deus videret
+ferventi caput ustulare ferro,
+ut Maurae similis foret puellae,
+'heus' inquit 'tibi dicimus, cinaede,
+uras te licet usque torqueasque, 5
+num tandem prior es puella, quaeso,
+quam sint, mentula quos habet, capilli?'
+apparatus: 45,4 cinaede ςς, cinedo ABς 5 torqueasque ς, torquearis ABςς 7 quam HV, qua AL sint A, sunt B; iocum nondum intellexerunt, ne Büch. quidem (Kl. Schr. I 343): adynaton est vere Priapeum: tu non magis poteris fieri puella quam pili, quos mentula habet, fieri capilli
+
+XXXXVI
+O non candidior puella Mauro,
+sed morbosior omnibus cinaedis,
+pygmaeo brevior gruem timenti,
+ursis asperior pilosiorque,
+Medis laxior Indicisve bracis: 5
+manes hinc, licet ut liberet, ires;
+nam quamvis videar satis paratus,
+erucarum opus est decem maniplis,
+fossas inguinis ut teram dolemque
+cunni vermiculos scaturrientis. 10
+apparatus: 46 cohaeret priori in A 1 moro AH 3 limenti sic AB 5 Indicisue bracis Büch. (cf. Mart. 11,21,9), Indicisque braccis (bactris V**) ς, indicis libratis ABςς 6 Manes hic licet ut libenter ires AB, correxi, v. Sitz.-Ber. 1918, IV, 26, Mallem scilicet Is. Vossius, ut libet perire Büch. 8 E(u)rucarum B, Erutatu A
+
+XXXXVII
+Quicunque vestrum, qui venitis ad cenam
+libare nullus sustinet mihi versus,
+illius uxor aut amica rivalem
+lasciviendo languidum, precor, reddat
+et ipse longa nocte dormiat solus 5
+libidinosis incitatus erucis.
+apparatus: 47,1 qui B, om. A 2 nullus A, -os B 3 aut B, ut A 5 Et B, Vt A longa nocte L, nocte longa AHV
+
+XXXXVIII
+Quod partem madidam mei videtis
+per quam significor Priapus esse,
+non ros est, mihi crede, nec pruina,
+sed quod sponte sua solet remitti,
+cum mens est pathicae memor puellae. 5
+apparatus: [none in range]
+
+XXXXVIIII
+Tu, quicunque vides circa tectoria nostra
+non nimium casti carmina plena ioci,
+versibus obscaenis offendi desine: non est
+mentula subducti nostra supercilii.
+apparatus: 49,1 circa AB, -um L tectoria Scal., temptoria AL, tentoria HV* (V** deest)
+
+L
+Quaedam, si placet hoc tibi, Priape,
+fucosissima me puella ludit
+et nec dat mihi nec negat daturam:
+causas invenit usque differendi.
+quae si contigerit fruenda nobis, 5
+totam cum paribus, Priape, nostris
+cingemus tibi mentulam coronis.
+apparatus: 50,2 Fucosissima A, Fic- B 5 fruenda AHV** futuenda L 6 cum paribus ς i. cum testiculis, didymois recte interpretatus est Büch. Kl. Schr. I 345, comparibus AL, similibus HV nostris AB, noster Heins.
+
+Quid hoc negoti est quave suspicer causa
+venire in hortum plurimos meum fures,
+cum, quisquis in nos incidit, luat poenas
+et usque curvos excavetur ad lumbos?
+non ficus hic est praeferenda vicinae 5
+uvaeve, quales flava legit Arete,
+non mala truncis adserenda Picenis
+pirumve, tanto quod periculo captes,
+magisve cera luteum nova prunum
+sorbumve ventres lubricos moraturum. 10
+praesigne rami nec mei ferunt morum
+
+LI
+praesigne rami nec mei ferunt morum
+nucemve longam, quae vocatur †alva
+amygdalumve flore purpurae fulgens.
+non brassicarum ferre glorior caules
+betasve, quantas hortus educet nullus,
+crescensve semper in suom caput porrum.
+nec seminosas ad cucurbitas quemquam
+ad ocimumve cucumeresque humi fusos
+venire credo sessilesve lactucas
+acresque cepas aliumque furatum,
+nec ut salaces nocte tollat erucas
+mentamque olentem cum salubribus rutis.
+quae cuncta quamvis nostro habemus in saepto,
+non pauciora proximi ferunt horti.
+quibus relictis in mihi laboratum
+locum venitis, improbissimi fures:
+nimirum apertam convolatis ad poenam,
+hoc vos et ipsum, quod minamur, invitat.
+[Note: v.22 is not in this sequence in range; apparatus: v.22 ante 20 reposuit Büch.]
+
+apparatus: 51,1 suspicer HV, -cor AL 3 Quin V incidit AV, -dat HL incidit in nos V 6 Vu(a)eque AB legit Wrat. ϛ, legis (et legis L.) B A^1 erasa A^2 arethe AL, orethe H, orechye V, crete ϛ 7 mala AHV, poma L adserenda (i. vindicanda, v. Thes. II 864,54) B, aseruanda A, asseruanda (obs- V, -ata H) B 8 periculo L, -la AHV captes B, capte A 9 Magisque AB 10 uentres (-is H) lubricos HV et L margo, uentris lumbricos sic A, nomen fructus L in contextu 12 Nucemque L alua A, alna B, alana Vat. 3269, Albana vel et calva Scal.; quam uocant auellanam e edd., cf. Büch. Kl. Schr. I 345 16—20. 13—15 ordinaverat V^2, sed ipsa ordinem correxit (V n. l.) 13 purpurae ϛ, purpureo AB 14 ferre glorior Bur., fero (fere H) gloriosior AB 15 Betasue V^2? (V^1 n. l.), Beteue (Bie- H) AB quantas ortus educat B, quantos o. educet A 18 ozimum L margo et V^1, acimum AH, acynum L, V^2 n. l. ue ALV^2, que H que AHV^2 ue L 19 credo A, crede B sessilesue AH, sessilesque V^2 (V n. l.), assilesque L latucas AL v.22 ante 20 reposuit Büch. 23 nostro quamuis L habemus ϛ (cf. 53,6), habeamus AB 28 Hoc vos et Santen, Et uos hoc (Et mut. in Cu A^2) AHV, Et hoc uos L, Et uos id Avancius minuam A
+
+LII
+Heus tu, non bene qui manum rapacem
+mandato mihi contines ab horto,
+iam primum stator hic libidinosus
+alternis et eundo et exeundo
+porta te faciet patentiorem.
+accedent duo, qui latus tuentur,
+pulcre pensilibus peculiati;
+qui cum te male foderint iacentem,
+ad partis veniet salax asellus
+et nil deterius mutuniatus.
+quare si sapiet malus, cavebit,
+cum tantum sciet esse mentularum.
+
+apparatus: 52,3 stator AL, statis H, status A 4 Alternis & L, Alterni s; AH, Alternis sed V exeundo AH, redeundo LV 5 Porta (-am H) te faciet (patefiet L) B, Porta te facient A 7 Pulcre A 'minores prope maiorem Priapum latere utroque collocati Priapisci' Büch.; testiculos intellegit W. Süss, Philol. 69, 1910, 446 vix recte 8 Qui cum L, Quicunque AHV foderint L, -rit HV, -rent A 9 partes Saumaise, partu (corruptum ex -tis) AHV, portam L, partem ϛ ueniet B, -at A 10 Et nil A, Nihil HV, Nil iam L dexterius A mutuniatus Büch., mutiniatus V^2 in marg. ϛ, minuciatus A, minutiatus LV, metuiatus H 11 si AB, qui ϛ malus Bae., malu AHV, manum L [12] sciet AB, sciat ϛ ex Catullo
+
+LIII
+Contentus modico Bacchus solet esse racemo,
+cum capiant alti vix cita musta lacus,
+magnaque fecundis cum messibus area desit,
+in Cereris crines una corona datur.
+tu quoque, dive minor, maiorum exempla secutus,
+quamvis pauca damus, consule poma boni.
+
+apparatus: 53,2 alti ϛ, altos AB cita AB, tua V^2, sua ϛ, noua Büch., at cita est participium 'expressa, elicita' lacus B, latus A
+
+LIIII
+CD si scribas temonemque insuper addas,
+qui medium volt te scindere, pictus erit.
+
+apparatus: 54 post 55 habet L 1 CD Büch., ED L, Ed HV, Edi A 2 sindere A
+
+LV
+Credere quis possit? falcem quoque — turpe fateri —
+de digitis fures subripuere meis.
+nec movet amissi tam me iactura pudorque
+quam praebent iustos altera tela metus:
+quae si perdidero, patria mutabor, et olim
+ille tuos civis, Lampsace, Gallus ero.
+
+apparatus: 55 cohaeret priori in A 1 possit A, posset B 3 amissi non recte pro subst. habet Büch., audi teli 3 tam me AL, me tam HV 5 mutabor A, mul(c)tabor B 6 lampsac(h)e LV^2, lamsace V^1, lausace AH
+
+LVI
+Derides quoque, fur, et impudicum
+ostendis digitum mihi minanti?
+heu heu me miserum — quid ista lignum est
+quae me terribilem facit videri?
+mandabo domino tamen salaci,
+ut pro me velit irrumare fures.
+
+apparatus: 56,3 Heu Heu (alterum om. V) AB, Heheu ϛ, Eheu Scal. quid AB, quod Schoppe est AL, om. HV 6 irrumare (irrim- L) B, inguinare A
+
+LVII
+Cornix et caries vetusque bustum,
+turba putida facta saeculorum,
+quae forsan potuisset esse nutrix
+Tithoni Priamique Nestorisque,
+illis ni pueris anus fuisset,
+ne desim sibi, me rogat, fututor.
+quid si nunc roget, ut puella fiat?
+Si nummos tamen haec habet, puella est.
+
+apparatus: 57 cohaeret priori in A 1 caries AL, cariex V^1, canens H 2 putida B, pudica A seculorum V, sacculorum (sacu- H) AHL 5 ni sic A^1, in B 6 desim AB, desit ϛ futuitor HV ut et 58,4 7 Que L 8 ut spurium damnabant Barth alii, et sane non est pars carminis 57, sed ei subscriptus (v. Büch. Kl. Schr. I 300) vel potius imitatur talem subscriptionem parietariam ut et carmen 79
+
+LVIII
+Quicunque nostram fur fefellerit curam,
+effeminato †imminet procul †dubio;
+quaeque hic proterva carpserit manu poma
+puella, nullum reperiat fututorem.
+
+apparatus: 58,1 curam A, fidem B 2 imminet (em- V) AB, marceat ϛ, verminet Is. Vossius procul dubio AB, in A suprascriptum est h. d.: vel simile quod non intellego, procul culo ϛ, culo eminet procul Wrat. ϛ, v. precor culo Her., inane pruriat lumbo Bae. 3 hic A, hec B carpserit B, -ris A 4 reperiat AH, -et LV
+
+LVIIII
+Praedictum tibi ne negare possis:
+si fur veneris, inpudicus exis.
+
+apparatus: 59,1 Predictum B, Prod- A 2 exis Is. Vossius, eris AB
+
+LX
+Si quot habes versus, tot haberes poma, Priape,
+esses antiquo ditior Alcinoo.
+
+apparatus: [none in range]
+
+LXI
+Quid frustra quereris, colone, mecum,
+quod quondam bene fructuosa malus
+autumnis sterilis duobus adstem?
+non me praegravat, ut putas, senectus,
+nec sum grandine verberata dura,
+nec gemmas modo germine exeuntes
+seri frigoris ustulavit aura,
+nec venti pluviaeve siccitasve,
+quod de se quererer, malum dederunt;
+non sturnus mihi gracculusve raptor
+aut cornix anus aut aquosus anser
+aut corvos nocuit siticulosus:
+sed quod carmina pessimi poetae
+ramis sustineo laboriosis.
+
+apparatus: 61,4 pgrauat L 6 gemmas B, gemmas an geminas A 7 ustulauit Vat. 2876, ustolauit A, uffulauit V, instillauit L 9 quererer Hϛ, querer AV, querere L? 12 sinticulosus A
+
+LXII
+securi dormite, canes: custodiet hortum
+cum sibi dilecta Sirius Erigone.
+
+apparatus: 62 hoc epigramma legi in Priapeis, iam miratus est Scal.; mutilum esse ego indicavi: puto Priapum loqui querentem se nimio aestu vexari et officio se abdicare 2 sibi HV, tibi A, sua L 'vos, canes, non opus est vigilare; custodiet hortum (per caniculares dies) Canis caelestis, fidelis Virginis suae comes' Büch.
+
+LXIII
+Parum est mihi quod hic fixi †sedem,
+agente terra per caniculam rimas
+siticulosam sustinemus aestatem;
+parum, quod hiemis perfluont sinus imbres
+et in capillos grandines cadunt nostros
+rigetque dura barba vincta crystallo;
+parum, quod acta sub laboribus luce
+parem diebus pervigil traho noctem.
+huc adde, quod me terribilem †fuste
+manus sine arte rusticae dolaverunt,
+interque cunctos ultimum deos numen
+cucurbitarum ligneus vocor custos.
+accedit istis impudentiae signum,
+libidinoso tenta pyramis nervo.
+ad hanc puella — paene nomen adieci —
+solet venire cum suo fututore,
+quae tot figuras, quas Philaenis enarrat,
+non †inventis pruriosa discedat.
+
+apparatus: 63,1 ut supra AB, nisi quod sedem A, fidem HV, pedem L; Parum est miser quod hic fixi sedem ϛ, Parum est quod hic ut fiximus semel sedem perbene Lachmann ad Lucr. 3, 954 p. 199; P. e. mihi quod hic semel pedem fixi Büch. 2 tra A, terram B 3 (a)estatem B, etatem A 4 Parum quod AH, Parumque LV, item 7 hiemis Büch., imi A, uni HV, uini L, imos Schoppe perfluunt A, superfluunt B 6 duras? AB, duro Heins. 9 terribilem AV, -les HL fustem L terribilem deum fuste ed. Argent. 1520, fuste de rudi vilem Scal., de rudi levem fuste Büch. 11 ultimum B, -mo A deos (deus L) B, des A numen B, nomi A 13 Accedit B, -det A impudenti(a)e AL, impudenti HV 15 hanc AHV, hec L 17 figuras A, -ris B quas AHV, quot L 18 pruriosa (pruinosa V) AB, vocabulum scabrum neque huic aevo neque elegantiae sermonis conveniens, pruriginosa ϛ; discedat AL, -dit HV Non admouente Is. Vossius, Non impetratis Büch., Novisque fictis Her.; v. Sitz.-Ber. 1918, IV, 26
+[Note: vv.15-18 and apparatus 63,11-18 fall after line 9820 in the source; included here only insofar as poem LXIII begins in range — see truncation note below. Strict range to 9820 ends at LXIV,1; apparatus 63,11-18 is beyond 9820.]
+
+LXIV
+Quidam mollior anseris medulla
+
+Testimonia/parallels apparatus excluded unless containing a variant.
+
+Quidam mollior anseris medulla
+furatum venit huc amore poenae:
+furetur licet usque, non videbo.
+
+LXV
+Hic tibi qui rostro crescentia lilia morsit,
+caeditur e tepida victima porcus hara.
+ne tamen extraneum † facias pecus omne, Priape,
+horti sit, facias, ianua clausa tui.
+apparatus: 65,1 Hic AL, Hec HV; morsit Büch., mersit AB. 3 Ne ς, Nec AB; extraneum (-nu V2, extrariu V1) facias AB, exanimum (extinctum ς) facias ed. Argent. 1520; conieci extra conficias (extra iungatur cum pecus omne). 4 facias AB, posthac Büch. (et exanimum facias in v.3).
+
+LXVI
+Tu quae ne videas notam virilem
+hinc averteris, ut decet pudicam:
+a mirum, nisi quod times videre
+intra viscera habere concupiscis.
+apparatus: 66,2 auerteris HV, adu- AL. 3 A mirum Büch., Nimirum AB, Nil mirum ς; uidere LV2 ς ς, -ri AHV1. 4 Intra B, Sacra A.
+
+LXVII
+Penelopes primam Didonis prima sequatur
+et primam Cadmi syllaba prima Remi,
+quodque fit ex illis, tu mi deprensus in horto,
+fur, dabis: hac poena culpa luenda tua est.
+apparatus: 67,1 Penelopes A, Penolopes B; didonis AL, dido fac HV, Didus fac Heins[ius]. 2 Cadmi Schryver, cani AB. 3 Quodcuq[ue] ex illis fit tu[m?] deprehensus ab orto L; tu mi(c)hi AV, tu mis H, mihi tu edd. 4 hac pena HV, hanc penam AL; tua ex tibi H.
+
+LXVIII
+Rusticus indocte si quid dixisse videbor,
+da veniam: libros non lego, poma lego.
+sed rudis hic dominum totiens audire legentem
+cogor Homereas edidicique notas.
+ille vocat, quod nos psolen, ψωλόντα κεραυνόν,
+et quod nos culum, κουλεὸν ille vocat.
+μεσδάλεον certe si res non munda vocatur,
+et pediconum mentula merdalea est.
+quod nisi Taenario placuisset Troica cunno
+mentula, quod caneret, non habuisset opus.
+mentula Tantalidae bene si non nota fuisset,
+nil, senior Chryses quod quereretur, erat.
+haec eadem socium tenera spoliavit amica,
+quaeque erat Aeacidae, maluit esse suam.
+ille Pelethroniam cecinit miserabile carmen
+ad citharam, cithara tensior ipse sua.
+nobilis hinc nata nempe incipit Ilias ira
+principiumque sacri carminis illa fuit.
+altera materia est error fallentis Vlixei:
+si verum quaeras, hanc quoque movit amor.
+hic legitur radix, de qua flos aureus exit,
+quam cum μῶλυ vocat, mentula μῶλυ fuit.
+hic legimus Circen Atlantiademque Calypson
+grandia Dulichii vasa petisse viri.
+huius et Alcinoi mirata est filia membrum
+frondenti ramo vix potuisse tegi.
+ad vetulam tamen ille suam properabat, et omnis
+mens erat in cunno, Penelopea, tuo:
+quae sic casta manes, ut iam convivia visas
+utque fututorum sit tua plena domus.
+e quibus ut scires quicunque valentior esset,
+haec es ad arrectos verba locuta procos:
+'nemo meo melius nervom tendebat Vlixe,
+sive illi laterum sive erat artis opus.
+qui quoniam periit, vos nunc intendite, qualem
+esse virum sciero, vir sit ut ille meus.'
+hac ego, Penelope, potui tibi lege placere,
+illo sed nondum tempore factus eram.
+apparatus: 68 cohaeret priori in A. 4 Cogor Heins[ius], Coris A, Choris H, Constitui L, Carpsi V; Homeraeas (-iacas Scal.) ς, meracas AB. 5 Psoleon ille uocat quod nos (nos om. HV) psolenta (sol- V, psoloenta ς) ceranon (AH, cera nos V, ceraumon L) AB, corr. Gronov[ius]. 6 Et AL, Id HV; culeon (col- L) AB. 7 Merdaleon B, Mend- A; si Weber, nisi AL, uisa V, in se H, quasi Büch. 8 pediconum L, pendiconum A, penditonum H, pentidoneum (erasa altera e) V; merdalea L, medalea A, mendalia HV. 9 Quod AB, Quid ς, Qui Heins[ius]; nisi B, si A; tenario L, tren- AHV. 11 nota AB, nata Broekhuyzen. 17 Nobilis HL, Nobis AV; hinc AL, hic HV; nata AL, nota HV. 18 que A, om. B; illa (ille L) AB, ile Bae[hrens]; nisi neglegenter illa voluit esse mentulam, potes accipere hilla. 19 materia B, -erna A; ulixei A, -xi B. 20 hanc ALς (i. materiam), hunc HV edd. 21 aureus AB, iacteus Scal. 22 Quam Büch., Quem AB; moly bis ς, thimoli et timola A, thimoli bis H, thimoli bis V, timoli (corr. in tmoli) et tmoli L. 23 athlanciadaq[ue] A, athlandidamq[ue] H, athalatidamq[ue] V, athlantidemq[ue] L; calipson sic AB. 31 quicuq[ue] AB, qui quoque L, Mueller. 32 arrectos AHV, erectos L. 34 siue erat A, seu fuit B. 35 qualem AB, quemquem Bae[hrens]. 37 penolope AB. 38 factus AB, natus ς.
+
+LXIX
+Cum fici tibi suavitas subibit
+et iam porrigere huc manum libebit,
+ad me respice, fur, et aestimato,
+quot pondo est tibi mentulam cacandum.
+apparatus: 69,3 me AHL, hanc V; extimato AHL2. 4 Quot L1, Quod AHV; mentulam HV, -la AL.
+
+LXX
+Illusit mihi pauper inquilinus:
+cum libum dederat molaque fusa,
+carnum partibus additis in ignem,
+sacro protinus hinc abit peracto.
+vicini canis huc subinde venit
+nidorem, puto, persecuta fumi,
+quae libamine mentulae comeso
+tota nocte mihi litat rigendo.
+at vos amplius hoc loco cavete
+quicquam ponere, ne famelicorum
+ad me turba velit canum venire,
+ne dum me colitis meumque numen,
+custodes habeatis irrumatos.
+apparatus: 70 cohaeret priori in A. 1 Illusit ς, Illa (Ille V, Il- erasa) fit AB. 2 libum HL, libido V, uerbum A; dederat H, dederit A, deerat LV; molaq[ue] fusa AB, molamque fusam Scal., molaque salsa Büch. 3 Carnum Vo[ss?], Quarum AB, Quorum, post Quadrae Büch., v. Sitz.-Ber. 1918, IV, 27; additis Wrat. ςς, abditis (-us L) AB; ignem AB, inguen ς. 6 persecuta A, pros- B. 8 rigendo AB i. tumore inguinis (cf. v.13), rigando Wakefield. 9 At AL, Aut H1V; hoc B, huic A. 10 famel(l)icorum AB, -arum ς. 12 numen B, nomen A.
+
+LXXI
+Si commissa meae carpes pomaria curae,
+dulcia qui doleam perdere, doctus eris.
+apparatus: 71,2 qui Heins[ius], quid AB.
+
+LXXII
+Tutelam pomari, diligens Priape, facito:
+rubricato furibus minare mutinio.
+Quod monear non est, quia, si furaberis ipse
+grandia mala, tibi bracchia macra dabo.
+apparatus: 72 inscriptionem statuae primariam, quam Saturniis versibus fingere mihi voluisse videtur auctor, sequitur iocosa subscriptio (v. ad 57,8); duo carmina dant AB. 1 pomarii AB. 2 Rubricato AHV, -te L; minare B, rumere A; mutino HVL margo, mutinio AL in contextu. 3 monear Büch., mouear Wrat.ςς, moneat A, moneam LV, moueat H, moneas Avancius. 4 de argutia cf. Büch. Kl. Schr. I 357.
+
+LXXIII
+Obliquis quid me, pathicae, spectatis ocellis?
+non stat in inguinibus mentula tenta meis.
+quae tamen exanimis nunc est et inutile lignum,
+utilis haec, aram si dederitis, erit.
+apparatus: 73,2 in om. H2L. 3 est B, stat A.
+
+LXXIV
+Per medios ibit pueros mediasque puellas
+mentula, barbatis non nisi summa petet.
+apparatus: 74 priori adhaeret in AB, segregavit Scal. 2 petet Wrat.ςς, petit AB.
+
+LXXV
+Dodone tibi, Iuppiter, sacrata est,
+Iunoni Samos et Mycena ditis,
+undae Taenaros aequorumque regi;
+Pallas Cecropias tuetur arces,
+Delphos Pythius, orbis umbilicum,
+Creten Delia Cynthiosque colles,
+Faunus Maenalon Arcadumque silvas;
+tutela Rhodos est beata Solis,
+Gades Herculis umidumque Tibur;
+Cyllene celeri deo nivosa,
+tardo gratior aestuosa Lemnos;
+Hennaeae Cererem nurus frequentant,
+raptam Cyzicos ostreosa divam,
+formosam Venerem Gnidos Paphosque
+apparatus: 75,1 Dodona AB. 2 Mycena ditis Pierius, micene dites AB, mycena diues ς. 3 Taenaros ς, tenedos (-tos A) AB; aequorumq[ue] A, (a)equoreoq[ue] B. 6 Creten B, -em A. 7 Maenalon ς, menalos AB. 10 celeri ex cereri corr. A. 11 estuosa HL, extuosa AV. 12 Enee A, Ethnee B. 13 Cyzicos Giraldi et ς, cocitos AV, coc(c)ytos HL; ostreosa V2ςς, ostreola (ho- H) AB. 14 gnidos B, -us A; deesse finem iam viderunt qui interpolabant in ς Mortales tibi Lampsacum dicarunt (sic Wrat.ςςς).
+
+LXXVI
+quod sim iam senior meumque canis
+cum barba caput albicet capillis:
+deprensos ego perforare possum
+Tithonum Priamumque Nestoremque.
+apparatus: 76 adhaeret priori in AB, initium deesse vidit Büch. 1 sim HV, si A, sum L. 4 Titonum B, Tritonum sic A.
+
+apparatus: 75,12 Enee A, Ethnee B 13 Cyzicos Giraldi et ϛ, cocitos AV, coc(c)ytos HL ostreosa Vϛ, ostreola (ho- H) AB 14 gnidos B, -us A deesse finem iam viderunt qui interpolabant in ϛ Mortales tibi Lampsacum dicarunt (sic Wrat. ϛ) 76 adhaeret priori in AB, initium deesse vidit Büch. 1 sim HV, si A, sum L 4 Titonum B, Tritonum sic A
+
+LXXVII
+Immanem stomachum mihi † videtis
+qui densam facitis subinde saepem
+et fures prohibetis huc adire.
+hoc est laedere, dum iuvatis; hoc est
+non admittere ad aucupem volucres.
+obstructa est via, nec licet iacenti
+iactura natis expiare culpam.
+ergo qui prius usque et usque et usque
+furum scindere podices solebam,
+per noctes aliquot diesque cesso.
+poenas do quoque, quot satis superque est,
+in semenque abeo salaxque quondam
+nunc vitam perago — quis hoc putaret? —
+ut clusus citharoedus abstinentem.
+at vos, ne peream situ senili,
+quaeso, desinite esse diligentes
+neve imponite fibulam Priapo.
+apparatus: 77 priori adhaeret in AB; in L novom carmen incipit a 77,2 1 Inmanem B, -ne A uidetis AB; movetis vel cietis Bur. 2 subinde de loco: prope me 11 quot Wrat., quod AB 13 Nunc Büch., Non AB 14 clusus A, lusus B abstinetem sic H, abstineret L, abstinere AV 17 versum omisit A^1, in marg. add. manus recens fibulam Vϛ, fabulam (sep- L) ϛ
+
+LXXVIII
+At di deaeque dentibus tuis escam
+negent, amicae cunnilinge vicinae,
+per quem puella fortis ante nec mendax
+et quae solebat impigro celer passu
+ad nos venire, nunc misella landicae
+vix posse iurat ambulare prae fossis.
+apparatus: 78,1 dii AB escas V 2 amicae ϛ, amicas (-cos V) AB cunnilinge ϛ, cunnl (cii nos V) ligni (iingi L) AB 3 fortis ϛ, foris AB 4 celer Wrat. ϛ, celeriq; AB 5 landicae Muncker, landices (laud- L) AB 6 iurat AHL, uitat V fossis HV, fosis A, saxis L, ficis Holsten
+
+LXXIX
+Priape, quod sis fascino gravis tento,
+quod exprobravit hanc tibi suo versu
+poeta noster, erubescere hoc noli:
+non es poeta fascinosior nostro.
+apparatus: 79 adhaeret priori in AHV, non in L 1 tento ϛ, tenero B, //mero A 2 exprobauit AHV hanc AB, hoc Bae., hic Wrat.ϛ 3 om. V Poeta noster AH, Noster poeta L 4 es Scal., est AB fascinosior ϛ, sarcinosior (sarrin- V, sarcinosos- L) AB
+
+LXXX
+At non longa bene est, at non bene mentula crassa
+et quam si tractes, crescere posse putes?
+me miserum, cupidas fallit mensura puellas:
+non habet haec aliud mentula † maius eo.
+utilior Tydeus, qui, si quid credis Homero,
+ingenio pugnax, corpore parvos erat.
+sed potuit damno nobis novitasque pudorque
+esse, repellendus saepius iste mihi.
+apparatus: 80,1 ut supra, Bae. ex Ovidio, longa bene non stat bene AB mentula non Priapi, sed aegroti precantis 2 Et mut. in Nec A, Et LV, Sed H 4 aliud ALV, aliquid H maius (mau^ V) eo AB, materiae Büch., aliquid ... maius ero Bae.; temptavi aliud mentula, mancus eo, ad opus scilicet 7 grauitasq; V 8 repellendus B, repetendum est A iste scil. pudor: non nihil periisse vidit Büch.
+
+[LXXXI]
+dum vivis, sperare licet: tu, rustice custos,
+huc ades et nervis, tente Priape, fave.
+apparatus: 81 novom carmen incipit in Wrat., priori adiungunt AB, recte opinor, cf. 37 1 sperare AH, spectare LV Explicit Priapeia A, Τέλος σὺν θεῷ χάριν. τέλος καλῶς ἔχει L, Finis V, de H v. p. 39
+
+TIBVLLI (?)
+LXXXII
+Vilicus aerari quondam, nunc cultor agelli,
+haec tibi Perspectus templa, Priape, dico.
+pro quibus officiis, si fas est, sancte, paciscor,
+assiduus custos ruris ut esse velis,
+improbus ut si quis nostrum violabit agellum,
+hunc tu, sed tento — scis, puto, quod sequitur.
+apparatus: 82 de codd. v. supra p. 41, quibus accedit lapis Patavinus CIL V 2803 = Carm. epigr. 861 1 Vil(l)icus aerari quondam lapis et (F), Aerari quondam custos ϛ 2 Perspectus nomen agnovit Scal., perspectus 'cognitus, probatus' maluit Mommsen et cum eo Büch., vix recte; falsius etiam Niedermann perspectus adiungit vocativo Priape, ut φίλος ὦ Μενέλαε; sane nomen Perspectus aliunde non notum, nec tamen incredibile est (v. Otto, Fleckeis. Jahrb. Suppl. 24, 749 ss.); Respectus Reinesius 3 officieis lapidis schedae aliquot 5 violabit lapis et cf, -rit edd. inde ab ϛ, de F nihil dixit Scal. 6 tento lapis secundam schedas, unde teneo Reinesius; taceo F interpolate, subaudi fascino; de sed v. ad Stat. silv. 5,5,43 et cf. Verg. buc. 3,9 Plaut. mil. 1092 Pseud. 216
+
+LXXXIII
+Quid hoc novi est? quid ira nuntiat deum?
+silente nocte candidus mihi puer
+tepente cum iaceret abditiis sinu,
+Venus fuit quieta, nec viriliter
+iners senile penis extulit caput.
+placet, Priape, qui sub arboris coma
+soles, sacrum revincte pampino caput,
+ruber sedere cum rubente fascino?
+at, o Triphalle, saepe floribus novis
+tuas sine arte deligavimus comas
+abegimusque voce saepe, cum tibi
+senexve corvos impigerve graculus
+sacrum feriret ore corneo caput.
+vale, nefande destitutor inguinum,
+vale, Priape: debeo tibi nihil.
+iacebis inter arva pallidus situ,
+canisque saeva susque ligneo tibi
+lutosus affricabit oblitum latus.
+at, o sceleste penis, o meum malum,
+gravi piaque lege noxiam lues.
+licet querare: nec tibi tener puer
+patebit ullus, † imminente qui toro
+iuvante verset arte mobilem natem,
+puella nec iocosa te levi manu
+fovebit apprimetve lucidum femur.
+bidens amica Romuli senis memor
+paratur, inter atra cuius inguina
+latet iacente pantice abditus specus
+vagaque pelle tectus annuo gelu
+araneosus obsidet forem situs.
+tibi haec paratur, ut tuom ter aut quater
+voret profunda fossa lubricum caput.
+licebit aeger angue lentior cubes,
+tereris usque, donec, a miser miser,
+triplexque quadruplexque compleas specum.
+superbia ista proderit nihil, simul
+vagum sonante merseris luto caput.
+quid est, iners? pigetne lentitudinis?
+licebit hoc inultus auferas semel:
+sed ille cum redibit aureus puer,
+simul sonante senseris iter pede,
+rigente nervos excubet lubidine
+et inquietus inguina arrigat tumor
+neque incitare cesset usque dum mihi
+Venus iocosa molle ruperit latus.
+apparatus: 83 de codd. v. supra p. 41 1 qd (i. quod) M nuntia Vϛ 2 Silenti M, Silecte V 3 abdita ϛ, abditus est V 4 quieta BMHV (cf. 43 inquietus et Prop. 3,6,34), vieta Heins. 5 penis om. V 6 comis ϛ 7 reuincte Scal., reuinctus (F)BMHV pampinus ϛ 8 Rubis V 9 tripalle F, priape BMHV 11 cum sepe H^1 ut vid. 12 Sepexue ϛ Tpingerue H 13 feriret corneo V 14 nefande B 15 Vade V tibi debeo B^? debeam H^? 16 pallidus F (qui ante fuit ruber), callidus BM, squalitus V, squal(l)idus Wrat. ϛ, semper squalidus H 17 s. Canisque saeuas usque (saeva susque Scal.) ligneo tibi Lutosus affricabit oblitum latus F, Canisue seuus lutosus adfricabit obliquum latus B, Canisue seuus fabricabit oblitum latus M, Canis saeuus usque lin (ss. mingere) aut tibi Fricabit obliquum latus aper lutosus H, Canis ueseuus usq" bene aut tibi fricabit oblicum latus aper lutosus uno versu V, Canisue saeuus usque iniminget aut tibi Fricabit oblicum latus aper lutosus scheda Pithoei 19 At o (hos M) sceleste (-ti ϛ) BM, O sceleste HVϛ, Sceleste ϛ, de F nihil notum o meum malum BMHV, O cui meum malum ϛ, o meum malum graue scheda Pithoei, de F nihil notum 20 habent FBM, om. HV scheda Pithoei ?de lege noxiam F, lege noxias BM 22 imminente BMHV (de F nihil constat), ingemente Schoppe, intremente Bae.; an in nitente? 23 arte Wrat. ϛ, ante BMHV 24 iocosa te V, iocos ate B, loco sate M, iocosa (om. te) H leni V 25 Fauebit V ac pmetue H lubricum scheda Pith., lucianii corr. in lucidum ϛ 26 memor] me V 27 acra V, arua ϛ 28 Latet iacente pancie (pantice Scal.) abditus specu (-cus Scal.) F, om. BMHV Wrat. ϛ 29 Vagaque Scal., Vacuaque (F)BMHV Wrat. annuo F, inguinum (-in V) BMHV Wrat. geli B 30 Harenosus H forem BMV, fores Hϛ 31 paratur (H), parantur BMV Wrat.ϛ terravit M ter aut quater om. V 32 Vorat M 33 Licebit hebes ϛ, Hebes licebit ϛ angue lentior F, angue lenior BM, aut languentior HV Wrat.ϛ, aut dolentior ed. Argent. 1520 34 Tereris Wrat., Terreris BMH, Terens V, Haeres et ϛ, Gemes et ed. Argent. 1520 donec om. ϛ a BM, lia HV 35 comple aspectum M 37 merseris ϛ, merserit BM Wrat., inmerseris HV luto caput BH, caput luto MV Wrat.ϛ 38 Quid est BHV, Quidem M, Quid ϛ pigetne HVϛ, pigetque BM, pigerque Wrat. latitudinis V 39 afferas semelis H 42 Rigente F, Repente BMHV Wrat. ϛ neruos sic BMHV Wrat. ϛ, neruus [F?] ed. Argent. excubet F, excitet BMHV Wrat. ϛ lubidine F, libidine (-nes H) BMHV 43 inguina arrigat (-et ϛ) ϛ, inguine rigat B, inguina erigit M, inguina dirigat HV, inguina erigat Wrat., Voss. 44 Neque incitare FBM, Neque mutare Vϛ, Et (non ss.) mitare H cesset F, possit BMHVϛ 45 reperit V
+
+
+PRIAPEA VERGILI
+
+[Text and apparatus after R. Ellis, Appendix Vergiliana (Oxford, 1907), Catalepton (Priapea) I*-III*, Vollmer vol. I not being available in scan. Sigla: B = Bruxellensis 10675, saec. xii; M = Monacensis 18895, xv; Ar = Arundelianus 133, xv; u = Vat. Urbin. 353, xv exeuntis; Med. = Mediolanensis O. 74 sup., xv. Titles: nullus titulus in B; Catalepton Virgilii incipit M; P. Virgilii Catalepton Ar; P. V. Maronis Cathalecton Priapus loquitur u.]
+
+LXXXIV
+Vere rosa, autumno pomis, aestate frequentor
+spicis: una mihi est horrida pestis hiemps.
+nam frigus metuo, et vereor ne ligneus ignem
+hic deus ignaris praebeat agricolis.
+apparatus: 1 pomis autumno Lachmann. 3 lintieus B m. pr. 4 ignaris BM Ar Med.: ignarus u: ignavis De Rooy: ingratis Ribbeck: fort. ne lectus in ignem hic deus ignavis praebear agricolis.
+
+LXXXV
+Ego haec, ego arte fabricata rustica,
+ego arida, o viator, ecce populus,
+agellulum hunc sinistra et ante quem vides,
+erique villulam hortulumque pauperis
+tuor malaque furis arceo manu. 5
+mihi corolla picta vere ponitur,
+mihi rubens arista sole fervido,
+mihi virente dulcis uva pampino,
+mihi caduca oliva, cocta frigore.
+meis capella delicata pascuis 10
+in urbem adulta lacte portat ubera,
+meisque pinguis agnus ex ovilibus
+gravem domum remittit aere dexteram.
+teneraque matre mugiente vaccula
+deum profundit ante templa sanguinem. 15
+proin, viator, hunc deum vereberis
+manumque sursum habebis: hoc tibi expedit,
+parata namque trux stat ecce mentula.
+'velim pol' inquis. at pol ecce vilicus
+venit, valente cui revulsa bracchio 20
+fit ista mentula apta clava dexterae.
+apparatus: 1 ego haec] ego om. Ar. 2 arrida Ar. o om. BM Ar u Med. urator M. 3 agellum hunc sinistre tante BM: et sic sed stantem pro tante Ar et Med.: agellulum h. sinistra tute u, ed. 1473: sinistra et ante Hand: sinistra inante Landor: sinister ante L. Mueller: fort. sinistra abante. 4 erique BM. villam BM Ar u Med.: villulam Aldina 1517. 5 tuor W. Wagner: tueor BM Ar u Med. malasque ... manus u, vulgo: malamque ... manum Ribbeck. 6 corollo B m. pr.: corola u. ue reponitur Ar: ne repon. M. 7 formido M. 9 sic scripsi: mihi glauca olivo duro cocta frigo B m. pr.: mihi glauca oriva (oliva Ar Med.) duro frigore cocta M Ar Med. et sic Rehdigeranus 125 sed coacta: mihique gl. duro o. f. Muretus: mihique duro oliva c. f. vel mihique gl. o. cocta f. W. Wagner: mihi caduca duro oliva f. vir doctus in cod. Brancacciano, et sic Heyse: m. coacta duro o. f. Baehrens: mihi recocta glauca oliva frigore Buecheler: mihi coacta glauca o. f. Sabbadini. 10 dedicata M. 11 ad ulta B. 12 meis (om. que) M. 13 remittit aere dextram B: om. M Ar u Med. 14 teneraque B Ar u Med.: feneraque M: tremensque vir doctus in cod. Brancacciano: tenella D'Orville: tenerque ... buculus W. Wagner: recensque Postgate. matre mugiente Bu: matrem mugientem M Ar Med. vacula BM. 15 dum profundit //// ante B. 16 prohinc Med. 17 sursum BM Ar u: sorsum Victorius. habebis Bu: habebit M Ar Med. 18 namque] neque Ar. trux Is. Vossius: crux uestat mentula marg. ecce B: crux (a)estate ementula M Ar Med.: crux est arte m. // et ed. 1473: trux stat ecce m. Ribbeck: crux stat ecce mentula Sabbadini. ipse olim conieceram 'parata mene laxet ante mentula? velim pol' inquis. 19 villicus M Ar u Med.: vilicus B. 20 valente Scaliger: valenti codd. cui] cum Ar Med. 21 fit B: fuit M Ar u Med.
+
+LXXXVI
+Hunc ego, o iuvenes, locum villulamque palustrem,
+tectam vimine iunceo caricisque maniplis,
+quercus arida rustica †formitata securi,
+nutrior, magis ut magis sit beata quotannis.
+huius nam domini colunt me deumque salutant 5
+pauperis tuguri pater filiusque adulescens,
+alter assidua colens diligentia ut herbae,
+aspera ut rubus a meo sit remota sacello,
+alter parva manu ferens semper munera larga.
+florido mihi ponitur picta vere corolla, 10
+primitus tenera virens spica mollis arista,
+luteae violae mihi lacteumque papaver,
+pallentesque cucurbitae et suave olentia mala,
+uva pampinea rubens educata sub umbra.
+sanguine hanc etiam mihi — sed tacebitis — aram 15
+barbatus linit hirculus cornipesque capella.
+pro quis omnia honoribus †hoc necesse Priapo est
+praestare et domini hortulum vineamque tueri.
+quare hinc, o pueri, malas abstinete rapinas.
+vicinus prope dives est neglegensque Priapus. 20
+inde sumite, semita haec deinde vos feret ipsa.
+apparatus: 1 Hunc ego iuvenes B: Hunc iuvenes M Ar u. o add. Lachmann. 2 tectam vimine Bu: tecta munimine M Ar Med. iunceo Bu: iunco Ar Med.: vinco M. caricisque Ald. 1517: carisque codd. 3 formitata B, cf. Placidus Gloss.: formicata M, quod tuetur W. Wagner et Sabbadini: formata Ar u: formidata Med.: fomitata Is. Voss: fornicata ego olim. 4 nutrior BMu: nutrivi Ar: nutritur Med.: nutrio Voss: nunc tuor Scaliger: en tuor Ribbeck. magis et magis (mgis M) ut codd. post secundum magis in B erasa videtur s: magis ut magis sit scripsi. 5 me deumque Ald. 1517: mediumque codd. 6 adulescens B: om. M Ar u Med. 7 assiduam M. cavens Lucianus Mueller: fort. assiduam colens diligenter. 8 aspera ut rubus a Baehrens: asper aut rubus a B: aspera drubusa M: aspera dumosa Ar Med.: asper ac rubus a Ribb.: ut herbae asper aut rubus a Ribb. sit BM: sint Ar Med. 9 manu S: om. M Ar u Med. saepe Schrader. laga B. 10 florida B. ponit M Ar Med. pictas u. corollas Med. 11 primitiis et u: primitu et Muretus. 12 luttee B: lucea M. lacteumve Ar. 13 pallentes (om. que) Ar: palantesque Heinsius. post 14 hiberna munera deesse putarunt Baehrens et Riese. 15 sanguine hanc Muretus: sanguinea codd.: sanguine haec Voss. etiam] et B. arma codd., quod retinebat Voss: aram Muretus. 16 lini circulus (hirculus Ar) M Ar. cornipesque B. capella B: capelle M Ar u Med. 17 omnia] omnibus M: mutua Baehrens: munera Riese (munia Maehly), fort. annua. hoc codd.: sic L. Mueller: nunc Buecheler: huic vel tot Ribbeck: fort. mox. Priapo est B: priape (om. est) M Ar u Med. 18 vineam (om. que) B. 19 malas Ar: mala B: male M. 20 dives om. Ar. neglegensque B: negligensque M Ar u. Priapi Heinsius: Priapum Doering. 21 semitam omnes nostri: semita duo Vossiani teste Ribbeckio.
