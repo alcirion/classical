@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Philogelos — Parallel Greek / English</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --greek-bg: #f4f2ee; }
+* { box-sizing: border-box; }
+body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+h1 { font-size: 1.8rem; font-weight: 400; margin: 0 0 0.3rem; }
+h2 { font-size: 1.35rem; font-weight: 400; margin: 0 0 0.3rem; }
+.subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; margin: 0; }
+.note { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; text-align: center; max-width: 760px; margin: 0.6rem auto; }
+nav { text-align: center; margin: 1rem 0 0.2rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+nav a:hover { text-decoration: underline; }
+nav + .note { margin-top: 0.2rem; margin-bottom: 1.6rem; }
+a { color: var(--accent); }
+.fable { display: grid; grid-template-columns: 2.6rem 1fr; column-gap: 0.4rem; row-gap: 0.55rem; margin: 0 0 1.8rem; padding-bottom: 1.6rem; border-bottom: 1px solid var(--border); }
+.fable .num { grid-column: 1; grid-row: 1 / span 3; font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 600; color: var(--muted); font-size: 0.85em; padding-top: 0.5rem; text-align: right; }
+.fable .head { grid-column: 2; }
+.fable .ref { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.75rem; color: var(--muted); margin-left: 0.6rem; }
+.fable .greek { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.55; background: var(--greek-bg); padding: 0.6rem 1rem; border-radius: 6px; }
+.fable .eng { grid-column: 2; font-size: 1.3rem; line-height: 1.65; padding: 0 0.25rem; }
+.fable p { margin: 0 0 0.6rem; }
+.fable p.moral { font-style: italic; }
+.notes { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; }
+.notes h2 { font-family: 'Bellefair', Georgia, serif; color: var(--text); }
+nav.chs { margin: 1.5rem 0 2rem; }
+nav.chs a { display: inline-block; margin: 0.4rem 0.8rem; font-size: 1.3rem; }
+@media (max-width: 700px) { .fable { grid-template-columns: 2rem 1fr; } }
+.variant { grid-column: 2; border-left: 3px solid #b08d57; padding-left: 0.9rem; margin-top: 0.4rem; }
+.variant .vlabel { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #8a6a35; margin: 0 0 0.4rem; }
+.variant .greek { font-size: 0.9rem; margin-bottom: 0.5rem; }
+.variant .eng { font-size: 1.15rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Philogelos — The Laughter-Lover</h1>
+  <p class="subtitle">Literal translation from the Greek · Parallel edition</p>
+</header>
+<nav><a href="index.html">← Classical translations</a></nav>
+<p class='note'>Jokes are published in books of fifty, as they are completed (265 numbers in the Thierfelder numbering, 260 being unused, attributed to Hierocles and Philagrius the grammarian).</p>
+<nav class="chs">
+    <a href="chapters/philogelos_ch01.html">1 (Jokes 1–50)</a>
+    <a href="chapters/philogelos_ch02.html">2 (Jokes 51–100)</a>
+    <a href="chapters/philogelos_ch03.html">3 (Jokes 101–150)</a>
+    <a href="chapters/philogelos_ch04.html">4 (Jokes 151–200)</a>
+    <a href="chapters/philogelos_ch05.html">5 (Jokes 201–250)</a>
+    <a href="chapters/philogelos_ch06.html">6 (Jokes 251–265)</a>
+</nav>
+<p class='note'>Greek text: Philogelos, Thierfelder numbering, as supplied.</p>
+</body>
+</html>
