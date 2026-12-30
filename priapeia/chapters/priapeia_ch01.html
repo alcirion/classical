@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Priapeia, Book 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --greek-bg: #f4f2ee; }
+* { box-sizing: border-box; }
+body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+h1 { font-size: 1.8rem; font-weight: 400; margin: 0 0 0.3rem; }
+h2 { font-size: 1.35rem; font-weight: 400; margin: 0 0 0.3rem; }
+.subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; margin: 0; }
+.note { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; text-align: center; max-width: 760px; margin: 0.6rem auto; }
+nav { text-align: center; margin: 1rem 0 0.2rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+nav a:hover { text-decoration: underline; }
+nav + .note { margin-top: 0.2rem; margin-bottom: 1.6rem; }
+a { color: var(--accent); }
+.fable { display: grid; grid-template-columns: 2.6rem 1fr; column-gap: 0.4rem; row-gap: 0.55rem; margin: 0 0 1.8rem; padding-bottom: 1.6rem; border-bottom: 1px solid var(--border); }
+.fable .num { grid-column: 1; grid-row: 1 / span 3; font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 600; color: var(--muted); font-size: 0.85em; padding-top: 0.5rem; text-align: right; }
+.fable .head { grid-column: 2; }
+.fable .ref { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.75rem; color: var(--muted); margin-left: 0.6rem; }
+.fable .greek { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.55; background: var(--greek-bg); padding: 0.6rem 1rem; border-radius: 6px; }
+.fable .eng { grid-column: 2; font-size: 1.3rem; line-height: 1.65; padding: 0 0.25rem; }
+.fable p { margin: 0 0 0.6rem; }
+.fable p.moral { font-style: italic; }
+.notes { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; }
+.notes h2 { font-family: 'Bellefair', Georgia, serif; color: var(--text); }
+nav.chs { margin: 1.5rem 0 2rem; }
+nav.chs a { display: inline-block; margin: 0.4rem 0.8rem; font-size: 1.3rem; }
+@media (max-width: 700px) { .fable { grid-template-columns: 2rem 1fr; } }
+.variant { grid-column: 2; border-left: 3px solid #b08d57; padding-left: 0.9rem; margin-top: 0.4rem; }
+.variant .vlabel { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #8a6a35; margin: 0 0 0.4rem; }
+.variant .greek { font-size: 0.9rem; margin-bottom: 0.5rem; }
+.variant .eng { font-size: 1.15rem; }
+
+.latin { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.98rem; line-height: 1.6; background: var(--greek-bg); padding: 0.6rem 1rem; border-radius: 6px; }
+.latin .vl { display: grid; grid-template-columns: 2rem 1fr; column-gap: 0.5rem; }
+.latin .ln { color: var(--muted); font-size: 0.78rem; text-align: right; padding-top: 0.15rem; }
+.latin .tx { font-style: italic; }
+.eng .lr { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.7rem; color: var(--muted); margin-right: 0.25rem; }
+details.readings { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.85rem; color: var(--muted); border-left: 3px solid #b08d57; padding-left: 0.9rem; margin-top: 0.3rem; }
+details.readings summary { cursor: pointer; font-weight: 600; letter-spacing: 0.03em; color: #8a6a35; }
+details.readings table { border-collapse: collapse; width: 100%; margin: 0.5rem 0; }
+details.readings td, details.readings th { border-bottom: 1px solid var(--border); padding: 0.25rem 0.4rem; text-align: left; vertical-align: top; }
+details.readings p { margin: 0.4rem 0; }
+details.sigla { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.85rem; color: var(--muted); max-width: 760px; margin: 0.6rem auto 1.4rem; }
+details.sigla summary { cursor: pointer; font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Priapeia — Poems on Priapus, Book 1</h1>
+  <p class="subtitle">Literal translation from the Latin · Parallel edition · Proem and poems 1–40</p>
+</header>
+<nav><a href="../priapeia_index.html">Index</a><a href="priapeia_ch02.html">Next →</a></nav>
+<p class='note'>41 pieces. Literal translation, adjusted in word endings and order for English flow; the enclitic -que is rendered “by” or “through”. Latin text as supplied; variants and apparatus after Vollmer (Teubner, 1923) are in the panel under each poem. These poems are sexually explicit and are translated plainly.</p>
+<details class="sigla"><summary>Sigla and abbreviations (after Vollmer)</summary>
+<p>A = Laur. 33,31; L = Laur. 39,34; V = Voss. lat. 8vo 81 (V¹, V² the first and second hands; V*, V** other corrections); B and H are further manuscripts; ς = later manuscripts; α, φ, ψ, μ = early printed editions; Wrat., Cors. = further sources named in the apparatus; ed. Argent. 1520 = the Strasbourg edition of 1520. Büch. = Bücheler, Bae. = Baehrens, Scal. = Scaliger, Heins. = Heinsius, Gronov. = Gronovius, Holsten, Saumaise, Schoppe, Haupt, Her. = Herzog, Büch. Kl. Schr. = Bücheler, Kleine Schriften. “cohaeret priori in A” = joined to the preceding poem in manuscript A; “om.” = omitted; “corr.” = corrected; “marg.” = margin; “i.” = id est; † marks a corrupt place. The apparatus is Vollmer's (Poetae Latini Minores II.2, Teubner 1923), transcribed from an OCR of the archive.org scan; small-type sigla may be uncertain, and doubtful readings carry “?”.</p>
+<p>“Latin file” means the supplied Priapeia-Latin text; “Vollmer” means the supplied Vollmer text with apparatus.</p></details>
+<main>
+<section class="fable poem" id="p0"><span class="num">·</span><div class="head"><h2>Proem</h2><span class="ref" lang="la">Carminis incompti lusus lect… · Proem · Vollmer I</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Carminis incompti lusus lecture procaces,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">conveniens Latio pone supercilium.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">non soror hoc habitat Phoebi, non Vesta sacello,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nec quae de patrio vertice nata dea est,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">sed ruber hortorum custos, membrosior aequo,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">qui tectum nullis vestibus inguen habet.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">aut igitur tunicam parti praetende tegendae,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">aut quibus hanc oculis adspicis, ista lege.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> You who are about to read the saucy sport of an unpolished poem, put away, as befits Latium, your stern brow. <span class="lr">[3–6]</span> Neither Phoebus&#x27;s sister dwells in this shrine, nor Vesta, nor the goddess who was born from her father&#x27;s head, but the red guardian of gardens, more limbed than is fair, who has his groin covered by no garments. <span class="lr">[7–8]</span> So either hold a tunic before the part that is to be covered, or read these things with the eyes with which you look at that.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">Latio</td><td lang="la">latio AB; Latio Holsten</td><td>capital: “to Latium” (Latin decorum); lower case: an adjective-like form</td></tr><tr><td>3</td><td lang="la">hoc</td><td lang="la">hic ς</td><td>“this (shrine)” | “here”</td></tr><tr><td>7</td><td lang="la">tegendae AB</td><td lang="la">pudendae Scal.</td><td>“to be covered” | “to be ashamed of”</td></tr></table><p>Spelling only (not translated): adspicis/aspicis.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">DIVERSORVM AVCTORVM PRIAPEIA INCIPIT A, PVBLII VIRGILII MANTVANI POETAE PRIAPEIA INCIPIT H, sine titulo L, P- V- MA (media erasa) PRIAPEA INCIPIT V, EXCERPTA EX PRIAPEIA Wrat.</p><p lang="la">l. 2: latio AB, Latio Holsten</p><p lang="la">l. 3: hoc AB, hic ς</p><p lang="la">l. 4: Nec AB, Non V</p><p lang="la">l. 7: tegendae AB, pudendae Scal.</p><p lang="la">l. 8: hanc HV, hec AL</p></details></section>
+<section class="fable poem" id="p1"><span class="num">1</span><div class="head"><h2>Dedication of the Poems</h2><span class="ref" lang="la">Ludens haec ego teste te, Pr… · Vollmer II</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Ludens haec ego teste te, Priape,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">horto carmina digna, non libello,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">scripsi non nimium laboriose.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nec Musas tamen, ut solent poetae,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">ad non virgineum locum vocavi.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nam sensus mihi corque defuisset</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">castas, Pierium chorum, sorores</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">auso ducere mentulam ad Priapi.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ergo quicquid id est, quod otiosus</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">templi parietibus tui notavi,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">in partem accipias bonam, rogamus.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–3]</span> Playing, with you as witness, Priapus, I wrote these poems, fit for a garden, not for a book, not at all laboriously. <span class="lr">[4–5]</span> Nor yet did I call the Muses, as poets are accustomed to do, to a place that is not virginal. <span class="lr">[6–8]</span> For judgment would have failed me, through my heart as well, had I dared to lead the chaste sisters, the Pierian chorus, to the penis of Priapus. <span class="lr">[9–11]</span> So whatever this is, which in my leisure I have marked on the walls of your temple, I ask you to take it in good part.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>5</td><td lang="la">virgineum ALV¹</td><td lang="la">ingenuum V²; inguen H</td><td>“virginal (place)” | “free-born (place)” | “groin”</td></tr><tr><td>7</td><td lang="la">Pierium AL</td><td lang="la">pieridum V; pyeridum H</td><td>“the Pierian chorus” | “chorus of the Pierides”</td></tr><tr><td>10</td><td lang="la">tui</td><td lang="la">tuis L</td><td>“your temple&#x27;s walls” | “your walls”</td></tr></table><p>Spelling only (not translated): quicquid/quidquid.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: priape B, -po A</p><p lang="la">l. 5: virgineum ALV¹, ingenuum V², inguen H locum (V¹ erasa) B, corum A, chorum V² ex v.7</p><p lang="la">l. 7: pierium (py- A) AL, pieridum V, pyeridum H</p><p lang="la">l. 10: tuis L</p></details></section>
+<section class="fable poem" id="p2"><span class="num">2</span><div class="head"><h2>Plain Speech</h2><span class="ref" lang="la">Obscure poteram tibi dicere:… · Vollmer III</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Obscure poteram tibi dicere: &#x27;da mihi, quod tu</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">des licet assidue, nil tamen inde perit.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">da mihi, quod cupies frustra dare forsitan olim,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cum tenet obsessas invida barba genas,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">quodque Iovi dederat, qui raptus ab alite sacra</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">miscet amatori pocula grata suo,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quod virgo prima cupido dat nocte marito,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">dum timet alterius vulnus inepta loci.&#x27;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">simplicius multo est &#x27;da pedicare&#x27; Latine</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">dicere: quid faciam? crassa Minerva mea est.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> I could have said to you obscurely: ‘Give me what you may give constantly, yet nothing is lost from it. <span class="lr">[3–4]</span> Give me what you will perhaps wish in vain to give one day, when a grudging beard holds your besieged cheeks, <span class="lr">[5–6]</span> and by that which he gave to Jupiter who, snatched by the sacred bird, mixes pleasing cups for his lover, <span class="lr">[7–8]</span> what a virgin gives her eager husband on the first night, while, foolish, she fears the wound of another place.’ <span class="lr">[9–10]</span> It is much plainer to say in Latin ‘Give me to bugger.’ What shall I do? My Minerva is thick.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>4</td><td lang="la">Cum A, Quom V, Dum HL</td><td lang="la">tenet ABς; teget ς</td><td>“when / while” ; “holds” | “will cover”</td></tr><tr><td>6</td><td lang="la">grata HL</td><td lang="la">sacra AV (ex v. 5)</td><td>“pleasing cups” | “sacred cups”</td></tr><tr><td>8</td><td lang="la">alterius Hς</td><td lang="la">illius ALV</td><td>“of another place” | “of that place”</td></tr><tr><td>10</td><td lang="la">Minerua AB</td><td lang="la">puella L</td><td>“my Minerva is thick” | “my girl is thick”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: parit V</p><p lang="la">l. 3: quod AB, que Hς</p><p lang="la">l. 4: Cum A, Quom V, Dum HL tenet ABς, teget ς</p><p lang="la">l. 6: grata HL, sacra AV ex v.5</p><p lang="la">l. 8: alterius Hς, illius ALV</p><p lang="la">l. 9: latine ς, -no AB</p><p lang="la">l. 10: minerua AB, puella (sed minerua ipsa L¹ in marg. correxit) L</p></details></section>
+<section class="fable poem" id="p3"><span class="num">3</span><div class="head"><h2>Lalage&#x27;s Gift</h2><span class="ref" lang="la">Obscenas rigido deo tabellas… · Vollmer IIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Obscenas rigido deo tabellas</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">dicans ex Elephantidos libellis</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">dat donum Lalage rogatque, temptes,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">si pictas opus edat ad figuras.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> Lalage, dedicating to the stiff god obscene tablets from the books of Elephantis, gives them as a gift, by asking that you try whether the act can come forth to match the painted postures.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">Dicans LV Cors.</td><td lang="la">Dicens A; Ducens Hς</td><td>“dedicating” | “saying” | “leading”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: Dicans LVCors., Dicens A, Ducens Hς elephantidos B, elifanticos A</p><p lang="la">l. 4: pictas A</p></details></section>
+<section class="fable poem" id="p4"><span class="num">4</span><div class="head"><h2>Priapus&#x27;s Law</h2><span class="ref" lang="la">Quam puero legem fertur dixi… · Vollmer V</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Quam puero legem fertur dixisse Priapus,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">versibus hic infra scripta duobus erit:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">&#x27;quod meus hortus habet, sumas impune licebit,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">si dederis nobis, quod tuus hortus habet&#x27;.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> The law which Priapus is said to have laid down for a boy will be written here below in two verses: <span class="lr">[3–4]</span> ‘What my garden has, you may take with impunity, if you give to us what your garden has.’</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">hic (Latin file)</td><td lang="la">his LV (Vollmer); hic H; hec A</td><td>“here below” | “in these (two verses)”</td></tr><tr><td>4</td><td lang="la">—</td><td lang="la">Si mihi tu dederis H</td><td>“if you give to me”</td></tr></table><p>Spelling only (not translated): impune/inpune.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: his LV, hic H, hec A</p><p lang="la">l. 4: Si mihi tu dederis H</p></details></section>
+<section class="fable poem" id="p5"><span class="num">5</span><div class="head"><h2>The Wooden God&#x27;s Threat</h2><span class="ref" lang="la">Quod sum ligneus, ut vides, … · Vollmer VI</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Quod sum ligneus, ut vides, Priapus</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">et falx lignea ligneusque penis,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">prendam te tamen et tenebo prensum</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">totamque hanc sine fraude, quantacumque est,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">tormento citharaque tensiorem</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ad costam tibi septimam recondam.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–3]</span> Because I am wooden, as you see, Priapus, with a wooden sickle and, by a wooden penis, I shall nevertheless seize you and hold you seized, <span class="lr">[4–6]</span> and by all of this, without trick, however great it is, tauter than a catapult, by a lyre-string, I shall bury it at your seventh rib.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Quod AB</td><td lang="la">Qui L¹ (margin); sim V</td><td>“because” | “who” | “that I be”</td></tr><tr><td>3</td><td lang="la">tenebo HLV²</td><td lang="la">tenendo AV¹</td><td>“I shall hold” | “by holding”</td></tr><tr><td>3</td><td lang="la">prensum L</td><td lang="la">pressam AV¹; prensam HV²</td><td>“seized” | “pressed”</td></tr><tr><td>5</td><td lang="la">tensiorem (Latin file)</td><td lang="la">tentiorem Hς</td><td>“tauter” | “more stiff”</td></tr></table><p>Spelling only (not translated): quantacumque/quantacunque.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: Quod AB, Qui L¹ in marg. sim V</p><p lang="la">l. 3: tenebo HLV², tenendo AV¹ prensum L, pressam AV¹, prensam HV²</p><p lang="la">l. 5: tentiorem Hς</p><p lang="la">l. 6: septa A</p></details></section>
+<section class="fable poem" id="p6"><span class="num">6</span><div class="head"><h2>The Lisp</h2><span class="ref" lang="la">Cum loquor, una mihi peccatu… · Vollmer VII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Cum loquor, una mihi peccatur littera; nam te</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">pe-dico semper blaesaque lingua mihi est.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> When I speak, one letter goes wrong for me; for always “te” comes out as “pe-dico” (“I bugger”), through the lisping tongue that is mine.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">nam te / pe-dico (Latin file)</td><td lang="la">nam T / P dico (Vollmer); Pedico HV; Pdico L; Podico A</td><td>Vollmer: “for T I always say P”; the Latin file prints “te pe-dico”. The sense is the same: the lisp turns te dico into pedico</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: loquor B, -ar A te A, T HL, et V</p><p lang="la">l. 2: Pedico HV, Pdico L, Podico A mihi AB, mea Wrat. ς</p></details></section>
+<section class="fable poem" id="p7"><span class="num">7</span><div class="head"><h2>To the Chaste Matrons</h2><span class="ref" lang="la">Matronae procul hinc abite c… · Vollmer VIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Matronae procul hinc abite castae:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">turpe est vos legere impudica verba.-</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">non assis faciunt euntque recta:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nimirum sapiunt videntque magnam</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">matronae quoque mentulam libenter.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Chaste matrons, go far from here: it is shameful for you to read shameless words. <span class="lr">[3–5]</span> They do not care a penny, and by going they go straight on; no doubt they have sense, and by seeing, matrons too gladly see a great penis.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><p>Spelling only (not translated): impudica/inpudica.</p></details></section>
+<section class="fable poem" id="p8"><span class="num">8</span><div class="head"><h2>Why the God Is Bare</h2><span class="ref" lang="la">Cur obscena mihi pars sit si… · Vollmer VIIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Cur obscena mihi pars sit sine veste, requiris?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quaere, tegat nullus cur sua tela deus.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">fulmen habet mundi dominus, tenet illud aperte;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nec datur aequoreo fuscina tecta deo.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">nec Mavors illum, per quem valet, occulit ensem,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nec latet in tepido Palladis hasta sinu.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">num pudet auratas Phoebum portare sagittas?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">clamne solet pharetram ferre Diana suam?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">num tegit Alcides nodosae robora clavae?</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">sub tunica virgam num deus ales habet?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quis Bacchum gracili vestem praetendere thyrso,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quis te celata cum face vidit, Amor?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nec mihi sit crimen, quod mentula semper aperta est:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hoc mihi si telum desit, inermis ero.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> You ask why my obscene part is without clothing? Rather ask why no god covers his weapons. <span class="lr">[3–4]</span> The lord of the world has his thunderbolt, he holds it openly; nor is the trident given hidden to the god of the sea. <span class="lr">[5–6]</span> Nor does Mars hide that sword through which he is strong, nor does Pallas&#x27;s spear lie hidden in a warm fold. <span class="lr">[7–8]</span> Is Phoebus ashamed to carry golden arrows? Is Diana accustomed to carry her quiver in secret? <span class="lr">[9–10]</span> Does Alcides cover the strength of his knotty club? Does the winged god keep his rod under a tunic? <span class="lr">[11–12]</span> Who has seen Bacchus hold a garment before his slender thyrsus, who has seen you, Love, with your torch concealed? <span class="lr">[13–14]</span> And let it not be a charge against me that my penis is always bare: if this weapon were lacking to me, I should be unarmed.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">requiris</td><td lang="la">requirens (Vollmer); reqres A</td><td>“do you ask” | “asking”</td></tr><tr><td>2</td><td lang="la">tela A, L margin, ς</td><td lang="la">signa B</td><td>“weapons” | “emblems”</td></tr><tr><td>3</td><td lang="la">habet</td><td lang="la">habens (Vollmer); habet B; tonet L</td><td>“has” | “having”; L: “thunders”</td></tr><tr><td>7</td><td lang="la">Num LV</td><td lang="la">Non H; Nec A; hamatas Hς</td><td>“Is … ashamed?” | “is not ashamed”; hamatas “barbed” for auratas “golden”</td></tr><tr><td>9</td><td lang="la">tegit B</td><td lang="la">tenet A</td><td>“covers” | “holds”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: reqres (i. requirens an -es) A, requiris B: v. Sitz.-Ber. 1918 IV 23</p><p lang="la">l. 2: Quere sic A, Quero B tela A et L margo et ς, signa B</p><p lang="la">l. 3: hns (i. habens) A, habet B tonet L</p><p lang="la">l. 7: Num LV, Non H, Nec A hamatas Hς</p><p lang="la">l. 8: Clam nec A</p><p lang="la">l. 9: tegit B, tenet A</p><p lang="la">l. 10: tunicam LV</p></details></section>
+<section class="fable poem" id="p9"><span class="num">9</span><div class="head"><h2>The Laughing Girl</h2><span class="ref" lang="la">Insulsissima quid puella rid… · Vollmer X</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Insulsissima quid puella rides?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">non me Praxiteles Scopasve fecit,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nec sum Phidiaca manu politus;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sed lignum rude vilicus dolavit,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">et dixit mihi: &#x27;tu Priapus esto&#x27;.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">spectas me tamen et subinde rides?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nimirum tibi salsa res videtur</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">adstans inguinibus columna nostris.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1]</span> Why do you laugh, most tasteless girl? <span class="lr">[2–3]</span> Praxiteles or Scopas did not make me, nor am I polished by the hand of Phidias; <span class="lr">[4–5]</span> but the steward hewed a rough log and said to me: ‘You be Priapus.’ <span class="lr">[6]</span> Yet you look at me and ever and again laugh? <span class="lr">[7–8]</span> No doubt a salty thing seems to you the column standing at my loins.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">Scopasue ς</td><td lang="la">copasue ABς</td><td>Scopas | Copas</td></tr><tr><td>3</td><td lang="la">nec (Latin file)</td><td lang="la">non AB (Vollmer); nec H</td><td>“nor” | “not”</td></tr><tr><td>7</td><td lang="la">salsa ς</td><td lang="la">falsa AB</td><td>“salty, witty” | “false”</td></tr><tr><td>8</td><td lang="la">columna AB</td><td lang="la">puella L</td><td>“column” | “girl”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: praxitelex A scopasue ς, copasue ABς</p><p lang="la">l. 3: Non AB, Nec H phidiaca B, subdiata A</p><p lang="la">l. 7: salsa ς, falsa AB</p><p lang="la">l. 8: colum(p)na AB, puella L</p></details></section>
+<section class="fable poem" id="p10"><span class="num">10</span><div class="head"><h2>The Warning</h2><span class="ref" lang="la">Ne prendare, cave, prenso ne… · Vollmer XI</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Ne prendare, cave, prenso nec fuste nocebo,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">saeva nec incurva vulnera falce dabo:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">traiectus conto sic extendere pedali,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ut culum rugam non habuisse putes.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Take care lest you be seized: I shall do no harm with a seized club, nor give savage wounds with a curved sickle; <span class="lr">[3–4]</span> pierced through by a foot-long pole you will be so stretched that you would think your arse had never had a wrinkle.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Ne B</td><td lang="la">Nec H; Me A; prendare Bücheler (prensare AB); prenso V (prensus AB; prensos V²)</td><td>“lest” | “nor” ; “be seized” | “(that you) seize” ; “with a seized club” | “seized (nominative)”</td></tr><tr><td>4</td><td lang="la">rugam AB</td><td lang="la">rugas V</td><td>“a wrinkle” | “wrinkles”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: Ne (Nec H) B, Me A prendare Bücheler, prensare AB prenso V, prensus AB, prensos V² mouebo L</p><p lang="la">l. 4: rugam AB, -as V</p></details></section>
+<section class="fable poem" id="p11"><span class="num">11</span><div class="head"><h2>The Old Woman&#x27;s Prayer</h2><span class="ref" lang="la">Quaedam haud iunior Hectoris… · Vollmer XII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Quaedam haud iunior Hectoris parente,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Cumaeae soror, ut puto, Sibyllae,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">aequalis tibi, quam domum revertens</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Theseus repperit in rogo iacentem,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">infirmo solet huc gradu venire</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">rugosasque manus ad astra tollens,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ne desit sibi, mentulam rogare.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hesterna quoque luce dum precatur,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">dentem de tribus exscreavit unum.</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">&#x27;tolle&#x27; inquam &#x27;procul ac iube latere</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">scissa sub tunica stolaque rufa,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ut semper solet, et timere lucem,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">qui tanto patet indecens hiatu,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">barbato macer eminente naso,</span></div>
+<div class="vl"><span class="ln">15</span><span class="tx">ut credas Epicuron oscitari&#x27;.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–7]</span> A certain woman, no younger than Hector&#x27;s father, sister, I think, of the Cumaean Sibyl, your contemporary, whom Theseus, returning home, found lying on a pyre, is accustomed to come here with a feeble step and, by wrinkled hands raised to the stars, to ask for a penis, that it not be lacking to her. <span class="lr">[8–9]</span> Yesterday too, while praying, she coughed out one tooth of three. <span class="lr">[10–15]</span> ‘Take it,’ I say, ‘far away, and order it to hide under a torn tunic, and by a red stole, as it always does, and to fear the light, that which gapes indecently with so great a gap, lean, with a bearded, projecting nose, so that you would believe Epicurus is yawning.’</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">haud iunior (Latin file)</td><td lang="la">iunior AB; senior ed. Argent. 1520, ς; segnior ς; annosior vel &lt;haut&gt; iunior Heins.; putrior Büch. (Vollmer: climax and joke destroyed)</td><td>“no younger” | “younger” | “older” | “slacker” | “rottener”</td></tr><tr><td>7</td><td lang="la">desit (Latin file)</td><td lang="la">desim Avancius; desit AB; mentula AB, mentulam L; rogare B, -te A</td><td>“that it not fail her” | “that I not fail her”</td></tr><tr><td>8</td><td lang="la">luce</td><td lang="la">nocte Büch.</td><td>“yesterday by day” | “yesterday by night”</td></tr><tr><td>9</td><td lang="la">exscreavit (Latin file)</td><td lang="la">excreauit L; hec creauit A; hic screauit HVς</td><td>“coughed out” | other forms</td></tr><tr><td>11</td><td lang="la">rufa (Latin file)</td><td lang="la">russa A; ruffa B</td><td>“red” (spelling)</td></tr><tr><td>15</td><td lang="la">Epicuron ς</td><td lang="la">epicurii A; epicureos Bς</td><td>“Epicurus” | “Epicureans”</td></tr></table><p>Spelling only (not translated): exscreavit/excreavit.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: iunior AB, senior ed. Argent. 1520, senior ς, segnior ς, annosior vel &lt;haut&gt; iunior Heins., putrior Büch. climaca et iocum destruentes</p><p lang="la">l. 6: Rogosasque A</p><p lang="la">l. 7: desim Avancius (cf. 57,6), desit AB sibi B, tibi A mentula AB, -lam L rogare B, -te A</p><p lang="la">l. 8: luce AB, nocte Büch., cf. v.6 et 32,11 procatur A, rogatur precatur L</p><p lang="la">l. 9: excreauit L, hec creauit A, hic screauit HVς</p><p lang="la">l. 10: et A, ac B</p><p lang="la">l. 11: russa A, ruffa B</p><p lang="la">l. 13: qui i. cunnus, cf. Mart. 3,72,5s; structura est: iube dentem latere et timere lucem, ut semper solet cunnus qui: cf. Sitz.-Ber. 1918 IV 6</p><p lang="la">l. 15: Epicuron ς, epicurii (i. -rii) A, epicureos (-reo L¹) Bς</p></details></section>
+<section class="fable poem" id="p12"><span class="num">12</span><div class="head"><h2>The Three Punishments</h2><span class="ref" lang="la">Percidere puer, moneo: futue… · Vollmer XIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Percidere puer, moneo: futuere puella:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">barbatum furem tertia poena manet.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> A boy is to be buggered, I warn; a girl is to be fucked; a third punishment awaits the bearded thief.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Percidere Saumaise</td><td lang="la">Precidere AB</td><td>“to bugger” | “to cut off”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: Percidere Saumaise, Precidere AB, cf. 15,6</p></details></section>
+<section class="fable poem" id="p13"><span class="num">13</span><div class="head"><h2>Welcome to the Shrine</h2><span class="ref" lang="la">Huc huc, quisquis es, in dei… · Vollmer XIIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Huc huc, quisquis es, in dei salacis</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">deverti grave ne puta sacellum.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">et si nocte fuit puella tecum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hac re quod metuas adire, non est.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">istuc caelitibus datur severis:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nos vappae sumus et pusilla culti</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ruris numina, nos pudore pulso</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">stamus sub Iove coleis apertis.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ergo quilibet huc licebit intret</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">nigra fornicis oblitus favilla.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Here, here, whoever you are, do not think it grave to turn aside into the shrine of the lecherous god. <span class="lr">[3–4]</span> And if a girl has been with you in the night, there is no reason on that account to fear to approach. <span class="lr">[5–8]</span> That is granted to the stern heavenly ones: we are good-for-nothings and small godlings of a tilled countryside; we, shame driven off, stand under Jove with open testicles. <span class="lr">[9–10]</span> So whoever likes may enter here, smeared with the black ash of the brothel-arch.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">Deuerti lapis</td><td lang="la">Diuerti AB</td><td>“turn aside” (spelling)</td></tr><tr><td>4</td><td lang="la">non est AB</td><td lang="la">noli lapis</td><td>“there is no (reason)” | “do not”</td></tr><tr><td>7</td><td lang="la">—</td><td lang="la">om. L</td><td>the verse is missing in L</td></tr><tr><td>9</td><td lang="la">quilibet lapis, AHV²</td><td lang="la">quib; V¹; cuilibet L</td><td>“whoever” | “for whoever”</td></tr><tr><td>10</td><td lang="la">nigra (Latin file)</td><td lang="la">nigri A (Vollmer); nigra lapis, B</td><td>“black ash” | “ash of the black (arch)”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: Deuerti lapis, Diuerti AB</p><p lang="la">l. 4: non est AB, noli lapis</p><p lang="la">l. 5: istuc H</p><p lang="la">l. 7: om. L</p><p lang="la">l. 9: quilibet lapis et AHV², quib; V¹, cuilibet L</p><p lang="la">l. 10: Nigri sic A, Nigra lapis et B; cf. Mart. 12,61,8 nigri fornicis ebrium poetam fabilla lapis</p></details></section>
+<section class="fable poem" id="p14"><span class="num">14</span><div class="head"><h2>The Field Entrusted to Me</h2><span class="ref" lang="la">Commisso mihi non satis mode… · Vollmer XV</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Commisso mihi non satis modestas</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quicumque attulerit manus agello,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">is me sentiet esse non spadonem.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">dicat forsitan haec sibi ipse: &#x27;nemo</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">hic inter frutices loco remoto</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">percisum sciet esse me&#x27;, sed errat:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">magnis testibus ista res agetur.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–3]</span> Whoever brings hands not modest enough to the little field entrusted to me will feel that I am no eunuch. <span class="lr">[4–6]</span> Perhaps he may say to himself: ‘No one here among the bushes, in this remote place, will know that I have been buggered,’ but he is mistaken: <span class="lr">[7]</span> that matter will be conducted with big witnesses.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>4</td><td lang="la">haec sibi ipse: ‘nemo (Latin file)</td><td lang="la">hoc: ‘tibine quisquam (Vollmer: tibi ne quisquam A; sibi ipse nemo B)</td><td>Vollmer&#x27;s text is a question: “‘Will anyone here, among the bushes, in this remote place, know that I have been buggered?’” The Latin file&#x27;s text is a statement: “‘No one will know’”</td></tr><tr><td>6</td><td lang="la">percisum</td><td lang="la">Precisum AB; sciet (Latin file) | sciat AL</td><td>“buggered” | “cut off”; “will know” | “may know”</td></tr></table><p>Spelling only (not translated): quicumque/quicunque.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 3: sentiet B, -at A 4.5 ordinant AH, 5.4 LV</p><p lang="la">l. 4: hoc AHL, hec V tibi ne quisquam A, sibi (tibi H) ipse (ee L) nemo B edd. v. Sitz.-Ber. 1918 IV 23 ς</p><p lang="la">l. 5: Hic ?, Huc AB inter AL, intret H?, intra V</p><p lang="la">l. 6: Percisum ς, Prec- AB, cf. 13,1 sciat AL, sciet HVς me AB, at te margo A</p><p lang="la">l. 7: testibus i.e. testiculis, cf. Plaut. Curc. 31 mil. 1420 Mart. 2,72,8</p></details></section>
+<section class="fable poem" id="p15"><span class="num">15</span><div class="head"><h2>The Apples</h2><span class="ref" lang="la">Qualibus Hippomenes rapuit S… · Vollmer XVI</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Qualibus Hippomenes rapuit Schoeneida pomis,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">qualibus Hesperidum nobilis hortus erat,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">qualia credibile est spatiantem rure paterno</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Nausicaam pleno saepe tulisse sinu,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">quale fuit malum quod littera pinxit Aconti,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">qua lecta cupido pacta puella viro est:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">taliacumque pius dominus florentis agelli</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">imposuit mensae, nude Priape, tuae.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Such as the apples with which Hippomenes seized Schoeneus&#x27;s daughter, such as those of which the Hesperides&#x27; famous garden was full, <span class="lr">[3–4]</span> such as it is believable that Nausicaa, walking in her father&#x27;s fields, often carried in her full lap, <span class="lr">[5–6]</span> such as was the apple which Acontius&#x27;s letter inscribed, by the reading of which the girl was pledged to her eager husband: <span class="lr">[7–8]</span> apples of whatever such kind the devout master of the flowering little field has set on your table, naked Priapus.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Schoeneida ς</td><td lang="la">schenelda φ; ceneida AB</td><td>spelling of the name</td></tr><tr><td>6</td><td lang="la">lecta est … viro</td><td lang="la">cupido lecta pacta puella uiro est A</td><td>word order only</td></tr><tr><td>7</td><td lang="la">taliacumque (Latin file); pius</td><td lang="la">Qualiacunq; A (ὁποῖα ποτοῦν, Büch.); Talia cunque B; puer B, om. L</td><td>“devout” | “(the) boy” | omitted</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: schenelda sic φ, Schoeneida ς, ceneida (-yda A) AB</p><p lang="la">l. 2: Hesperidum ed. Brix. 1485, et φ, (h)yp(p)omenes AB cnf</p><p lang="la">l. 4: Na(u)sicam AB</p><p lang="la">l. 6: lecta est (est om. H) cupido pacta puella uiro (est add. H) B, cupido lecta pacta puella uiro est A</p><p lang="la">l. 7: Qualiacunq; A (i.e. ὁποῖα ποτοῦν Büch.), Talia cunque (quinque Wrat. Cors.) B pius A, puer B, om. L</p></details></section>
+<section class="fable poem" id="p16"><span class="num">16</span><div class="head"><h2>The Night-Watchman</h2><span class="ref" lang="la">Quid mecum tibi, circitor mo… · Vollmer XVII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Quid mecum tibi, circitor moleste?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ad me quid prohibes venire furem?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">accedat, sine: laxior redibit.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–3]</span> What do you want with me, troublesome night-watchman? Why do you keep the thief from coming to me? Let him come near, let him: he will go back looser.</p>
+</div></section>
+<section class="fable poem" id="p17"><span class="num">17</span><div class="head"><h2>The Convenience</h2><span class="ref" lang="la">Commoditas haec est in nostr… · Vollmer XVIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Commoditas haec est in nostro maxima pene,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">laxa quod esse mihi femina nulla potest.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> This is the greatest convenience in my penis: that no woman can be too loose for me.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">Laxa AB</td><td lang="la">Lassa L</td><td>“loose” | “weary”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: Laxa AB, Lassa L quod B, q; A</p></details></section>
+<section class="fable poem" id="p18"><span class="num">18</span><div class="head"><h2>Telethusa</h2><span class="ref" lang="la">Hic quando Telethusa circula… · Vollmer XVIIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Hic quando Telethusa circulatrix,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quae clunem tunica tegente nulla</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">exstans altius altiusque movit,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">crisabit tibi fluctuante lumbo:</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">haec sic non modo te, Priape, possit,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">privignum quoque sed movere Phaedrae.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–6]</span> When will Telethusa the street-dancer, who, no tunic covering her rump, standing out higher, by still higher has moved it, wriggle for you with swaying loins? Such a woman could move not only you, Priapus, but even Phaedra&#x27;s stepson.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Hic AB</td><td lang="la">Si Bae.</td><td>“here, when …?” | “if …”</td></tr><tr><td>3</td><td lang="la">exstans (Latin file)</td><td lang="la">Exos Vφ; Extis AB; altius V (post corr.); saltius V¹; satius HL; scitius A; aptius ς</td><td>Vollmer: exos “boneless” (ex- + os “bone”), i.e. supple; the Latin file: “standing out”</td></tr><tr><td>3</td><td lang="la">movit (Latin file)</td><td lang="la">motat A; mouet B; mouit Wrat.</td><td>“moved” | “moves”</td></tr><tr><td>4</td><td lang="la">crisabit A</td><td lang="la">Crissabit B; -uit φ</td><td>“will wriggle” | “wriggled”</td></tr><tr><td>5</td><td lang="la">possit (Latin file)</td><td lang="la">posset AB; Haec sic Bae.; Hec si AL; Sic HV; Sic ut Wrat.</td><td>“could” | “can”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: Hic AB, Si Bae.</p><p lang="la">l. 3: Exos Vφ, Extis AB; v. Sitz.-Ber. 1918 IV 25 altius V post corr., Wrat. Vat. 3269, saltius V1, satius HL, scitius sic A, aptius ς altiusque ς, altiusue AB motat sic A, mouet B, mouit Wrat.</p><p lang="la">l. 4: Crisabit A, Crissabit B, -uit φ</p><p lang="la">l. 5: Haec sic Bae., Hec si AL, Sic (nil amplius) HV, Sic ut Wrat. posset AB, possit LMul.</p></details></section>
+<section class="fable poem" id="p19"><span class="num">19</span><div class="head"><h2>The Gods&#x27; Weapons</h2><span class="ref" lang="la">Fulmina sub Iove sunt, Neptu… · Vollmer XX</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Fulmina sub Iove sunt, Neptuni fuscina telum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ense potens Mars est, hasta, Minerva, tua est,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sutilibus Liber committit proelia thyrsis,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">fertur Apollinea missa sagitta manu,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">Herculis armata est invicta dextera clava:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">at me terribilem mentula tenta facit.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Thunderbolts are under Jove, Neptune&#x27;s weapon is the trident, Mars is mighty with the sword, the spear, Minerva, is yours, <span class="lr">[3–4]</span> Liber joins battle with stitched thyrsi, an arrow is carried, shot from Apollo&#x27;s hand, <span class="lr">[5–6]</span> the right hand of invincible Hercules is armed with a club: but a stretched penis makes me terrible.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>5</td><td lang="la">invicta (Latin file)</td><td lang="la">inuicti AL (Vollmer); inuicta HV</td><td>“invincible right hand” | “of invincible (Hercules)”</td></tr><tr><td>6</td><td lang="la">tenta</td><td lang="la">tanta ς</td><td>“stretched” | “so great”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 3: Sutilibus A, Subti- B, Suti- V post ras. thyrsis A, tyrsis V, tirsis HL</p><p lang="la">l. 5: inuicti AL, inuicta HV</p><p lang="la">l. 6: tanta ς [OCR: tanfa]</p></details></section>
+<section class="fable poem" id="p20"><span class="num">20</span><div class="head"><h2>The Thief&#x27;s Plea</h2><span class="ref" lang="la">Copia me perdit: tu suffraga… · Vollmer XXI</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Copia me perdit: tu suffragare rogatus</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">indicio nec me prode, Priape, tuo,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quaeque tibi posui tamquam vernacula poma,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">de sacra nulli dixeris esse via.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Plenty destroys me; you, when asked, help, and do not betray me, Priapus, by informing. <span class="lr">[3–4]</span> And, by the apples which I set for you as though home-grown, say to no one that they are from the Sacred Way.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Copia me perdit</td><td lang="la">Copia malorum perdit AB</td><td>“plenty destroys me” | “plenty of apples destroys me” (the thief speaks)</td></tr><tr><td>2</td><td lang="la">me</td><td lang="la">nos AHφ</td><td>“me” | “us” (me and the apples)</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: Copia malorum perdit AB i.e. uix effugere possum persecutores; loquitur fur</p><p lang="la">l. 2: nos (no A2) AHφ, me LV; nos i.e. me et mala</p><p lang="la">l. 3: Queq; (scr. QA1, fuerit U) A Hec quecunq; tibi posui u.p. L</p><p lang="la">l. 4: esse furata ex tabernis</p></details></section>
+<section class="fable poem" id="p21"><span class="num">21</span><div class="head"><h2>The Penalty</h2><span class="ref" lang="la">Femina si furtum faciet mihi… · Vollmer XXII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Femina si furtum faciet mihi virve puerve,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">haec cunnum, caput hic praebeat, ille nates.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> If a woman, or a man or a boy, commits theft against me, let her offer her cunt, this one his head, that one his buttocks.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">virve puerve</td><td lang="la">uirq; puerq; AB; uirue puerue LMul.</td><td>“or … or” | “and … and”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: cohaeret priori in A uirue puerue LMul., uirq; puerq; AB</p></details></section>
+<section class="fable poem" id="p22"><span class="num">22</span><div class="head"><h2>The Curse</h2><span class="ref" lang="la">Quicumque hic violam rosamve… · Vollmer XXIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Quicumque hic violam rosamve carpet</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">furtivumve holus aut inempta poma,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">defectus pueroque feminaque</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hac tentigine, quam videtis in me,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">rumpatur, precor, usque mentulaque</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nequiquam sibi pulset umbilicum.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–3]</span> Whoever here plucks violet or rose, or stolen vegetable, or unbought apples, worn out by boy and by woman with this erection which you see in me, <span class="lr">[4–6]</span> may he burst, I pray, continually, and by his penis vainly strike his own navel.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">rosamve</td><td lang="la">rosamq; A; rosamue B</td><td>“rose or” | “rose, and by”</td></tr><tr><td>3</td><td lang="la">pueroque</td><td lang="la">puerq; V; puerue L; feminaue L</td><td>“by boy and by woman” | “by boy or by woman”</td></tr><tr><td>4</td><td lang="la">quam H</td><td lang="la">qua AV; quem L</td><td>“which” | “by which” | “whom”</td></tr></table><p>Spelling only (not translated): Quicumque/Quicunque.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: rosamue B, rosamq; A</p><p lang="la">l. 3: pueroque AH, puerq; V, puerue L feminaue L</p><p lang="la">l. 4: quam H, qua AV, quem L</p><p lang="la">l. 6: Nequicquam AB</p></details></section>
+<section class="fable poem" id="p23"><span class="num">23</span><div class="head"><h2>The Steward&#x27;s Guardian</h2><span class="ref" lang="la">Hic me custodem fecundi vili… · Vollmer XXIV</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Hic me custodem fecundi vilicus horti</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">mandati curam iussit habere loci.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">fur habeas poenam, licet indignere &#x27;feram&#x27;que</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">&#x27;propter holus&#x27; dicas &#x27;hoc ego?&#x27; &#x27;propter holus&#x27;.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> The steward here made me guardian of the fruitful garden and ordered me to have charge of the entrusted place. <span class="lr">[3–4]</span> Thief, you will have your punishment, even though you are indignant and, through ‘Shall I bear it?’, say ‘For a vegetable, I [suffer] this?’ — ‘For a vegetable.’</p>
+</div></section>
+<section class="fable poem" id="p24"><span class="num">24</span><div class="head"><h2>The Sceptre</h2><span class="ref" lang="la">Hoc sceptrum, quod ab arbore… · Vollmer XXV</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Hoc sceptrum, quod ab arbore est recisum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nulla iam poterit virere fronde,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sceptrum, quod pathicae petunt puellae,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quod quidam cupiunt tenere reges,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">cui dant oscula nobiles cinaedi,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">intra viscera furis ibit usque</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ad pubem capulumque coleorum.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–7]</span> This sceptre, which has been cut from a tree and can now grow green with no leaf, the sceptre which receptive girls seek, which some kings desire to hold, to which noble catamites give kisses, will go within the thief&#x27;s guts right up to the pubes, and by the hilt of the testicles.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">ab arbore</td><td lang="la">ex L; ubi Bae.; ab arbore ut recisum est φ</td><td>“from a tree” | “out of”</td></tr><tr><td>2</td><td lang="la">et iam Vφ</td><td lang="la">etiam A; iam B; uirere Hφ; reuirere AV; reuire L</td><td>“now … grow green” | “grow green again”</td></tr></table><p>Spelling only (not translated): cui/quoi.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: ab AB, ex L, ubi Bae. ab arbore ut recisum est φ edd.</p><p lang="la">l. 2: et iam Vφ, etiam A, iam B uirere Hφ, reuirere AV, reuire L</p><p lang="la">l. 4: reges v. Büch. Kl. Schr. 1337</p></details></section>
+<section class="fable poem" id="p25"><span class="num">25</span><div class="head"><h2>The Exhausted God</h2><span class="ref" lang="la">Porro - nam quis erit modus?… · Vollmer XXVI</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Porro - nam quis erit modus? - Quirites,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">aut praecidite seminale membrum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quod totis mihi noctibus fatigant</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">vicinae sine fine prurientes</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">vernis passeribus salaciores,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">aut rumpar, nec habebitis Priapum.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ipsi cernitis, effututus ut sim</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">confectusque macerque pallidusque,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">qui quondam ruber et valens solebam</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">fures caedere quamlibet valentes.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">defecit latus et periculosam</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cum tussi miser exspuo salivam.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–6]</span> Further—for what limit will there be?—Romans, either cut off the seed-bearing member, which the neighbours, itching without end, more lustful than spring sparrows, wear out for me through whole nights, or I shall burst, and you will not have a Priapus. <span class="lr">[7–12]</span> You yourselves see how I am fucked out, by being finished off, by being lean, by being pale, I who once, red and strong, used to beat thieves, however strong. My flank has failed, and, wretched, with a cough I spit out dangerous spittle.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Porro AB</td><td lang="la">Oro φ; modus AB; at metus A (margin)</td><td>“further” | “I beg”; “limit” | “fear”</td></tr><tr><td>6</td><td lang="la">rumpar B</td><td lang="la">rumpat A</td><td>“I shall burst” | “he (it) will burst”</td></tr><tr><td>7</td><td lang="la">effututus ut sim</td><td lang="la">exfututus ut φ; et fututus ut; ut fututus ut A; futurus ut L; ut futuiturus V; futuiturus H; fututurus ut ς</td><td>all forms of one verb; the Latin file&#x27;s is the standard reading</td></tr><tr><td>9</td><td lang="la">ualens AB</td><td lang="la">rigens Büch.; vigens LMul.; calens Bae.</td><td>“strong” | “stiff” | “vigorous” | “hot”</td></tr></table><p>Spelling only (not translated): exspuo/expuo.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">cohaeret priori in A</p><p lang="la">l. 1: Porro AB, Oro φ modus AB, at metus A in marg.</p><p lang="la">l. 5: salatiores AV, solatiores HL</p><p lang="la">l. 6: rumpar B, rumpat A</p><p lang="la">l. 7: exfututus ut φ, et fututus ut cod. Lindenbrogii, ut fututus ut A, futurus ut L, ut futuiturus V, futuiturus H, fututurus ut ς</p><p lang="la">l. 9: ualens AB, rigens Büch., vigens LMul., calens Bae.</p><p lang="la">l. 11: Defecit A, Deficit B</p></details></section>
+<section class="fable poem" id="p26"><span class="num">26</span><div class="head"><h2>Quintia&#x27;s Offering</h2><span class="ref" lang="la">Deliciae populi, magno notis… · Vollmer XXVII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Deliciae populi, magno notissima circo</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Quintia, vibratas docta movere nates,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cymbala cum crotalis, pruriginis arma, Priapo</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ponit et adducta tympana pulsa manu.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">pro quibus, ut semper placeat spectantibus, orat,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">tentaque ad exemplum sit sua turba dei.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> Quintia, darling of the people, very well known in the great circus, skilled at moving her quivering buttocks, sets up for Priapus cymbals with castanets, the arms of itching, and tambourines struck by a drawn-back hand; <span class="lr">[5–6]</span> in return for which she prays that she may always please those who watch, and that her crowd, by being aroused, may be after the pattern of the god.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>4</td><td lang="la">adducta Wrat. φ</td><td lang="la">abducta ABφ</td><td>“drawn toward” | “drawn away”</td></tr><tr><td>6</td><td lang="la">sit B</td><td lang="la">fit A</td><td>“may be” | “becomes”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 4: adducta Wrat. φ, abducta (obd- V) ABφ</p><p lang="la">l. 6: sit B, fit (c&#x27; sit margo) A</p></details></section>
+<section class="fable poem" id="p27"><span class="num">27</span><div class="head"><h2>The Warning to the Plucker</h2><span class="ref" lang="la">Tu, qui non bene cogitas et … · Vollmer XXVIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Tu, qui non bene cogitas et aegre</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">carpendo tibi temperas ab horto,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">pedicabere fascino pedali.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quod si tam gravis et molesta poena</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">non profecerit, altiora tangam.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–3]</span> You who do not think well and with difficulty restrain yourself from plucking from the garden, will be buggered by a foot-long penis. <span class="lr">[4–5]</span> But if so heavy and troublesome a punishment does not succeed, I shall touch higher things.</p>
+</div></section>
+<section class="fable poem" id="p28"><span class="num">28</span><div class="head"><h2>Plain Words</h2><span class="ref" lang="la">Obscenis, peream, Priape, si… · Vollmer XXVIIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Obscenis, peream, Priape, si non</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">uti me pudet improbisque verbis.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sed cum tu posito deus pudore</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ostendas mihi coleos patentes,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">cum cunno mihi mentula est vocanda.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> May I perish, Priapus, if I am not ashamed to use obscene words, through shameless ones as well. <span class="lr">[3–5]</span> But since you, a god, shame laid aside, show me your open testicles, I must call a penis by that name along with a cunt.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Obscenis AB</td><td lang="la">Obstrictus L</td><td>“obscene” | “bound”</td></tr><tr><td>2</td><td lang="la">improbisque uerbis Wrat. φ</td><td lang="la">iniprobris probrisque AB</td><td>“and shameless words” | “shameless and reproachful”</td></tr><tr><td>4</td><td lang="la">Ostendas AL</td><td lang="la">-dis HV</td><td>“you show (subjunctive)” | “you show (indicative)”</td></tr></table><p>Spelling only (not translated): improbisque/inprobisque.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: Obscenis AB, Obstrictus L</p><p lang="la">l. 2: improbisque uerbis Wrat. φ, iniprobris (-bis B) probrisque (probisq; HL) AB</p><p lang="la">l. 4: Ostendas AL, -dis HV</p></details></section>
+<section class="fable poem" id="p29"><span class="num">29</span><div class="head"><h2>The Way to the Spring</h2><span class="ref" lang="la">&#x27;Falce minax et parte tui ma… · Vollmer XXX (lines 1–2)</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">&#x27;Falce minax et parte tui maiore, Priape,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ad fontem, quaeso, dic mihi qua sit iter.&#x27;</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> ‘Threatening with your sickle and with the greater part of you, Priapus, tell me, I beg, by what way the path leads to the spring.’</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">minax B</td><td lang="la">minans A</td><td>“threatening” (both)</td></tr><tr><td>1</td><td lang="la">parte tui (Latin file)</td><td lang="la">parte tua (Vollmer)</td><td>“with the greater part of you” | “with your greater part”</td></tr><tr><td>3</td><td lang="la">uuam A²B</td><td lang="la">unam A¹φ; uuas φ</td><td>“a grape” | “one” | “grapes”</td></tr><tr><td>4</td><td lang="la">aquam AL</td><td lang="la">aquas HV</td><td>“water” | “waters”; Büch. understands that Priapus&#x27;s foul mouth is meant (cf. Martial 2.50, 3.87)</td></tr></table><p>The Latin file divides Vollmer XXX into two poems, 29 and 30.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: minax B, minans A Cors. et A2, ex A1B</p><p lang="la">l. 3: uuam A2B, unam A1φ, uuas φ</p><p lang="la">l. 4: aquam AL, aquas HV; &#x27;de inquinato ore Priapum cogitare demonstrant Mart. 2,50 et 3,87&#x27; Büch. Kl. Schr. I, 338</p></details></section>
+<section class="fable poem" id="p30"><span class="num">30</span><div class="head"><h2>Go Through the Vines</h2><span class="ref" lang="la">Vade per has vites, quarum s… · Vollmer XXX (lines 3–4)</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln"></span><span class="tx">Vade per has vites, quarum si carpseris uvam,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cur aliter sumas, hospes, habebis aquam.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[3–4]</span> ‘Go through these vines; if you pluck a grape from them, you will have water, guest, [and a reason] why you should take it otherwise.’ (The sense of this couplet is uncertain.)</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><p>The apparatus for this couplet is given under poem 29 (one Vollmer poem, XXX).</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: minax B, minans A Cors. et A2, ex A1B</p><p lang="la">l. 3: uuam A2B, unam A1φ, uuas φ</p><p lang="la">l. 4: aquam AL, aquas HV; &#x27;de inquinato ore Priapum cogitare demonstrant Mart. 2,50 et 3,87&#x27; Büch. Kl. Schr. I, 338</p></details></section>
+<section class="fable poem" id="p31"><span class="num">31</span><div class="head"><h2>The Shameless Hand</h2><span class="ref" lang="la">Donec proterva nil mei manu … · Vollmer XXXI</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Donec proterva nil mei manu carpes,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">licebit ipsa sis pudicior Vesta.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sin, haec mei te ventris arma laxabunt,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">exire ut ipse de tuo queas culo.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> So long as you, shameless one, pluck nothing of mine with your hand, you may even be chaster than Vesta herself. <span class="lr">[3–4]</span> But if these arms of my belly loosen you, so that you yourself can go out from your own arse.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">mei Wrat. φ</td><td lang="la">mea ABφ; tua LH²; mihi ed. Argent. 1520</td><td>“of mine” | “my” | “your” | “to me”</td></tr><tr><td>2</td><td lang="la">pudicior L</td><td lang="la">pudicitior AB; ipse Büch.; ipsa AB</td><td>“chaster” | “more chastity”; “you yourself” (ipsa) | “itself” (ipse)</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: mei Wrat. φ, mea ABφ, tua LH2, mihi ed. Argent. 1520</p><p lang="la">l. 2: pudicior L, pudicitior (-cior H) AB ipse Büch., ipsa AB, quo servato cunno proposuit Schoppe</p></details></section>
+<section class="fable poem" id="p32"><span class="num">32</span><div class="head"><h2>The Wasted Girl</h2><span class="ref" lang="la">Uvis aridior puella passis,… · Vollmer XXXII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Uvis aridior puella passis,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">buxo pallidior novaque cera,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">collatas sibi quae suisque membris</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">formicas facit altiles videri,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">cuius viscera non aperta Tuscus</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">per pellem poterit videre haruspex,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quae suco caret ut putrisque pumex,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nemo viderit hanc ut exspuentem,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quam pro sanguine pulverem scobemque</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">in venis medici putant habere,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ad me nocte solet venire et affert</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">pallorem maciemque larualem.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ductor ferreus insularis aeque et</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">lanternae videor fricare cornu.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> A girl drier than raisins, paler than boxwood and by new wax, who, with ants compared with herself and by her own limbs, makes them seem fat; <span class="lr">[5–6]</span> whose entrails, unopened, a Tuscan haruspex could see through her skin; <span class="lr">[7–8]</span> who lacks juice, as does a pumice, by being rotten; no one would ever see her spit; <span class="lr">[9–10]</span> whom physicians think to have in her veins, instead of blood, dust, and by sawdust—<span class="lr">[11–12]</span> she is accustomed to come to me at night and brings pallor, and by leanness, a ghostly one. <span class="lr">[13–14]</span> An iron leader and equally a tenement-man, I seem to be rubbing a lantern&#x27;s horn.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>3</td><td lang="la">suisque (Latin file)</td><td lang="la">Collataq; sibi que A; Collatasq; sibi qu? L; Conlatasq; sibi V; Collatas sibiq; H</td><td>the clause is differently divided in the manuscripts</td></tr><tr><td>7</td><td lang="la">quae suco caret ut putrisque pumex (Latin file)</td><td lang="la">quae suco caret usque putris †pumex (Vollmer prints a crux at pumex); usque putris pumex B; usque et usque pumex Cors.; ut putrisque pumex φ; usque quaque pumex vel osque putridum fert Büch.; Cui suco caret os putrisque pulmo Her.</td><td>Vollmer: “which lacks juice, always rotten, a †pumex†” (corrupt); the Latin file: “as does a rotten pumice”</td></tr><tr><td>9</td><td lang="la">scobemque Wrat. Cors.</td><td lang="la">scrobemq; AB</td><td>“sawdust” | “ditch”</td></tr><tr><td>13</td><td lang="la">insularis aeque et (Latin file)</td><td lang="la">insulariusve (Vollmer, Bur.: insulariusque); insularis eque AB</td><td>“tenement-like and equally” | “or a tenement-keeper”</td></tr></table><p>Spelling only (not translated): cuius/quoius, haruspex/aruspex, exspuentem/expuentem.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: Busso AH</p><p lang="la">l. 3: Collataq; (q; erasa) sibi que (hoc supra versum additum) A, Collatasq; sibi qu? L, Conlatasq; sibi (om. quae) V, Collatas sibiq; H</p><p lang="la">l. 7: om. A in initio paginae usq; (atq; L) putris (ix- V) pumex (pulmex V) B, usque et usque pumex Cors., ut putrisque pumex φ, usque quaque pumex vel osque putridum fert Büch., Cui suco caret os putrisque pulmo Her. Rhein. Mus. 70,149; sufficitne Quae s. c. est putrisque pumex?</p><p lang="la">l. 8: ut B, A1 erasa, nisi A2</p><p lang="la">l. 9: scobemq; Wrat. Cors., scrobemq; AB</p><p lang="la">l. 12: larualem A</p><p lang="la">l. 13: insulariusque Bur., insularis eque (?que L) AB; de ductor et insularius v. Büch., Kl. Schr. I 339</p><p lang="la">l. 14: lantern(a)e AB</p></details></section>
+<section class="fable poem" id="p33"><span class="num">33</span><div class="head"><h2>The Nymphs Are Gone</h2><span class="ref" lang="la">Naidas antiqui Dryadasque ha… · Vollmer XXXIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Naidas antiqui Dryadasque habuere Priapi,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">et quo tenta dei vena subiret, erat.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nunc adeo nihil est, adeo mea plena libido est,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ut Nymphas omnis interiisse putem.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">turpe quidem factu, sed ne tentigine rumpar,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">falce mihi posita fiet amica manus.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> The Priapuses of old had Naiads, and by Dryads, and there was a place to which the god&#x27;s stretched vein might go. <span class="lr">[3–4]</span> Now there is nothing, so full is my lust that I think all the Nymphs have perished. <span class="lr">[5–6]</span> Shameful indeed to say, but lest I burst with erection, my sickle laid aside, my hand will become my girlfriend.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>5</td><td lang="la">factu (Latin file)</td><td lang="la">dictu L; ne AV; si HLς</td><td>“to do” | “to say”; “lest” | “if”</td></tr><tr><td>6</td><td lang="la">mihi Büch.</td><td lang="la">manu AB</td><td>“(sickle) put aside by me” | “by hand”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: Nayades A, item -des B, -das ς driadasque A, -desque (que om. V) B</p><p lang="la">l. 5: dictu L ne AV, si HLς</p><p lang="la">l. 6: mihi Büch., manu AB</p></details></section>
+<section class="fable poem" id="p34"><span class="num">34</span><div class="head"><h2>The Hired Girl</h2><span class="ref" lang="la">Cum sacrum fieret deo salaci… · Vollmer XXXIV</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Cum sacrum fieret deo salaci,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">conducta est pretio puella parvo</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">communis satis omnibus futura,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quae quot nocte viros peregit una,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">tot verpas tibi dedicat salignas.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–5]</span> When a sacrifice was being made to the lecherous god, a girl was hired for a small price, to be common enough to all; for as many men as she got through in one night, so many willow-wood penises she dedicates to you.</p>
+</div></section>
+<section class="fable poem" id="p35"><span class="num">35</span><div class="head"><h2>The Three Strikes</h2><span class="ref" lang="la">Pedicabere, fur, semel; sed … · Vollmer XXXV</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Pedicabere, fur, semel; sed idem</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">si deprensus eris bis, irrumabo.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quod si tertia furta molieris,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ut poenam patiare et hanc et illam,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">pedicaberis irrumaberisque.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–5]</span> You will be buggered, thief, once; but if you are caught twice, I shall face-fuck you; but if you attempt a third theft, to suffer both this punishment and that, you will be buggered, by being face-fucked also.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">deprensus eris (Latin file)</td><td lang="la">prensus fueris Wrat. (Vollmer); precisus (prehensus L, deprehensus ς) eris AB</td><td>“if you are caught” | “cut off”</td></tr><tr><td>3</td><td lang="la">Quod B</td><td lang="la">Et A**</td><td>“but if” | “and”</td></tr><tr><td>4</td><td lang="la">patiare Aς, HV</td><td lang="la">patiaris L</td><td>“that you may suffer” | “that you suffer”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: prensus fueris Wrat. tpe (cf. CIL IV 7038 si presus pueris), precisus (prehensus L, deprehensus ς) eris AB</p><p lang="la">l. 3: Quod B et A* ut videtur, Et A**</p><p lang="la">l. 4: patiare** Aς, patiare HV, patiaris L</p></details></section>
+<section class="fable poem" id="p36"><span class="num">36</span><div class="head"><h2>The Gods&#x27; Bodies</h2><span class="ref" lang="la">Notas habemus quisque corpor… · Vollmer XXXVI</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Notas habemus quisque corporis formas:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Phoebus comosus, Hercules lacertosus,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">trahit figuram virginis tener Bacchus,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Minerva ravo lumine est, Venus paeto,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">in fronte cornua Arcados vides Fauni,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">habet decentes nuntius deum plantas,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">tutela Lemni dispares movet gressus,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">intonsa semper Aesculapio barba est,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nemo est feroci pectorosior Marte:</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">quod si quis inter hos locus mihi restat,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">deus Priapo mentulatior non est.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1]</span> Each of us has known forms of body: <span class="lr">[2]</span> Phoebus long-haired, Hercules muscular, <span class="lr">[3]</span> tender Bacchus takes the shape of a maiden, <span class="lr">[4]</span> Minerva has grey eyes, Venus a squinting glance, <span class="lr">[5]</span> on the forehead you see the horns of Arcadian Faunus, <span class="lr">[6]</span> the messenger of the gods has handsome feet, <span class="lr">[7]</span> the guardian of Lemnos moves with unequal steps, <span class="lr">[8]</span> Aesculapius&#x27;s beard is always unshorn, <span class="lr">[9]</span> nobody is more broad-chested than fierce Mars: <span class="lr">[10–11]</span> but if any place remains for me among these, no god is more penised than Priapus.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">quisque corporis ς</td><td lang="la">corporis quisque AB; formas AB; formae Thielmann</td><td>word order; “forms” | “(a) form”</td></tr><tr><td>3</td><td lang="la">tener AV</td><td lang="la">sacer L (margin: tener); celer Hς</td><td>“tender” | “sacred” | “swift”</td></tr><tr><td>4</td><td lang="la">ravo (Latin file)</td><td lang="la">flava de Rooy (Vollmer); flauo AB; rauo Haupt; est (added by Vollmer) om. ABς</td><td>Vollmer: Minerva “fair-haired”; the Latin file: “grey-eyed”</td></tr><tr><td>5</td><td lang="la">in fronte cornua Arcados … Fauni (Latin file)</td><td lang="la">fronte †crinitos Arcadas vides Faunos (Vollmer prints a crux at crinitos; AB: Fronte crinitos); Frontem cruentos Scal.; bicornes Büch.; caprinos</td><td>Vollmer: “you see Arcadian Fauns, †hairy† on the forehead” (corrupt); the Latin file: “the horns of Arcadian Faunus on the forehead”</td></tr><tr><td>6</td><td lang="la">nuntius deum B</td><td lang="la">nuntium deus A</td><td>“the messenger of the gods has” | “the god has the messenger&#x27;s”</td></tr><tr><td>10</td><td lang="la">hos (Latin file)</td><td lang="la">haec AB (Vollmer)</td><td>“among these” (masc. | neut.)</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: quisque corporis ς, corporis quisque ABς(?) formas AB, formae Thielmann, forma opinor</p><p lang="la">l. 3: tener AV, sacer (al. tener margo) L, celer Hς</p><p lang="la">l. 4: flava de Rooy, flauo AB, rauo Haupt est *, om. ABς(?)</p><p lang="la">l. 5: Fronte (-em ς) crinitos (-dos V**) AB, Frontem cruentos (bicornes Büch., caprinos LMUll?) Scal. arc(h)ades (orc- A) AB</p><p lang="la">l. 6: nuntius deum (deus V) B, nuntium deus A</p><p lang="la">l. 10: hec AB, hos ς</p></details></section>
+<section class="fable poem" id="p37"><span class="num">37</span><div class="head"><h2>The Painted Votive</h2><span class="ref" lang="la">Cur pictum memori sit in tab… · Vollmer XXXVII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Cur pictum memori sit in tabella</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">membrum, quaeritis, unde procreamur?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cum penis mihi forte laesus esset</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">chirurgamque manum miser timerem,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">dis me legitimis nimisque magnis,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ut Phoebo puta filioque Phoebi,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">curatum dare mentulam verebar.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">huic dixi: &#x27;fer opem, Priape, parti,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cuius tu, pater, ipse pars videris,</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">qua salva sine sectione facta</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ponetur tibi picta, quam levaris,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">compar consimilisque concolorque&#x27;.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">promisit fore mentulamque movit</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">pro nutu deus et rogata fecit.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> You ask why the member from which we are begotten is painted on the votive tablet? <span class="lr">[3–7]</span> When my penis happened to be injured and I, wretched, through the surgeon&#x27;s hand felt fear, I was afraid to give my penis to be cured to the lawful gods—by the too-great ones, as to Phoebus, by Phoebus&#x27;s son. <span class="lr">[8–10]</span> To him I said: ‘Bring help, Priapus, to the part, of which you, father, yourself seem to be a part; <span class="lr">[11–14]</span> when it is safe, without cutting, a picture will be set up for you of the one you relieved, equal, by like, by the same colour.’ The god promised that it would be so, and, by his penis, moved it in place of a nod, and did what was asked.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>4</td><td lang="la">chirurgamque</td><td lang="la">Chirurgique ς; Cirugicamque B</td><td>“and the surgeon&#x27;s hand” | “of the surgeon”</td></tr><tr><td>5</td><td lang="la">Diis me legitimis B</td><td lang="la">Me duci medicis A; Dum divis medicis Bae.</td><td>“by the lawful gods” | “(me) to leading doctors” | “to divine doctors”</td></tr><tr><td>7</td><td lang="la">Curatum HVς; verebar LV**</td><td lang="la">Curandam AL; videbar AHV*ς</td><td>“to be cured” (neuter | feminine); “I feared” | “I seemed”</td></tr><tr><td>9</td><td lang="la">pars Gronov.</td><td lang="la">par AB</td><td>“a part” | “equal”</td></tr><tr><td>12</td><td lang="la">Compar Scal.</td><td lang="la">Parue et AB; Parque ς</td><td>“equal” | “small and”</td></tr></table><p>Spelling only (not translated): cuius/quoius.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 3: mihi forte A, forte mihi B</p><p lang="la">l. 4: Chirurgique ς et sic vel -amque ?, Cirugique A Cirugicamque (Cy- L) B</p><p lang="la">l. 5: Diis me legitimis B, Me duci medicis A, Dum divis medicis Bae.</p><p lang="la">l. 7: Curatum HVς, Curandam AL; cf. Mart. 11,74,1 verebar LV** videbar AHV*ς</p><p lang="la">l. 9: pars Gronov, par AB</p><p lang="la">l. 11: quam AHV, qua L</p><p lang="la">l. 12: Compar Scal., Parue (-ua B) et AB, Parque ς</p></details></section>
+<section class="fable poem" id="p38"><span class="num">38</span><div class="head"><h2>Plainly Said</h2><span class="ref" lang="la">Simpliciter tibi me, quodcum… · Vollmer XXXVIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Simpliciter tibi me, quodcumque est, dicere oportet,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">natura est quoniam semper aperta mihi:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">pedicare volo, tu vis decerpere poma;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quod peto, si dederis, quod petis, accipies.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> I must say to you plainly whatever it is, since my nature is always open to me: <span class="lr">[3–4]</span> I want to bugger, you want to pluck apples; if you give what I seek, you will receive what you seek.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><p>Spelling only (not translated): quodcumque/quodcunque.</p></details></section>
+<section class="fable poem" id="p39"><span class="num">39</span><div class="head"><h2>Beauty and the Penis</h2><span class="ref" lang="la">Forma Mercurius potest place… · Vollmer XXXVIIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Forma Mercurius potest placere,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">forma conspiciendus est Apollo,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">formosus quoque pingitur Lyaeus,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">formosissimus omnium est Cupido.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">me pulchra fateor carere forma,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">verum mentula luculenta nostra est:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hanc mavult sibi quam deos priores,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">si qua est non fatui puella cunni.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> Mercury can please by beauty, Apollo is to be gazed at for beauty, Lyaeus too is painted beautiful, Cupid is the most beautiful of all. <span class="lr">[5–8]</span> I admit that I lack fine beauty, but my penis is splendid: a girl, if any is of a not-silly cunt, prefers this to the earlier gods.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">—</td><td lang="la">om. V</td><td>the verse is omitted in V</td></tr><tr><td>4</td><td lang="la">omnium est cupido ed. Argent. 1520</td><td lang="la">omnium Cupido est ς; est omnium cupido L; omnium est apollo A; est apollo omnium HVς</td><td>“Cupid is the most beautiful of all” | “Apollo is the most beautiful of all”</td></tr></table><p>Spelling only (not translated): pulchra/pulcra.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: om. V</p><p lang="la">l. 4: omnium est cupido ed. Argent. 1520, omnium Cupido est ς, est omnium cupido L, omnium est apollo A, est ap(p)ollo omnium HVς</p></details></section>
+<section class="fable poem" id="p40"><span class="num">40</span><div class="head"><h2>Telethusa&#x27;s Crown</h2><span class="ref" lang="la">Nota Suburanas inter Telethu… · Vollmer XXXX</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Nota Suburanas inter Telethusa puellas,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quae, puto, de quaestu libera facta suo est,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cingit inaurata penem tibi, sancte, corona:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hunc pathicae summi numinis instar habent.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> Telethusa, well known among the Subura girls, who, I think, has been made free from her own earnings, girds your penis, holy one, with a gilded crown: this the receptive women hold as the likeness of the supreme godhead.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Suburanas ς</td><td lang="la">sub (suo V) urbanas AB; telethusa B; celesina A</td><td>“Subura (girls)” | “(girls) under the city” ; Telethusa | Celesina (compare Telesina, Martial 2.49)</td></tr><tr><td>4</td><td lang="la">hunc L (Latin file)</td><td lang="la">hoc A; hanc HV</td><td>“this one (the penis)” | “this (godhead)” | “this (woman)”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: Suburranas ς, sub (suo V) urbanas AB t(h)elet(h)usa B, celesina A, cf. Telesina Mart. 2,49</p><p lang="la">l. 2: puto AB, puta ? est AL, om. HV</p><p lang="la">l. 4: hoc A (scil. numen), hunc L, hanc HV</p></details></section>
+</main>
+<section class="notes"><h2>Chapter notes</h2>
+<p><b>Range:</b> the proem and poems 1–40 of the supplied Latin text (41 pieces, 265 lines of verse in all, the proem's 8 included).</p>
+<p><b>Numbering:</b> the Latin file's numbers are kept. The Vollmer number is given in each heading. The concordance was built by matching the opening words of every poem: the proem is Vollmer I; Latin 1–28 are Vollmer II–XXIX; Latin 29 and 30 are the two halves of Vollmer XXX (one four-line poem split in two in the Latin file); Latin 31–40 are Vollmer XXXI–XXXX. For poems 41–95, still to come, the concordance is not simple (for example Latin 43 and 44 are Vollmer XXXXIIII and XXXXIII), and it is reported when they are done.</p>
+<p><b>Lines:</b> the Latin file runs two verses onto one line in poems 7, 10, 12, 14, 15 and 36; they are divided here as Vollmer divides them, so that line numbers agree with the apparatus. Line numbers are shown at line 1 and every fifth line. Poem 30 keeps Vollmer's line numbers 3–4.</p>
+<p><b>Titles:</b> the English titles are mine, added for navigation.</p>
+<p><b>The two texts:</b> the Latin file is the base text. Where the Vollmer text reads differently in sense, the difference is shown in the "Readings and apparatus" panel under the poem, with the English effect. Spelling-only differences are listed but not translated. The Latin Library text, which follows Vollmer, prints cruces in poems 32 (†pumex, line 7) and 36 (†crinitos, line 5); the supplied Vollmer file does not mark them, and the Latin file prints a conjecture at each place (“ut putrisque pumex”; “in fronte cornua Arcados … Fauni”). The panel shows both. No lacuna or marked gap exists in the Latin file for this range.</p>
+<p><b>Checks:</b> the Latin file and the Vollmer text were reconciled word by word; the apparatus was cleaned programmatically and segmented by line, without the other apparatus (parallels and testimonia are excluded in the supplied file). A reference check was made afterwards against the Latin Library text of the Priapea (which follows Vollmer) for poems 1–7, 12, 15, 19, 24, 26, 30–32, 35–37, 40 and the proem, where the passages returned agree with the Latin file in everything but spelling, except the readings noted in the panels (poem 12, “haud iunior” against Vollmer's “iunior”; poems 32 and 36, the crux places; poem 40, “hunc” against Vollmer's “hoc”). The other poems were not compared with an outside text.</p>
+<p><b>The -que check:</b> every Latin word ending in -que that is not on the exclusion list was scanned: 36 forms in this book (including ‘feram’que in poem 23), each rendered with “by” or “through”. Treated as ordinary words, by analogy with the excluded quicumque and ubicumque: quantacumque (5), taliacumque (15), quodcumque (38), and aeque (32), as atque and neque are; quicumque (14, 22), quisque (36) and usque (22, 24) are on the list; quoque (7, 11, 18, 39) likewise; -ve forms are ordinary.</p>
+<p><b>Translation notes:</b> the poems are explicit and are translated plainly. Latin finite verbs carrying -que are rendered “by” + gerund (3 rogatque “by asking”; 7 euntque, videntque “by going”, “by seeing”; 35 irrumaberisque “by being face-fucked”). Nouns and adjectives take “by” or “through” as the sense allows. Where the English reads stiffly, this is the rule's effect and not the Latin's.</p>
+<p><b>Uncertain:</b> 6 the pun on te dico / pe-dico; 14 testibus “witnesses” and “testicles”; 29–30 the couplet 3–4 (“aliter sumas”) is obscure, and Bücheler's gloss, that Priapus's mouth is foul, is noted in the panel; 32 lines 13–14 (ductor ferreus insularis, lanternae cornu fricare) are obscure. In 18 the Vollmer reading exos is ex- + os, “boneless”, i.e. supple; the Latin file reads exstans.</p>
+<p><b>Etymological analysis:</b> 11 aequalis “of equal age” (aequus + aetas); rugosas “wrinkled” (ruga “wrinkle”); 18 circulatrix “street-dancer, one who works the circle (circus)”; 24 pathicae “receptive” (Greek πάσχω “undergo”), cinaedi (Greek κίναιδος); 25 effututus “fucked out” (ex- + futuo), seminale membrum “seed-bearing member”; 32 insularis “of an insula, a tenement block”, larvalis “ghostly” (larva “ghost, mask”); 36 ravo “grey” (ravus), paeto “slightly squinting” (paetus), pectorosior “more broad-chested” (pectus), mentulatior “more penised” (mentula + -atus); 37 chirurgam from Greek χειρουργός (χείρ “hand” + ἔργον “work”); 40 inaurata “gilded” (in + aurum).</p><p><b>Further etymological analysis:</b> 3 Lalage, Greek Λαλάγη, from λαλαγέω “babble, prattle”; 3 Elephantis, the name of a Greek writer of erotic manuals; 35 irrumare, from in + ruma “teat”, “to give the teat”, hence to force into the mouth; 2, 6, 38 pedicare, from Greek παιδικά “boy-favourites”; 33 tentigo, from tendo “stretch” + -igo, an erection; 16 circitor, from circum + eo, “one who goes round”, a night patrol; 34 verpa “erect penis” (cf. verpus “circumcised”); 13 vappa “flat wine, good-for-nothing”; 13 salax, from salio “leap”, hence “lustful”; 26 cymbala, crotala, tympana, Greek κύμβαλον, κρόταλον “rattle, castanet”, τύμπανον; 36 comosus (coma “hair”), lacertosus (lacertus “arm, muscle”), trahit figuram “takes the shape”; the Latin mentula is of uncertain origin, perhaps related to mentum “chin”, that which juts.</p></section>
+<nav><a href="../priapeia_index.html">Index</a><a href="priapeia_ch02.html">Next →</a></nav>
+</body>
+</html>

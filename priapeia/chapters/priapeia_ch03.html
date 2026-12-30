@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Priapeia, Book 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --greek-bg: #f4f2ee; }
+* { box-sizing: border-box; }
+body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+h1 { font-size: 1.8rem; font-weight: 400; margin: 0 0 0.3rem; }
+h2 { font-size: 1.35rem; font-weight: 400; margin: 0 0 0.3rem; }
+.subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; margin: 0; }
+.note { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; text-align: center; max-width: 760px; margin: 0.6rem auto; }
+nav { text-align: center; margin: 1rem 0 0.2rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+nav a:hover { text-decoration: underline; }
+nav + .note { margin-top: 0.2rem; margin-bottom: 1.6rem; }
+a { color: var(--accent); }
+.fable { display: grid; grid-template-columns: 2.6rem 1fr; column-gap: 0.4rem; row-gap: 0.55rem; margin: 0 0 1.8rem; padding-bottom: 1.6rem; border-bottom: 1px solid var(--border); }
+.fable .num { grid-column: 1; grid-row: 1 / span 3; font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 600; color: var(--muted); font-size: 0.85em; padding-top: 0.5rem; text-align: right; }
+.fable .head { grid-column: 2; }
+.fable .ref { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.75rem; color: var(--muted); margin-left: 0.6rem; }
+.fable .greek { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.55; background: var(--greek-bg); padding: 0.6rem 1rem; border-radius: 6px; }
+.fable .eng { grid-column: 2; font-size: 1.3rem; line-height: 1.65; padding: 0 0.25rem; }
+.fable p { margin: 0 0 0.6rem; }
+.fable p.moral { font-style: italic; }
+.notes { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; }
+.notes h2 { font-family: 'Bellefair', Georgia, serif; color: var(--text); }
+nav.chs { margin: 1.5rem 0 2rem; }
+nav.chs a { display: inline-block; margin: 0.4rem 0.8rem; font-size: 1.3rem; }
+@media (max-width: 700px) { .fable { grid-template-columns: 2rem 1fr; } }
+.variant { grid-column: 2; border-left: 3px solid #b08d57; padding-left: 0.9rem; margin-top: 0.4rem; }
+.variant .vlabel { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #8a6a35; margin: 0 0 0.4rem; }
+.variant .greek { font-size: 0.9rem; margin-bottom: 0.5rem; }
+.variant .eng { font-size: 1.15rem; }
+
+.latin { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.98rem; line-height: 1.6; background: var(--greek-bg); padding: 0.6rem 1rem; border-radius: 6px; }
+.latin .vl { display: grid; grid-template-columns: 2rem 1fr; column-gap: 0.5rem; }
+.latin .ln { color: var(--muted); font-size: 0.78rem; text-align: right; padding-top: 0.15rem; }
+.latin .tx { font-style: italic; }
+.eng .lr { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.7rem; color: var(--muted); margin-right: 0.25rem; }
+details.readings { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.85rem; color: var(--muted); border-left: 3px solid #b08d57; padding-left: 0.9rem; margin-top: 0.3rem; }
+details.readings summary { cursor: pointer; font-weight: 600; letter-spacing: 0.03em; color: #8a6a35; }
+details.readings table { border-collapse: collapse; width: 100%; margin: 0.5rem 0; }
+details.readings td, details.readings th { border-bottom: 1px solid var(--border); padding: 0.25rem 0.4rem; text-align: left; vertical-align: top; }
+details.readings p { margin: 0.4rem 0; }
+details.sigla { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.85rem; color: var(--muted); max-width: 760px; margin: 0.6rem auto 1.4rem; }
+details.sigla summary { cursor: pointer; font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Priapeia — Poems on Priapus, Book 3</h1>
+  <p class="subtitle">Literal translation from the Latin · Parallel edition · Poems 71–95</p>
+</header>
+<nav><a href="priapeia_ch02.html">← Previous</a><a href="../priapeia_index.html">Index</a></nav>
+<p class='note'>25 poems. Literal translation, adjusted in word endings and order for English flow; the enclitic -que is rendered “by” or “through”. Latin text as supplied; variants and apparatus after Vollmer (Teubner, 1923) are in the panel under each poem. These poems are sexually explicit and are translated plainly.</p>
+<details class="sigla"><summary>Sigla and abbreviations (after Vollmer)</summary>
+<p>A = Laur. 33,31; L = Laur. 39,34; V = Voss. lat. 8vo 81 (V¹, V² the first and second hands; V*, V** other corrections); B and H are further manuscripts; ς = later manuscripts; α, φ, ψ, μ = early printed editions; Wrat., Cors. = further sources named in the apparatus; ed. Argent. 1520 = the Strasbourg edition of 1520. Büch. = Bücheler, Bae. = Baehrens, Scal. = Scaliger, Heins. = Heinsius, Gronov. = Gronovius, Holsten, Saumaise, Schoppe, Haupt, Her. = Herzog, Büch. Kl. Schr. = Bücheler, Kleine Schriften. “cohaeret priori in A” = joined to the preceding poem in manuscript A; “om.” = omitted; “corr.” = corrected; “marg.” = margin; “i.” = id est; † marks a corrupt place. The apparatus is Vollmer's (Poetae Latini Minores II.2, Teubner 1923), transcribed from an OCR of the archive.org scan; small-type sigla may be uncertain, and doubtful readings carry “?”.</p>
+<p>“Latin file” means the supplied Priapeia-Latin text; “Vollmer” means the supplied Vollmer text with apparatus.</p></details>
+<main>
+<section class="fable poem" id="p71"><span class="num">71</span><div class="head"><h2>The Lodger&#x27;s Cake</h2><span class="ref" lang="la">Illusit mihi pauper inquilin… · Vollmer LXX</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Illusit mihi pauper inquilinus:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cum libum dederat molaque fusa,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quadrae partibus abditis in ignem,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sacro protinus hinc abit peracto.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">vicini canis huc subinde venit</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nidorem, puto, persecuta fumi,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quae libamine mentulae comeso</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">tota nocte mihi litat rigendo.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">at vos amplius hoc loco cavete</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">quicquam ponere, ne famelicorum</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ad me turba velit canum venire,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ne dum me colitis meumque numen,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">custodes habeatis irrumatos.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> A poor lodger made game of me: when he had given a cake, and, by the meal poured, with portions of the square cake hidden in the fire, he goes off at once from here, the sacrifice completed. <span class="lr">[5–8]</span> A neighbour&#x27;s bitch comes here again and again, pursuing, I think, the savour of the smoke, and, having eaten up the offering of my penis, all night long makes a sacrifice to me by my stiffening. <span class="lr">[9–13]</span> But you, take care henceforth to put anything in this place, lest a crowd of starving dogs wish to come to me, lest, while you worship me, and by my godhead, you have guards who are face-fucked.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Illusit ς</td><td lang="la">Illa (Ille V) fit AB</td><td>“made game of me” | “that one is made”</td></tr><tr><td>2</td><td lang="la">libum HL; molaque AB</td><td lang="la">libido V; uerbum A; dederat H | dederit A | deerat LV; molamque Scal.; molaque salsa Büch.</td><td>“cake” | “lust” | “word”; “and by the meal” | “the meal (acc.)” | “salted meal”</td></tr><tr><td>3</td><td lang="la">quadrae partibus abditis (Latin file)</td><td lang="la">carnum partibus additis (Vollmer: Carnum Voss.; Quarum AB; additis Wrat. ς; abditis AB; ignem AB | inguen ς)</td><td>“portions of the square cake hidden” | “pieces of meat added”</td></tr><tr><td>8</td><td lang="la">rigendo AB</td><td lang="la">rigando Wakefield</td><td>“by stiffening” | “by sprinkling”</td></tr><tr><td>9</td><td lang="la">At AL</td><td lang="la">Aut H¹V; hoc B | huic A</td><td>“but” | “or”</td></tr><tr><td>12</td><td lang="la">numen B</td><td lang="la">nomen A</td><td>“godhead” | “name”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">cohaeret priori in A.</p><p lang="la">l. 1: Illusit ς, Illa (Ille V, Il- erasa) fit AB.</p><p lang="la">l. 2: libum HL, libido V, uerbum A; dederat H, dederit A, deerat LV; molaq[ue] fusa AB, molamque fusam Scal., molaque salsa Büch.</p><p lang="la">l. 3: Carnum Vo[ss?], Quarum AB, Quorum, post Quadrae Büch., v. Sitz.-Ber. 1918, IV, 27; additis Wrat. ςς, abditis (-us L) AB; ignem AB, inguen ς.</p><p lang="la">l. 6: persecuta A, pros- B.</p><p lang="la">l. 8: rigendo AB i. tumore inguinis (cf. v.13), rigando Wakefield.</p><p lang="la">l. 9: At AL, Aut H1V; hoc B, huic A.</p><p lang="la">l. 10: famel(l)icorum AB, -arum ς.</p><p lang="la">l. 12: numen B, nomen A.</p></details></section>
+<section class="fable poem" id="p72"><span class="num">72</span><div class="head"><h2>The Orchard&#x27;s Warning</h2><span class="ref" lang="la">Si commissa meae carpes poma… · Vollmer LXXI</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Si commissa meae carpes pomaria curae,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">dulcia quid doleam perdere, doctus eris.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> If you pluck the orchards entrusted to my care, you will be taught why I grieve to lose sweet things.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">quid (Latin file)</td><td lang="la">qui Heins. (Vollmer); quid AB</td><td>“why” | “how”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: qui Heins[ius], quid AB.</p></details></section>
+<section class="fable poem" id="p73"><span class="num">73</span><div class="head"><h2>The Reddened Mutinus</h2><span class="ref" lang="la">Tutelam pomarii, diligens Pr… · Vollmer LXXII (lines 1–2)</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Tutelam pomarii, diligens Priape, facito:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">rubricato furibus minare mutinio.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Take care of the orchard&#x27;s guardianship, diligent Priapus: threaten thieves with your reddened mutinus.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">—</td><td lang="la">Vollmer: the inscription (lines 1–2) is followed by a jesting subscription (3–4), as at 57,8; AB give two poems. The Latin file divides Vollmer LXXII into 73 and 74</td><td>one poem in Vollmer, two here</td></tr><tr><td>2</td><td lang="la">Rubricato AHV</td><td lang="la">-te L; minare B | rumere A; mutino HVL margin | mutinio AL</td><td>“reddened” (abl.); “threaten” | “…”; mutinus | mutinius (forms)</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: pomarii AB.</p><p lang="la">l. 2: Rubricato AHV, -te L; minare B, rumere A; mutino HVL margo, mutinio AL in contextu.</p></details></section>
+<section class="fable poem" id="p74"><span class="num">74</span><div class="head"><h2>The Thief Warned</h2><span class="ref" lang="la">Quod monear, non est, quia s… · Vollmer LXXII (lines 3–4)</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln"></span><span class="tx">Quod monear, non est, quia si furaberis ipse</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">grandia mala, tibi bracchia macra dabo.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[3–4]</span> That I should be warned is not needed: for if you yourself steal big apples, I shall give you lean arms.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>3</td><td lang="la">monear Büch.</td><td lang="la">mouear Wrat. ς; moneat A; moneam LV; moueat H; moneas Avancius</td><td>“that I should be warned” | other persons and moods</td></tr></table><p>The jesting subscription of Vollmer LXXII; see poem 73.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 3: monear Büch., mouear Wrat.ςς, moneat A, moneam LV, moueat H, moneas Avancius.</p><p lang="la">l. 4: de argutia cf. Büch. Kl. Schr. I 357.</p></details></section>
+<section class="fable poem" id="p75"><span class="num">75</span><div class="head"><h2>The Sidelong Looks</h2><span class="ref" lang="la">Obliquis quid me, pathicae, … · Vollmer LXXIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Obliquis quid me, pathicae, spectatis ocellis?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">non stat in inguinibus mentula tenta meis.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quae tamen exanimis nunc est et inutile lignum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">utilis haec, aram si dederitis, erit.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Why do you look at me, receptive women, with sidelong little eyes? A stretched penis does not stand at my loins. <span class="lr">[3–4]</span> Yet this, now lifeless and a useless log, will be useful, if you give an altar.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>3</td><td lang="la">est B</td><td lang="la">stat A</td><td>“is” | “stands”</td></tr><tr><td>2</td><td lang="la">in</td><td lang="la">in om. H²L</td><td>“in my loins” | omitted</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 2: in om. H2L.</p><p lang="la">l. 3: est B, stat A.</p></details></section>
+<section class="fable poem" id="p76"><span class="num">76</span><div class="head"><h2>Through the Middle</h2><span class="ref" lang="la">Per medios ibit pueros media… · Vollmer LXXIV</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Per medios ibit pueros mediasque puellas</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">mentula, barbatis non nisi summa petet.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Through the middle of boys, and through the middle of girls, the penis will go; from the bearded it will seek nothing but the top.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">petet Wrat. ς</td><td lang="la">petit AB</td><td>“will seek” | “seeks”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">priori adhaeret in AB, segregavit Scal.</p><p lang="la">l. 2: petet Wrat.ςς, petit AB.</p></details></section>
+<section class="fable poem" id="p77"><span class="num">77</span><div class="head"><h2>The Gods&#x27; Places</h2><span class="ref" lang="la">Dodone tibi, Iuppiter, sacra… · Vollmer LXXV</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Dodone tibi, Iuppiter, sacrata est,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Iunoni Samos et Mycena ditis,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">undae Taenaros aequorisque regi;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Pallas Cecropias tuetur arces,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">Delphos Pythius, orbis umbilicum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Creten Delia Cynthiosque colles,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Faunus Maenalon Arcadumque silvas;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">tutela Rhodos est beata Solis,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Gades Herculis umidumque Tibur;</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">Cyllene celeri deo nivosa,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">tardo gratior aestuosa Lemnos;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Hennaeae Cererem nurus frequentant,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">raptam Cyzicos ostreosa divam,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">formosam Venerem Cnidos Paphosque;</span></div>
+<div class="vl"><span class="ln">15</span><span class="tx">mortales tibi Lampsacum dicarunt.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Dodona is sacred to you, Jupiter, Samos and wealthy Mycenae to Juno, <span class="lr">[3]</span> Taenarus to the king of the wave, and by the seas; <span class="lr">[4]</span> Pallas guards the Cecropian citadels, <span class="lr">[5]</span> Pythian Apollo Delphi, the navel of the world, <span class="lr">[6]</span> Delian Diana Crete, and by the Cynthian hills, <span class="lr">[7]</span> Faunus Maenalus, and by the woods of the Arcadians; <span class="lr">[8]</span> blessed Rhodes is the protection of the Sun, <span class="lr">[9]</span> Gades of Hercules, and by dewy Tibur; <span class="lr">[10]</span> snowy Cyllene belongs to the swift god, <span class="lr">[11]</span> sultry Lemnos, pleasanter, to the slow one; <span class="lr">[12]</span> Enna&#x27;s women frequent Ceres, <span class="lr">[13]</span> oyster-rich Cyzicus the snatched goddess, <span class="lr">[14]</span> Cnidos, and by Paphos, fair Venus; <span class="lr">[15]</span> mortals dedicated Lampsacus to you.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">Mycena ditis Pierius</td><td lang="la">micene dites AB; mycena diues ς</td><td>“wealthy Mycenae” (forms)</td></tr><tr><td>3</td><td lang="la">aequorisque (Latin file)</td><td lang="la">aequorumque (Vollmer); aequorumq; A; (a)equoreoq; B; Taenaros ς | tenedos AB</td><td>“and the seas” | “and of the seas”; Taenarus | Tenedos</td></tr><tr><td>12</td><td lang="la">Hennaeae</td><td lang="la">Enee A; Ethnee B</td><td>“of Enna” | other forms</td></tr><tr><td>13</td><td lang="la">Cyzicos Giraldi, ς; ostreosa V²ς</td><td lang="la">cocitos AV; coc(c)ytos HL; ostreola AB</td><td>Cyzicus | Cocytus; “oyster-rich” | “oysterlet”</td></tr><tr><td>14</td><td lang="la">Cnidos (Latin file)</td><td lang="la">Gnidos B; -us A</td><td>spelling</td></tr><tr><td>15</td><td lang="la">mortales tibi Lampsacum dicarunt (in the Latin file)</td><td lang="la">absent from Vollmer&#x27;s text, which marks a lacuna (* * *) after Paphosque; editors of ς supplied it (Wrat. ςςς)</td><td>the last line is in the Latin file only, and is an interpolation</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: Dodona AB.</p><p lang="la">l. 2: Mycena ditis Pierius, micene dites AB, mycena diues ς.</p><p lang="la">l. 3: Taenaros ς, tenedos (-tos A) AB; aequorumq[ue] A, (a)equoreoq[ue] B.</p><p lang="la">l. 6: Creten B, -em A.</p><p lang="la">l. 7: Maenalon ς, menalos AB.</p><p lang="la">l. 10: celeri ex cereri corr. A.</p><p lang="la">l. 11: estuosa HL, extuosa AV.</p><p lang="la">l. 12: Enee A, Ethnee B.</p><p lang="la">l. 13: Cyzicos Giraldi et ς, cocitos AV, coc(c)ytos HL; ostreosa V2ςς, ostreola (ho- H) AB.</p><p lang="la">l. 14: gnidos B, -us A; deesse finem iam viderunt qui interpolabant in ς Mortales tibi Lampsacum dicarunt (sic Wrat.ςςς).</p></details></section>
+<section class="fable poem" id="p78"><span class="num">78</span><div class="head"><h2>The Old Guardian&#x27;s Complaint</h2><span class="ref" lang="la">Quod sum iam senior meumque … · Vollmer LXXVI–LXXVII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Quod sum iam senior meumque canis</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Cum barba caput albicet capillis:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Deprensos ego perforare possum</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Tithonum Priamumque Nestoremque.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">Immanem stomachum mihi movetis,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">qui densam facitis subinde saepem</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">et fures prohibetis huc adire.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hoc est laedere, dum iuvatis; hoc est</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">non admittere ad aucupem volucres.</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">obstructa est via, nec licet iacenti</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">iactura natis expiare culpam.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ergo qui prius usque et usque et usque</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">furum scindere podices solebam,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">per noctes aliquot diesque cesso.</span></div>
+<div class="vl"><span class="ln">15</span><span class="tx">poenas do quoque, quot satis superque est,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">in semenque abeo salaxque quondam</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nunc vitam perago - quis hoc putaret? -</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ut clusus citharoedus abstinentem.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">at vos, ne peream situ senili,</span></div>
+<div class="vl"><span class="ln">20</span><span class="tx">quaeso, desinite esse diligentes</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">neve imponite fibulam Priapo.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> Though I am now older, and by my head, which whitens with grey hair together with the beard, I can still pierce thieves caught—Tithonus, by Priam, by Nestor. <span class="lr">[5–7]</span> You stir up a monstrous anger in me, you who keep making a thick hedge and keep thieves from coming here. <span class="lr">[8–9]</span> This is to injure while you help; this is not to admit the birds to the fowler. <span class="lr">[10–11]</span> The way is blocked, and it is not permitted for him who lies there to atone for his fault by the loss of his buttocks. <span class="lr">[12–14]</span> So I, who before used to split the arses of thieves again and again and again, through some nights, by days, am idle. <span class="lr">[15–17]</span> I pay penalties too, as many as are enough, by more than enough; and by seed I go off, and by being lustful, once, now I live out my life—who would think it?—like a shut-up lyre-player abstaining. <span class="lr">[18–21]</span> But you, lest I perish of old-age neglect, I ask, cease to be careful, and do not put a clasp on Priapus.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>0</td><td lang="la">—</td><td lang="la">Vollmer marks a lacuna (* * *) before LXXVI: the beginning is lost (Büch.)</td><td>the first lines of the poem may be missing</td></tr><tr><td>1</td><td lang="la">sum (Latin file)</td><td lang="la">sim HV (Vollmer); si A; L reads sum</td><td>“because I am” | “though I be”</td></tr><tr><td>4</td><td lang="la">Tithonum</td><td lang="la">Titonum B; Tritonum A</td><td>Tithonus | Triton (forms)</td></tr><tr><td>5</td><td lang="la">movetis (Latin file)</td><td lang="la">† videtis (Vollmer: uidetis AB; movetis vel cietis Bur.)</td><td>“you stir up” | corrupt in the manuscripts (“you see”)</td></tr><tr><td>15</td><td lang="la">quot Wrat.</td><td lang="la">quod AB</td><td>“as many as” | “which”</td></tr><tr><td>17</td><td lang="la">Nunc Büch.</td><td lang="la">Non AB</td><td>“now” | “not”</td></tr><tr><td>18</td><td lang="la">clusus A</td><td lang="la">lusus B; abstinetem sic H; abstineret L; abstinere AV</td><td>“shut up” | “playing”</td></tr><tr><td>21</td><td lang="la">fibulam Vς</td><td lang="la">fabulam (sep- L) ς; line omitted by A¹ (added in the margin by a late hand)</td><td>“a clasp” | “a story”</td></tr></table><p>The Latin file joins Vollmer LXXVI (four lines) and LXXVII (seventeen lines) in one poem; in the manuscripts they are joined too (AB), and Bücheler thought a beginning lost.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p><b>Vollmer LXXVI (lines 1–4):</b></p><p lang="la">adhaeret priori in AB, initium deesse vidit Büch.</p><p lang="la">l. 1: sim HV, si A, sum L.</p><p lang="la">l. 4: Titonum B, Tritonum sic A.</p><p lang="la">l. 4: Titonum B, Tritonum sic A</p><p><b>Vollmer LXXVII (his lines 1–17, lines 5–21 here):</b></p><p lang="la">priori adhaeret in AB; in L novom carmen incipit a 77,2</p><p lang="la">l. 5: Inmanem B, -ne A uidetis AB; movetis vel cietis Bur.</p><p lang="la">l. 6: subinde de loco: prope me</p><p lang="la">l. 15: quot Wrat., quod AB</p><p lang="la">l. 17: Nunc Büch., Non AB</p><p lang="la">l. 18: clusus A, lusus B abstinetem sic H, abstineret L, abstinere AV</p><p lang="la">l. 21: versum omisit A^1, in marg. add. manus recens fibulam Vϛ, fabulam (sep- L) ϛ</p></details></section>
+<section class="fable poem" id="p79"><span class="num">79</span><div class="head"><h2>The Cunt-Licker</h2><span class="ref" lang="la">At di deaeque dentibus tuis … · Vollmer LXXVIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">At di deaeque dentibus tuis escam</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">negent, amicae cunnilinge vicinae,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">per quem puella fortis ante nec mendax</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">et quae solebat impigro celer passu</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">ad nos venire, nunc misella landicae</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">vix posse iurat ambulare prae fossis.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> May the gods, and by goddesses, deny food to your teeth, cunt-licker of the neighbour&#x27;s girlfriend, <span class="lr">[3–6]</span> through whom the girl, once brave and no liar, and who used to come to us swift with an energetic step, now, poor thing, swears she can scarcely walk, because of her clitoris and the pits.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">di (Latin file)</td><td lang="la">dii AB; escas V</td><td>“gods” (forms)</td></tr><tr><td>2</td><td lang="la">amicae ς; cunnilinge ς</td><td lang="la">amicas (-cos V) AB; cunnl ligni AB</td><td>“girlfriend” | “girlfriends”; “cunt-licker” | corrupt</td></tr><tr><td>3</td><td lang="la">fortis ς</td><td lang="la">foris AB</td><td>“brave” | “outside”</td></tr><tr><td>4</td><td lang="la">celer Wrat. ς</td><td lang="la">celeriq; AB</td><td>“swift” | “and swift”</td></tr><tr><td>5</td><td lang="la">landicae Muncker</td><td lang="la">landices (laud- L) AB</td><td>“clitoris” | “clitorises”</td></tr><tr><td>6</td><td lang="la">iurat AHL; fossis HV</td><td lang="la">uitat V; fosis A; saxis L; ficis Holsten</td><td>“swears” | “avoids”; “pits” | “stones” | “figs (haemorrhoids)”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: dii AB escas V</p><p lang="la">l. 2: amicae ϛ, amicas (-cos V) AB cunnilinge ϛ, cunnl (cii nos V) ligni (iingi L) AB</p><p lang="la">l. 3: fortis ϛ, foris AB</p><p lang="la">l. 4: celer Wrat. ϛ, celeriq; AB</p><p lang="la">l. 5: landicae Muncker, landices (laud- L) AB</p><p lang="la">l. 6: iurat AHL, uitat V fossis HV, fosis A, saxis L, ficis Holsten</p></details></section>
+<section class="fable poem" id="p80"><span class="num">80</span><div class="head"><h2>The Poet&#x27;s Burden</h2><span class="ref" lang="la">Priape, quod sis fascino gra… · Vollmer LXXIX</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Priape, quod sis fascino gravis tento,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quod exprobravit hanc tibi suo versu</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">poeta noster, erubescere hoc noli:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">non es poeta sarcinosior nostro.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> Priapus, that you are burdensome with a stretched penis, that our poet has reproached you with this in his verse, do not blush at this: you are not a more burdensome poet than ours.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">tento ς</td><td lang="la">tenero B; //mero A</td><td>“stretched” | “tender”</td></tr><tr><td>2</td><td lang="la">hanc AB</td><td lang="la">hoc Bae.; hic Wrat. ς</td><td>“this” (forms)</td></tr><tr><td>4</td><td lang="la">sarcinosior (Latin file; AB)</td><td lang="la">fascinosior ς (Vollmer); es Scal. | est AB</td><td>“more burdensome” (sarcina “pack, load”) | “more fascinus-like” (fascinum “penis, charm”)</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">adhaeret priori in AHV, non in L</p><p lang="la">l. 1: tento ϛ, tenero B, //mero A</p><p lang="la">l. 2: exprobauit AHV hanc AB, hoc Bae., hic Wrat.ϛ</p><p lang="la">l. 3: om. V Poeta noster AH, Noster poeta L</p><p lang="la">l. 4: es Scal., est AB fascinosior ϛ, sarcinosior (sarrin- V, sarcinosos- L) AB</p></details></section>
+<section class="fable poem" id="p81"><span class="num">81</span><div class="head"><h2>The Measure</h2><span class="ref" lang="la">At non longa bene est, non s… · Vollmer LXXX</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">At non longa bene est, non stat bene mentula crassa</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">et quam si tractes, crescere posse putes?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">me miserum, cupidas fallit mensura puellas:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">non habet haec aliud mentula maius eo.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">utilior Tydeus qui, si quid credis Homero,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ingenio pugnax, corpore parvus erat.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sed potuit damno nobis novitasque pudorque</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">esse, repellendus saepius iste mihi.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> Is a penis not long enough, does it not stand well, thick, and one which, if you handle it, you would think can grow? <span class="lr">[3–4]</span> Wretched me, the measure deceives eager girls: this penis has nothing bigger than that. <span class="lr">[5–6]</span> More useful was Tydeus, who, if you believe Homer, was a fighter in spirit, small in body. <span class="lr">[7–8]</span> But, by novelty, through shame as well, a loss could come to us, the latter to be repelled more often by me.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">At non longa bene est, non stat bene mentula crassa (Latin file)</td><td lang="la">At non longa bene est, at non bene mentula crassa (Vollmer, Latin Library); ‘ut supra’ (Bae. from Ovid): longa bene non stat bene AB; Et mut. in Nec A; Et LV; Sed H</td><td>“does it not stand well” | “is it not well”; the speaker is Priapus&#x27;s penis, or, per Vollmer, a sick man praying</td></tr><tr><td>4</td><td lang="la">aliud ALV; maius eo AB</td><td lang="la">†maius eo (Vollmer: a crux); aliquid H; materiae Büch.; aliquid … maius ero Bae.</td><td>“anything greater than that” | corrupt in Vollmer</td></tr><tr><td>8</td><td lang="la">repellendus B</td><td lang="la">repetendum est A</td><td>“to be repelled” | “to be sought again”</td></tr><tr><td>8</td><td lang="la">—</td><td lang="la">Vollmer marks a lacuna after line 8 (* * *)</td><td>the poem may be incomplete</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: ut supra, Bae. ex Ovidio, longa bene non stat bene AB mentula non Priapi, sed aegroti precantis</p><p lang="la">l. 2: Et mut. in Nec A, Et LV, Sed H</p><p lang="la">l. 4: aliud ALV, aliquid H maius (mau^ V) eo AB, materiae Büch., aliquid ... maius ero Bae.; temptavi aliud mentula, mancus eo, ad opus scilicet</p><p lang="la">l. 7: grauitasq; V</p><p lang="la">l. 8: repellendus B, repetendum est A iste scil. pudor: non nihil periisse vidit Büch.</p></details></section>
+<section class="fable poem" id="p82"><span class="num">82</span><div class="head"><h2>The Hope</h2><span class="ref" lang="la">Dum vivis, sperare decet: tu… · Vollmer LXXXI [spurious]</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Dum vivis, sperare decet: tu, rustice custos,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">huc ades et nervis, tente Priape, fave.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> While you live, it is fitting to hope: you, rustic guardian, come here, and favour my sinews, stretched Priapus.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">decet (Latin file)</td><td lang="la">licet (Vollmer); sperare AH | spectare LV; Explicit Priapeia A; Finis V; TIBVLLI (?) H</td><td>“it is fitting” | “it is allowed”. Vollmer brackets the couplet [LXXXI] as spurious; in the manuscripts it closes the collection</td></tr></table><p>Vollmer prints this couplet in brackets as spurious.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">novom carmen incipit in Wrat., priori adiungunt AB, recte opinor, cf. 37</p><p lang="la">l. 1: sperare AH, spectare LV Explicit Priapeia A, Τέλος σὺν θεῷ χάριν. τέλος καλῶς ἔχει L, Finis V, de H v. p. 39 TIBVLLI (?)</p></details></section>
+<section class="fable poem" id="p83"><span class="num">83</span><div class="head"><h2>The Steward&#x27;s Bargain</h2><span class="ref" lang="la">Vilicus aerari quondam, nunc… · Vollmer LXXXII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Vilicus aerari quondam, nunc cultor agelli</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">haec tibi perspectus templa, Priape, dico.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Pro quibus officiis si fas est, sancte, paciscor,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">assiduus custos ruris ut esse velis.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">Improbus ut si quis nostrum violarit agellum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hunc tu -- sed tento. Scis, puto, quod sequitur.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> I, once steward of the treasury, now cultivator of a little field, tried and proved, dedicate this temple to you, Priapus. <span class="lr">[3–4]</span> For which services, if it is permitted, holy one, I make a bargain that you be willing to be a constant guardian of the countryside. <span class="lr">[5–6]</span> So that if any shameless man violates our little field, him you—with the stretched one. You know, I think, what follows.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Vilicus aerari quondam</td><td lang="la">Vil(l)icus … lapis et F; Aerari quondam custos ς</td><td>a stone inscription (CIL V 2803) supports the text</td></tr><tr><td>2</td><td lang="la">perspectus</td><td lang="la">Perspectus as a name (Scal.); ‘cognitus, probatus’ Mommsen, Büch.; Respectus Reinesius</td><td>“tried and proved” | the man&#x27;s name Perspectus</td></tr><tr><td>5</td><td lang="la">violarit (Latin file)</td><td lang="la">violabit lapis et cf (Vollmer)</td><td>“violates” | “shall violate”</td></tr><tr><td>6</td><td lang="la">tento (lapis)</td><td lang="la">teneo Reinesius; taceo F</td><td>“stretched” (fascino understood) | “I hold back” | “I am silent”</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">de codd. v. supra p. 41, quibus accedit lapis Patavinus CIL V 2803 = Carm. epigr. 861</p><p lang="la">l. 1: Vil(l)icus aerari quondam lapis et (F), Aerari quondam custos ϛ</p><p lang="la">l. 2: Perspectus nomen agnovit Scal., perspectus &#x27;cognitus, probatus&#x27; maluit Mommsen et cum eo Büch., vix recte; falsius etiam Niedermann perspectus adiungit vocativo Priape, ut φίλος ὦ Μενέλαε; sane nomen Perspectus aliunde non notum, nec tamen incredibile est (v. Otto, Fleckeis. Jahrb. Suppl. 24, 749 ss.); Respectus Reinesius</p><p lang="la">l. 3: officieis lapidis schedae aliquot</p><p lang="la">l. 5: violabit lapis et cf, -rit edd. inde ab ϛ, de F nihil dixit Scal.</p><p lang="la">l. 6: tento lapis secundam schedas, unde teneo Reinesius; taceo F interpolate, subaudi fascino; de sed v. ad Stat. silv. 5,5,43 et cf. Verg. buc. 3,9 Plaut. mil. 1092 Pseud. 216</p></details></section>
+<section class="fable poem" id="p84"><span class="num">84</span><div class="head"><h2>The Failed Night</h2><span class="ref" lang="la">Quid hoc novi est? Quid ira … · Vollmer LXXXIII</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Quid hoc novi est? Quid ira nuntiat deum?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Silente nocte candidus mihi puer</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">tepente cum iaceret abditus sinu,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">venus fuit quieta, nec viriliter</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">iners senile penis extulit caput.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Placet, Priape, qui sub arboris coma</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">soles, sacrum revincte pampino caput,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ruber sedere cum rubente fascino?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">At, o Triphalle, saepe floribus novis</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">tuas sine arte deligavimus comas,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">abegimusque voce saepe, cum tibi</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">senexve corvus impigerve graculus</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sacrum feriret ore corneo caput.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Vale nefande destitutor inguinum,</span></div>
+<div class="vl"><span class="ln">15</span><span class="tx">vale Priape: debeo tibi nihil.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Iacebis inter arva pallidus situ,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">canisque saeva susque ligneo tibi</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">lutosus affricabit oblitum latus.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">At o sceleste penis, o meum malum,</span></div>
+<div class="vl"><span class="ln">20</span><span class="tx">gravi piaque lege noxiam lues.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Licet querare, nec tibi tener puer</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">patebit ullus, imminente qui toro</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">iuvante verset arte mobilem natem,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">puella nec iocosa te levi manu</span></div>
+<div class="vl"><span class="ln">25</span><span class="tx">fovebit apprimetve lucidum femur.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Bidens amica Romluli senis memor</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">paratur, inter atra cuius inguina</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">latet iacente pantice abditus specus,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">vagaque pelle tectus annuo gelu</span></div>
+<div class="vl"><span class="ln">30</span><span class="tx">araneosus obsidet forem situs.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Tibi haec paratur, ut tuum ter aut quater</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">voret profunda fossa lubricum caput.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Licebit aeger angue lentior cubes,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">tereris usque, donec (a miser! miser!)</span></div>
+<div class="vl"><span class="ln">35</span><span class="tx">triplexque quadruplexque compleas specum.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Superbia ista proderit nihil, simul</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">vagum sonante merseris caput luto.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Quid est, iners? Pigetne lentitudinis?</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Licebit hoc inultus auferas semel,</span></div>
+<div class="vl"><span class="ln">40</span><span class="tx">sed ille cum redibit aureus puer,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">simul sonante senseris iter pede,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">rigente nervos excubet libidine,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">et inquietus inguina arrigat tumor,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">neque incitare cesset usque dum mihi</span></div>
+<div class="vl"><span class="ln">45</span><span class="tx">venus iocosa molle ruperit latus.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–5]</span> What new thing is this? What does the wrath of the gods announce? In the silent night, as a bright boy lay hidden in my warm bosom, Venus was quiet, nor did my penis, sluggish, lift its aged head manfully. <span class="lr">[6–8]</span> Does it please you, Priapus, who are accustomed under a tree&#x27;s foliage, your sacred head bound with vine-leaf, to sit red with a reddening penis? <span class="lr">[9–13]</span> But, O Triphallus, often with fresh flowers we bound your hair, without art, and by driving off with our voice, often, when an old raven or an active jackdaw would strike your sacred head with horny beak. <span class="lr">[14–15]</span> Farewell, accursed deserter of groins, farewell Priapus: I owe you nothing. <span class="lr">[16–18]</span> You will lie among the fields pale with neglect, and by a savage dog, through a wooden pig, too, muddy, it will rub against you its smeared flank. <span class="lr">[19–20]</span> But, O wicked penis, O my evil, you will pay the penalty by a heavy, and by a pious, law. <span class="lr">[21–25]</span> You may complain, but no tender boy will lie open to you, who, the couch heaving, with helpful skill might move his supple buttock, nor will a playful girl fondle you with light hand, or press her gleaming thigh. <span class="lr">[26–30]</span> A two-toothed girlfriend, mindful of old Romulus, is being prepared, between whose black groin a hidden cave lies, with the paunch hanging, and, by a wandering skin covered with yearly frost, a cobwebby mould besieges the door. <span class="lr">[31–32]</span> This one is prepared for you, that three or four times a deep ditch devour your slippery head. <span class="lr">[33–35]</span> You may lie, sick, slower than a snake, you will be rubbed continually, until (ah wretch! wretch!) you fill the cave, by threefold, by fourfold. <span class="lr">[36–37]</span> That pride of yours will profit nothing, as soon as you plunge your wandering head in sounding mud. <span class="lr">[38–45]</span> What is it, sluggard? Does slowness irk you? You may carry this off unpunished once, but when that golden boy comes back, as soon as you sense his step sounding, let your sinews keep watch with stiffening lust, and let a restless swelling raise your groin, and not cease to rouse, until playful Venus has broken my soft flank.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">nuntiat</td><td lang="la">nuntia Vς; qd (quod) M</td><td>“announces” | “announce”</td></tr><tr><td>3</td><td lang="la">abditus</td><td lang="la">abdita ς; abditus est V</td><td>“hidden (boy)” | “hidden (bosom)”</td></tr><tr><td>4</td><td lang="la">quieta</td><td lang="la">quieta BMHV; vieta Heins.</td><td>“quiet” | “shrunk”</td></tr><tr><td>7</td><td lang="la">revincte Scal.</td><td lang="la">reuinctus (F)BMHV; pampinus ς</td><td>“bound” (voc.) | “bound” (nom.)</td></tr><tr><td>9</td><td lang="la">Triphalle (Latin file)</td><td lang="la">tripalle F; priape BMHV</td><td>“Triphallus” | “Priapus”</td></tr><tr><td>16</td><td lang="la">pallidus</td><td lang="la">pallidus F (qui ante fuit ruber); callidus BM; squalitus V; squalidus Wrat. ς; semper squalidus H</td><td>“pale” | “sly” | “filthy”</td></tr><tr><td>17</td><td lang="la">canisque saeva susque</td><td lang="la">canisque saeva susque (Scaliger; printed by Vollmer); the manuscripts: Canisque saeuas usque</td><td>“a savage dog, and a pig” | “savage dogs, continually”</td></tr><tr><td>43</td><td lang="la">inguina arrigat ς</td><td lang="la">inguine rigat B; inguina erigit M; inguina dirigat HV; inguina erigat Wrat., Voss.</td><td>“raise the groin” | other verbs</td></tr><tr><td>44</td><td lang="la">Neque incitare FBM</td><td lang="la">Neque mutare Vς; Et mitare H; cesset F | possit BMHVς</td><td>“and not cease to rouse” | “and not be able”</td></tr><tr><td>22</td><td lang="la">imminente qui toro</td><td lang="la">† imminente qui toro (Vollmer: a crux)</td><td>“the couch heaving / looming” | corrupt in Vollmer</td></tr></table><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">83 de codd. v. supra p. 41 1 qd (i. quod) M nuntia Vϛ 2 Silenti M, Silecte V 3 abdita ϛ, abditus est V 4 quieta BMHV (cf. 43 inquietus et Prop. 3,6,34), vieta Heins. 5 penis om. V 6 comis ϛ 7 reuincte Scal., reuinctus (F)BMHV pampinus ϛ 8 Rubis V 9 tripalle F, priape BMHV 11 cum sepe H^1 ut vid. 12 Sepexue ϛ Tpingerue H 13 feriret corneo V 14 nefande B 15 Vade V tibi debeo B^? debeam H^? 16 pallidus F (qui ante fuit ruber), callidus BM, squalitus V, squal(l)idus Wrat. ϛ, semper squalidus H 17 s. Canisque saeuas usque (saeva susque Scal.) ligneo tibi Lutosus affricabit oblitum latus F, Canisue seuus lutosus adfricabit obliquum latus B, Canisue seuus fabricabit oblitum latus M, Canis saeuus usque lin (ss. mingere) aut tibi Fricabit obliquum latus aper lutosus H, Canis ueseuus usq&quot; bene aut tibi fricabit oblicum latus aper lutosus uno versu V, Canisue saeuus usque iniminget aut tibi Fricabit oblicum latus aper lutosus scheda Pithoei 19 At o (hos M) sceleste (-ti ϛ) BM, O sceleste HVϛ, Sceleste ϛ, de F nihil notum o meum malum BMHV, O cui meum malum ϛ, o meum malum graue scheda Pithoei, de F nihil notum 20 habent FBM, om. HV scheda Pithoei ?de lege noxiam F, lege noxias BM 22 imminente BMHV (de F nihil constat), ingemente Schoppe, intremente Bae.; an in nitente? 23 arte Wrat. ϛ, ante BMHV 24 iocosa te V, iocos ate B, loco sate M, iocosa (om. te) H leni V 25 Fauebit V ac pmetue H lubricum scheda Pith., lucianii corr. in lucidum ϛ 26 memor] me V 27 acra V, arua ϛ 28 Latet iacente pancie (pantice Scal.) abditus specu (-cus Scal.) F, om. BMHV Wrat. ϛ 29 Vagaque Scal., Vacuaque (F)BMHV Wrat. annuo F, inguinum (-in V) BMHV Wrat. geli B 30 Harenosus H forem BMV, fores Hϛ 31 paratur (H), parantur BMV Wrat.ϛ terravit M ter aut quater om. V 32 Vorat M 33 Licebit hebes ϛ, Hebes licebit ϛ angue lentior F, angue lenior BM, aut languentior HV Wrat.ϛ, aut dolentior ed. Argent. 1520 34 Tereris Wrat., Terreris BMH, Terens V, Haeres et ϛ, Gemes et ed. Argent. 1520 donec om. ϛ a BM, lia HV 35 comple aspectum M 37 merseris ϛ, merserit BM Wrat., inmerseris HV luto caput BH, caput luto MV Wrat.ϛ 38 Quid est BHV, Quidem M, Quid ϛ pigetne HVϛ, pigetque BM, pigerque Wrat. latitudinis V 39 afferas semelis H 42 Rigente F, Repente BMHV Wrat. ϛ neruos sic BMHV Wrat. ϛ, neruus [F?] ed. Argent. excubet F, excitet BMHV Wrat. ϛ lubidine F, libidine (-nes H) BMHV 43 inguina arrigat (-et ϛ) ϛ, inguine rigat B, inguina erigit M, inguina dirigat HV, inguina erigat Wrat., Voss. 44 Neque incitare FBM, Neque mutare Vϛ, Et (non ss.) mitare H cesset F, possit BMHVϛ 45 reperit V</p></details></section>
+<section class="fable poem" id="p85"><span class="num">85</span><div class="head"><h2>Guardian of a Sparse Wood</h2><span class="ref" lang="la">Non horti neque palmitis bea… · not in the Vollmer file; = Martial 8.40</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Non horti neque palmitis beati</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sed rari nemoris, Priape, custos,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ex quo natus es et potes renasci,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">furaces, moneo, manus repellas</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">et siluam domini focis reserues:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">si defecerit haec, et ipse lignum es.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–6]</span> Guardian, Priapus, not of a garden nor of a fruitful vine-shoot but of a sparse wood, from which you were born and can be born again, repel thieving hands, I warn, and keep the wood for the master&#x27;s hearths: if this fails, you yourself are wood.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">—</td><td lang="la">= Martial 8.40; the Latin file agrees with the Latin Library and Perseus texts of Martial</td><td>text confirmed against Martial</td></tr></table><p>The supplied Vollmer file has neither text nor apparatus for this poem.</p></details></section>
+<section class="fable poem" id="p86"><span class="num">86</span><div class="head"><h2>Priapus and Winter</h2><span class="ref" lang="la">Vere rosa, autumno pomis, ae… · Vollmer LXXXIV (Ellis, Appendix Vergiliana)</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Vere rosa, autumno pomis, aestate frequentor</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">spicis; una mihi est horrida pestis hiemps.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Nam frigus metuo et vereor, ne ligneus ignem</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hic deus ignavis praebeat agricolis.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> In spring I am thronged with roses, in autumn with fruits, in summer with ears of corn; one thing alone is a dreadful plague to me, winter. For I fear the cold, and I am afraid lest this wooden god may provide fire to idle farmers.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">autumno pomis (Latin file)</td><td lang="la">pomis autumno Lachmann</td><td>word order</td></tr><tr><td>3</td><td lang="la">—</td><td lang="la">lintieus B m. pr.</td><td>a scribal error</td></tr><tr><td>4</td><td lang="la">ignavis (De Rooy)</td><td lang="la">ignaris BM Ar Med.; ignarus u; ingratis Ribbeck</td><td>“idle” | “ignorant” | “ungrateful”</td></tr></table><p>Text and apparatus for this poem are Ellis’s (Appendix Vergiliana, Catalepton, Priapea), as reproduced in the supplied Vollmer file.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: pomis autumno Lachmann.</p><p lang="la">l. 3: lintieus B m. pr.</p><p lang="la">l. 4: ignaris BM Ar Med.: ignarus u: ignavis De Rooy: ingratis Ribbeck: fort. ne lectus in ignem hic deus ignavis praebear agricolis.</p></details></section>
+<section class="fable poem" id="p87"><span class="num">87</span><div class="head"><h2>The Poplar&#x27;s Speech</h2><span class="ref" lang="la">Ego haec, ego arte fabricata… · Vollmer LXXXV (Ellis, Appendix Vergiliana)</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Ego haec, ego arte fabricata rustica,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ego arida, o viator, ecce populus</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">agellulum hunc, sinistra et ante quem vides,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">erique villulam hortulumque pauperis</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">tuor malaque furis arceo manu.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Mihi corolla picta vere ponitur,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">mihi rubens arista sole fervido,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">mihi virente dulcis uva pampino,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">mihi caduca oliva, cocta frigore.</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">Meis capella delicata pascuis</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">in urbem adulta lacte portat ubera,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">meisque pinguis agnus ex ovilibus</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">gravem domum remittit aere dexteram,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">teneraque matre mugiente vaccula</span></div>
+<div class="vl"><span class="ln">15</span><span class="tx">deum profundit ante templa sanguinem.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Proin, viator, hunc deum vereberis</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">manumque sursum habebis. Hoc tibi expedit,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">parata namque crux stat ecce mentula.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">&quot;Velim pol&quot; inquis? At pol ecce vilicus</span></div>
+<div class="vl"><span class="ln">20</span><span class="tx">venit, valente cui revulsa bracchio</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">fit ista mentula apta clava dexterae.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–5]</span> I, made by rustic art, I, a dry poplar, look, wayfarer, protect this little field which you see on the left and before you, and, through my poor master&#x27;s little villa, by the little garden too, and by an evil hand I keep off the thief. <span class="lr">[6–9]</span> For me a painted garland is set in spring, for me the reddening ear in the fervent sun, for me the sweet grape on the green vine-leaf, for me the fallen olive, ripened by cold. <span class="lr">[10–15]</span> On my pastures the dainty she-goat, grown, carries milk-filled udders to the city, and by my sheepfolds the fat lamb sends home a right hand heavy with coin; and by a tender mother lowing, a calf pours out blood before the god&#x27;s temple. <span class="lr">[16–18]</span> So, wayfarer, you will revere this god, and by your hand raised on high: this is expedient for you, for, look, a cross stands ready, a penis. <span class="lr">[19–21]</span> ‘I would, by Pollux,’ you say? But look, by Pollux, the steward comes, in whose strong arm that penis, torn off, becomes a club fit for his right hand.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>2</td><td lang="la">arida</td><td lang="la">arrida Ar.; o om. BM Ar u Med.; urator M</td><td>“dry”</td></tr><tr><td>3</td><td lang="la">agellulum hunc, sinistra et ante (Hand)</td><td lang="la">agellum hunc sinistre tante BM; sinistra inante Landor; sinister ante L. Mueller</td><td>“on the left and before you”</td></tr><tr><td>4</td><td lang="la">villulam</td><td lang="la">villam BM Ar u Med.; villulam Aldina 1517</td><td>“little villa” | “villa”</td></tr><tr><td>5</td><td lang="la">tuor W. Wagner</td><td lang="la">tueor BM Ar u Med.; malasque … manus u; malamque … manum Ribbeck</td><td>“I protect” (contracted) | “I protect”; “by an evil hand” | “the evil hands”</td></tr><tr><td>9</td><td lang="la">mihi caduca oliva, cocta frigore (Latin file)</td><td lang="la">mihi glauca olivo duro cocta frigo B; mihique duro oliva c. f. W. Wagner; mihi coacta glauca oliva Baehrens; mihi recocta glauca oliva frigore Büch.</td><td>“the fallen olive, ripened by cold” | “the grey-green olive, hardened by cold”</td></tr><tr><td>11</td><td lang="la">ubera (Latin file: unbera, repaired)</td><td lang="la">ad ulta B</td><td>“udders”</td></tr><tr><td>12</td><td lang="la">meisque</td><td lang="la">meis (om. que) M</td><td>“by my” | “my”</td></tr><tr><td>14</td><td lang="la">teneraque</td><td lang="la">feneraque M; tremensque; tenella D&#x27;Orville; tenerque … buculus W. Wagner; recensque Postgate</td><td>“and by a tender mother” | other conjectures</td></tr><tr><td>17</td><td lang="la">habebis Bu.</td><td lang="la">habebit M Ar Med.; sursum | sorsum Victorius</td><td>“you will hold” | “he will hold”</td></tr><tr><td>18</td><td lang="la">crux (Latin file; Sabbadini)</td><td lang="la">trux (Is. Vossius, Ribbeck; Vollmer); crux uestat mentula marg. ecce B; crux (a)estate ementula M Ar Med.</td><td>“a cross stands ready” | “a grim penis stands ready”</td></tr><tr><td>20</td><td lang="la">valente Scaliger</td><td lang="la">valenti codd.</td><td>“in whose strong arm” (grammatical correction)</td></tr><tr><td>21</td><td lang="la">fit B</td><td lang="la">fuit M Ar u Med.</td><td>“becomes” | “became”</td></tr></table><p>Text and apparatus for this poem are Ellis’s (Appendix Vergiliana, Catalepton, Priapea), as reproduced in the supplied Vollmer file.</p><p>Corrupt forms in the Latin file, repaired: unbera → ubera.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: ego haec] ego om. Ar.</p><p lang="la">l. 2: arrida Ar. o om. BM Ar u Med. urator M.</p><p lang="la">l. 3: agellum hunc sinistre tante BM: et sic sed stantem pro tante Ar et Med.: agellulum h. sinistra tute u, ed. 1473: sinistra et ante Hand: sinistra inante Landor: sinister ante L. Mueller: fort. sinistra abante.</p><p lang="la">l. 4: erique BM. villam BM Ar u Med.: villulam Aldina 1517.</p><p lang="la">l. 5: tuor W. Wagner: tueor BM Ar u Med. malasque ... manus u, vulgo: malamque ... manum Ribbeck.</p><p lang="la">l. 6: corollo B m. pr.: corola u. ue reponitur Ar: ne repon. M.</p><p lang="la">l. 7: formido M.</p><p lang="la">l. 9: sic scripsi: mihi glauca olivo duro cocta frigo B m. pr.: mihi glauca oriva (oliva Ar Med.) duro frigore cocta M Ar Med. et sic Rehdigeranus 125 sed coacta: mihique gl. duro o. f. Muretus: mihique duro oliva c. f. vel mihique gl. o. cocta f. W. Wagner: mihi caduca duro oliva f. vir doctus in cod. Brancacciano, et sic Heyse: m. coacta duro o. f. Baehrens: mihi recocta glauca oliva frigore Buecheler: mihi coacta glauca o. f. Sabbadini.</p><p lang="la">l. 10: dedicata M.</p><p lang="la">l. 11: ad ulta B.</p><p lang="la">l. 12: meis (om. que) M.</p><p lang="la">l. 13: remittit aere dextram B: om. M Ar u Med.</p><p lang="la">l. 14: teneraque B Ar u Med.: feneraque M: tremensque vir doctus in cod. Brancacciano: tenella D&#x27;Orville: tenerque ... buculus W. Wagner: recensque Postgate. matre mugiente Bu: matrem mugientem M Ar Med. vacula BM.</p><p lang="la">l. 15: dum profundit //// ante B.</p><p lang="la">l. 16: prohinc Med.</p><p lang="la">l. 17: sursum BM Ar u: sorsum Victorius. habebis Bu: habebit M Ar Med.</p><p lang="la">l. 18: namque] neque Ar. trux Is. Vossius: crux uestat mentula marg. ecce B: crux (a)estate ementula M Ar Med.: crux est arte m. // et ed. 1473: trux stat ecce m. Ribbeck: crux stat ecce mentula Sabbadini. ipse olim conieceram &#x27;parata mene laxet ante mentula? velim pol&#x27; inquis.</p><p lang="la">l. 19: villicus M Ar u Med.: vilicus B.</p><p lang="la">l. 20: valente Scaliger: valenti codd. cui] cum Ar Med.</p><p lang="la">l. 21: fit B: fuit M Ar u Med.</p></details></section>
+<section class="fable poem" id="p88"><span class="num">88</span><div class="head"><h2>The Oak&#x27;s Speech</h2><span class="ref" lang="la">Hunc ego, o iuvenes, locum v… · Vollmer LXXXVI (Ellis, Appendix Vergiliana)</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Hunc ego, o iuvenes, locum villulamque palustrem</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">tectam vimine iunceo caricisque maniplis</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quercus arida rustica fomitata securi</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nutrior. Magis et magis fit beata quotannis!</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">Huius nam domini colunt me deumque salutant</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">pauperis tuguri pater filiusque adulescens,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">alter assidua colens diligentia, ut herbae</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">asper aut rubus a meo sint remota sacello,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">alter parva manu ferens saepe munera larga.</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">Florido mihi ponitur picta vere corolla,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">primitus tenera virens spica mollis arista,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">luteae violae mihi lacteumque papaver</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">pallentesque cucurbitae et suave olentia mala,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">uva pampinea rubens educata sub umbra.</span></div>
+<div class="vl"><span class="ln">15</span><span class="tx">Sanguine haec etiam mihi (sed tacebitis) arma</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">barbatus linit hirculus cornipesque capella.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Pro quis omnia honoribus nunc necesse Priapo est</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">praestare et domini hortulum vineamque tueri.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Quare hinc, o pueri, malas abstinete rapinas.</span></div>
+<div class="vl"><span class="ln">20</span><span class="tx">Vicinus prope dives est neglegensque Priapus.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Inde sumite, semita haec deinde vos feret ipsa.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> This place, young men, and, by the marshy little villa, thatched with rush wicker and by bundles of sedge, I am fed, a dry rustic oak, chipped into tinder by the axe, more and more blessed every year. <span class="lr">[5–9]</span> For the masters of this place worship me, and by the god they greet, the father and, by the youthful son, of a poor hut, one tending with constant diligence that weeds and thorny bramble be kept from my shrine, the other bringing often, with small hand, large gifts. <span class="lr">[10–14]</span> A painted garland is set for me in flowering spring, the soft ear of corn at first greening on its tender awn, yellow violets for me, and by milky poppy, and by pale gourds, and sweet-smelling apples, a grape reddening, reared under the vine-shade. <span class="lr">[15–16]</span> With blood this altar too (but you will keep silent) the bearded kid smears for me, and by the horn-footed she-goat. <span class="lr">[17–18]</span> In return for all these honours it is now necessary for Priapus to provide, and by guarding the master&#x27;s little garden and vineyard. <span class="lr">[19–21]</span> So from here, boys, keep off wicked plunder. A rich neighbour is near, and by a careless Priapus. From there take; this path will then carry you itself.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Hunc ego iuvenes B</td><td lang="la">Hunc iuvenes M Ar u; o add. Lachmann</td><td>“young men” (vocative o)</td></tr><tr><td>2</td><td lang="la">tectam vimine Bu.; iunceo Bu.; caricisque Ald. 1517</td><td lang="la">tecta munimine M Ar Med.; iunco Ar Med.; vinco M; carisque codd.</td><td>“thatched with rush wicker” | “thatched with a rampart”</td></tr><tr><td>3</td><td lang="la">fomitata (Is. Voss)</td><td lang="la">†formitata B (Vollmer); formicata M; formata Ar u; formidata Med.; fornicata Ellis (earlier)</td><td>“chipped into tinder” (fomes “tinder”) | corrupt</td></tr><tr><td>4</td><td lang="la">nutrior BMu</td><td lang="la">nutrivi Ar; nutritur Med.; nutrio Voss; nunc tuor Scaliger; en tuor Ribbeck; magis ut magis sit scripsi (Ellis)</td><td>“I am fed” | “I fed” | “now I guard”</td></tr><tr><td>5</td><td lang="la">me deumque Ald. 1517</td><td lang="la">mediumque codd.</td><td>“me and the god” | “middle”</td></tr><tr><td>6</td><td lang="la">adulescens B</td><td lang="la">om. M Ar u Med.</td><td>“youthful” | omitted</td></tr><tr><td>8</td><td lang="la">aspera ut rubus a (Baehrens)</td><td lang="la">asper aut rubus a B (the Latin file); aspera drubusa M; aspera dumosa Ar Med.; sit BM | sint Ar Med.</td><td>“that rough bramble be removed” | “or rough bramble” (Latin file)</td></tr><tr><td>9</td><td lang="la">saepe Schrader</td><td lang="la">semper (Vollmer); manu S; om. M Ar u Med.</td><td>“often” | “always”</td></tr><tr><td>12</td><td lang="la">lacteumque</td><td lang="la">lacteumve Ar</td><td>“and by milky” | “or milky”</td></tr><tr><td>13</td><td lang="la">pallentesque</td><td lang="la">pallentes (om. que) Ar; palantesque Heinsius</td><td>“and by pale” | “pale”; Baehrens and Riese think a verse of winter gifts has fallen out after 13</td></tr><tr><td>15</td><td lang="la">sanguine haec … arma (Latin file; codd., Voss)</td><td lang="la">sanguine hanc … aram (Vollmer; Muretus); sanguinea codd.</td><td>“this … arms” | “this altar”</td></tr><tr><td>17</td><td lang="la">nunc (Büch.)</td><td lang="la">†hoc (Vollmer); sic L. Mueller; huic vel tot Ribbeck; fort. mox; Priapo est B | priape M Ar u Med.</td><td>“now” | corrupt (“this”)</td></tr><tr><td>18</td><td lang="la">vineamque</td><td lang="la">vineam (om. que) B</td><td>“and the vineyard” | “the vineyard”</td></tr><tr><td>20</td><td lang="la">dives; neglegensque B</td><td lang="la">dives om. Ar; negligensque M Ar u; Priapi Heinsius; Priapum Doering</td><td>“rich” | omitted; “careless” (forms)</td></tr></table><p>Text and apparatus for this poem are Ellis’s (Appendix Vergiliana, Catalepton, Priapea), as reproduced in the supplied Vollmer file.</p><p>Corrupt forms in the Latin file, repaired: tscebitis → tacebitis; Vincinus → Vicinus; divers est → dives est; quontannis → quotannis.</p><p><b>Vollmer's apparatus (cleaned):</b></p><p lang="la">l. 1: Hunc ego iuvenes B: Hunc iuvenes M Ar u. o add. Lachmann.</p><p lang="la">l. 2: tectam vimine Bu: tecta munimine M Ar Med. iunceo Bu: iunco Ar Med.: vinco M. caricisque Ald. 1517: carisque codd.</p><p lang="la">l. 3: formitata B, cf. Placidus Gloss.: formicata M, quod tuetur W. Wagner et Sabbadini: formata Ar u: formidata Med.: fomitata Is. Voss: fornicata ego olim.</p><p lang="la">l. 4: nutrior BMu: nutrivi Ar: nutritur Med.: nutrio Voss: nunc tuor Scaliger: en tuor Ribbeck. magis et magis (mgis M) ut codd. post secundum magis in B erasa videtur s: magis ut magis sit scripsi.</p><p lang="la">l. 5: me deumque Ald. 1517: mediumque codd.</p><p lang="la">l. 6: adulescens B: om. M Ar u Med.</p><p lang="la">l. 7: assiduam M. cavens Lucianus Mueller: fort. assiduam colens diligenter.</p><p lang="la">l. 8: aspera ut rubus a Baehrens: asper aut rubus a B: aspera drubusa M: aspera dumosa Ar Med.: asper ac rubus a Ribb.: ut herbae asper aut rubus a Ribb. sit BM: sint Ar Med.</p><p lang="la">l. 9: manu S: om. M Ar u Med. saepe Schrader. laga B.</p><p lang="la">l. 10: florida B. ponit M Ar Med. pictas u. corollas Med.</p><p lang="la">l. 11: primitiis et u: primitu et Muretus.</p><p lang="la">l. 12: luttee B: lucea M. lacteumve Ar.</p><p lang="la">l. 13: pallentes (om. que) Ar: palantesque Heinsius. post</p><p lang="la">l. 14: hiberna munera deesse putarunt Baehrens et Riese.</p><p lang="la">l. 15: sanguine hanc Muretus: sanguinea codd.: sanguine haec Voss. etiam] et B. arma codd., quod retinebat Voss: aram Muretus.</p><p lang="la">l. 16: lini circulus (hirculus Ar) M Ar. cornipesque B. capella B: capelle M Ar u Med.</p><p lang="la">l. 17: omnia] omnibus M: mutua Baehrens: munera Riese (munia Maehly), fort. annua. hoc codd.: sic L. Mueller: nunc Buecheler: huic vel tot Ribbeck: fort. mox. Priapo est B: priape (om. est) M Ar u Med.</p><p lang="la">l. 18: vineam (om. que) B.</p><p lang="la">l. 19: malas Ar: mala B: male M.</p><p lang="la">l. 20: dives om. Ar. neglegensque B: negligensque M Ar u. Priapi Heinsius: Priapum Doering.</p><p lang="la">l. 21: semitam omnes nostri: semita duo Vossiani teste Ribbeckio.</p></details></section>
+<section class="fable poem" id="p89"><span class="num">89</span><div class="head"><h2>The Dedicated Grove</h2><span class="ref" lang="la">Hunc lucum tibi dedico conse… · not in the Vollmer file; = Catullus, fragment (Porphyrion on Horace, Odes 1.16)</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Hunc lucum tibi dedico consecroque, Priape,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">qua domus tua Lampsaci est quaque cella, Priape.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Nam te praecipue in suis urbibus colit ora</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Hellespontia, ceteris ostriosior oris.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> This grove I dedicate to you, and by consecrating, Priapus, where your house is in Lampsacus, and through where your shrine is, Priapus. <span class="lr">[3–4]</span> For the Hellespontine coast worships you especially in its cities, richer in oysters than other coasts.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">Hunc lucum tibi dedico consecroque, Priape</td><td lang="la">same in the Latin Library and Augustana texts of the Catullus fragment</td><td>text confirmed</td></tr><tr><td>2</td><td lang="la">qua domus tua Lampsaci est quaque cella, Priape</td><td lang="la">qua domus tua Lampsaci est quaque &lt;silva&gt; Priape (Loeb, Vroma); quaque &lt;lege&gt; Priapi (Kytzler); the transmitted text (Porphyrion) has a gap after quaque</td><td>the Latin file reads cella; editors supply silva (“grove”) or lege; “where your shrine is” is the sense of cella</td></tr><tr><td>4</td><td lang="la">ostrior (repaired to ostriosior)</td><td lang="la">ostriosior (Loeb, Kytzler); ostreosior (lieder.net)</td><td>“richer in oysters than”: ostrior is metrically deficient, a haplology</td></tr></table><p>The supplied Vollmer file has neither text nor apparatus for this poem.</p><p>Corrupt forms in the Latin file, repaired: ostrior → ostriosior.</p></details></section>
+<section class="fable poem" id="p90"><span class="num">90</span><div class="head"><h2>The Few Acres</h2><span class="ref" lang="la">Tu qui pene viros terres et … · not in the Vollmer file; = Martial 6.16</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Tu qui pene viros terres et falce cinaedos,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">iugera sepositi pauca tuere soli.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sic tua non intrent vetuli pomaria fures</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sed puer et longis pulchra puella comis.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–4]</span> You who terrify men with your penis and catamites with your sickle, guard the few acres of a secluded soil. So may old thieves not enter your orchards, but a boy and a girl beautiful with long hair.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">—</td><td lang="la">= Martial 6.16; the Latin file agrees with the Latin Library text</td><td>text confirmed</td></tr></table><p>The supplied Vollmer file has neither text nor apparatus for this poem.</p></details></section>
+<section class="fable poem" id="p91"><span class="num">91</span><div class="head"><h2>The Cypress Column</h2><span class="ref" lang="la">Non sum de fragili dolatus u… · not in the Vollmer file; = Martial 6.49</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Non sum de fragili dolatus ulmo,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nec quae stat rigida supina vena</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">de ligno mihi quolibet columna est,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sed viva generata de cupressu,</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">quae nec saecula centiens peracta</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nec longae cariem timet senectae.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hanc tu, quisquis es o malus, timeto,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nam si vel minimos manu rapaci</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hoc de palmite laeseris racemos,</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">nascetur, licet hoc velis negare,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">inserta tibi ficus a cupressu.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–6]</span> I am not hewn from brittle elm, nor is the column that stands, supine with a rigid vein, of any wood whatever for me, but made from living cypress, which fears neither a hundred centuries gone by nor the decay of long old age. <span class="lr">[7–11]</span> This, whoever you are, O wicked one, fear: for if with rapacious hand you harm even the smallest clusters from this vine-shoot, there will grow, though you wish to deny it, a fig inserted in you by the cypress.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">—</td><td lang="la">= Martial 6.49; the Latin file agrees with the Latin Library and Wikisource texts</td><td>text confirmed</td></tr></table><p>The supplied Vollmer file has neither text nor apparatus for this poem.</p></details></section>
+<section class="fable poem" id="p92"><span class="num">92</span><div class="head"><h2>The Cilician Thief</h2><span class="ref" lang="la">Fur notae nimium rapacitatis… · not in the Vollmer file; = Martial 6.72</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Fur notae nimium rapacitatis</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">compilare Cilix uolebat hortum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ingenti sed erat, Fabulle, in horto</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">praeter marmoreum nihil Priapum.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">Dum non uolt uacua manu redire,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ipsum subripuit Cilix Priapum.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–6]</span> A thief of too well-known rapacity, a Cilician, wished to plunder a garden, but in the huge garden, Fabullus, there was nothing except a marble Priapus. While he did not wish to go back with an empty hand, the Cilician stole Priapus himself.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">—</td><td lang="la">= Martial 6.72; the Latin file agrees (volebat | uolebat, vult | uolt: spelling)</td><td>text confirmed</td></tr></table><p>The supplied Vollmer file has neither text nor apparatus for this poem.</p></details></section>
+<section class="fable poem" id="p93"><span class="num">93</span><div class="head"><h2>The Steward&#x27;s Priapus</h2><span class="ref" lang="la">Non rudis indocta fecit me f… · not in the Vollmer file; = Martial 6.73</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Non rudis indocta fecit me falce colonus:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">dispensatoris nobile cernis opus.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Nam Caeretani cultor ditissimus agri</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hos Hilarus colles et iuga laeta tenet.</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">Aspice quam certo uidear non ligneus ore</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nec deuota focis inguinis arma geram,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">sed mihi perpetua numquam moritura cupresso</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Phidiaca rigeat mentula digna manu.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Vicini, moneo, sanctum celebrate Priapum</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">et bis septenis parcite iugeribus.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> No rough farmer made me with an unskilled sickle: you see the noble work of a steward. <span class="lr">[3–4]</span> For Hilarus, wealthiest cultivator of the land of Caere, holds these hills and fertile ridges. <span class="lr">[5–6]</span> See how, with a sure face, I seem not wooden, nor bear the arms of the groin, doomed to the hearth, <span class="lr">[7–8]</span> but for me, of everlasting, never-dying cypress, may a penis stiffen, worthy of a Phidian hand. <span class="lr">[9–10]</span> Neighbours, I warn, honour holy Priapus and spare his fourteen acres.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">—</td><td lang="la">= Martial 6.73; the Latin file agrees (Latin Library, Wikisource, Loeb)</td><td>text confirmed</td></tr></table><p>The supplied Vollmer file has neither text nor apparatus for this poem.</p></details></section>
+<section class="fable poem" id="p94"><span class="num">94</span><div class="head"><h2>The Flour Priapus</h2><span class="ref" lang="la">Si vis esse satur, nostrum p… · not in the Vollmer file; = Martial 14.70 (Priapus siligineus)</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Si vis esse satur, nostrum potes esse Priapum:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ipsa licet rodas inguina, purus eris.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–2]</span> If you want to be full, you can eat our Priapus: though you gnaw at the very groin, you will be clean.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>1</td><td lang="la">esse</td><td lang="la">Martial 14.70 is titled Priapus siligineus: a Priapus made of fine wheat-flour (siligo), to be eaten</td><td>pun: esse is “to be” and “to eat” (edo), and satur is “full” (from satis “enough”); purus is “clean” and “unmixed”, as of fine flour</td></tr></table><p>The supplied Vollmer file has neither text nor apparatus for this poem.</p></details></section>
+<section class="fable poem" id="p95"><span class="num">95</span><div class="head"><h2>Priapus and the Witches</h2><span class="ref" lang="la">Olim truncus eram ficulnus, … · not in the Vollmer file; = Horace, Satires 1.8</span></div>
+<div class="latin" lang="la">
+<div class="vl"><span class="ln">1</span><span class="tx">Olim truncus eram ficulnus, inutile lignum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cum faber, incertus scamnum faceretne Priapum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">maluit esse deum. deus inde ego, furum aviumque</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">maxima formido; nam fures dextra coercet</span></div>
+<div class="vl"><span class="ln">5</span><span class="tx">obscaenoque ruber porrectus ab inguine palus;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ast importunas volucres in vertice harundo</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">terret fixa vetatque novis considere in hortis.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Huc prius angustis eiecta cadavera cellis</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">conservus vili portanda locabat in arca;</span></div>
+<div class="vl"><span class="ln">10</span><span class="tx">hoc miserae plebi stabat commune sepulcrum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Pantolabo scurrae Nomentanoque nepoti:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">mille pedes in fronte, trecentos cippus in agrum</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hic dabat, heredes monumentum ne sequeretur.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Nunc licet Esquiliis habitare salubribus atque</span></div>
+<div class="vl"><span class="ln">15</span><span class="tx">aggere in aprico spatiari, quo modo tristes</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">albis informem spectabant ossibus agrum;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cum mihi non tantum furesque feraeque, suetae</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">hunc vexare locum, curae sunt atque labori,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">quantum carminibus quae versant atque venenis</span></div>
+<div class="vl"><span class="ln">20</span><span class="tx">humanos animos. has nullo perdere possum</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nec prohibere modo, simul ac vaga luna decorum</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">protulit os, quin ossa legant herbasque nocentis.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Vidi egomet nigra succinctam vadere palla</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Canidiam pedibus nudis passoque capillo,</span></div>
+<div class="vl"><span class="ln">25</span><span class="tx">cum Sagana maiore ululantem. pallor utrasque</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">fecerat horrendas aspectu. scalpere terram</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">unguibus et pullam divellere mordicus agnam</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">coeperunt; cruor in fossam confusus, ut inde</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">manis elicerent animas responsa daturas.</span></div>
+<div class="vl"><span class="ln">30</span><span class="tx">Lanea et effigies erat altera cerea; maior</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">lanea, quae poenis compesceret inferiorem;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">cerea suppliciter stabat servilibus, ut quae</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">iam peritura modis. Hecaten vocat altera, saevam</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">altera Tisiphonen; serpentes atque videres</span></div>
+<div class="vl"><span class="ln">35</span><span class="tx">infernas errare canes, Lunamque rubentem,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">ne foret his testis, post magna latere sepulcra.</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Mentior at si quid, merdis caput inquiner albis</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">corvorum, atque in me veniat mictum atque cacatum</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Iulius et fragilis Pediatia furque Voranus.</span></div>
+<div class="vl"><span class="ln">40</span><span class="tx">Singula quid memorem, quo pacto alterna loquentes</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">umbrae cum Sagana resonarint triste et acutum,</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">utque lupi barbam variae cum dente colubrae</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">abdiderint furtim terris, et imagine cerea</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">largior arserit ignis, et ut non testis inultus</span></div>
+<div class="vl"><span class="ln">45</span><span class="tx">horruerim voces Furiarum et facta duarum:</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">nam, displosa sonat quantum vesica, pepedi</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">diffissa nate ficus: at illae currere in urbem;</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">Canidiae dentis, altum Saganae caliendrum</span></div>
+<div class="vl"><span class="ln"></span><span class="tx">excidere atque herbas atque incantata lacertis</span></div>
+<div class="vl"><span class="ln">50</span><span class="tx">vincula cum magno risuque iocoque videres.</span></div>
+</div>
+<div class="eng">
+<p><span class="lr">[1–3]</span> Once I was a fig-wood trunk, a useless log, when a carpenter, uncertain whether to make a bench or a Priapus, preferred that it be a god. <span class="lr">[3–7]</span> Thence a god I am, the greatest terror of thieves, by birds also; for my right hand restrains the thieves, and by an obscene groin a red stake stretched out; but for the troublesome birds a reed fixed on my head frightens them, and by forbidding, keeps them from settling in the new gardens. <span class="lr">[8–9]</span> To this place before, corpses thrown out of narrow cells, a fellow-slave used to carry, to be put in a cheap coffin; <span class="lr">[10–13]</span> here was a common grave for the wretched plebs, for Pantolabus the buffoon, by Nomentanus the spendthrift: a thousand feet to the front, three hundred in depth the marker gave to the field, that the monument should not pass to the heirs. <span class="lr">[14–16]</span> Now one may live on the healthy Esquiline and walk on the sunny rampart, where lately sad men looked on a field disfigured with white bones; <span class="lr">[17–22]</span> though not so much by thieves, by beasts also, accustomed to trouble this place, are of concern and labour to me, as are those who by incantations and drugs turn human minds. These I can in no way destroy or prevent, as soon as the wandering moon has shown her fair face, from gathering bones, and by harmful herbs. <span class="lr">[23–29]</span> I myself saw Canidia, her black dress girt, walk with bare feet, and by loosened hair, howling with the elder Sagana. Pallor had made both terrible to see. They began to scratch the earth with their nails and to tear a black lamb apart with their teeth; the blood poured into the trench, so that thence they might call up the shades, souls to give answers. <span class="lr">[30–36]</span> There was a woollen image and another of wax; the larger woollen one was to punish the smaller; the waxen one stood suppliantly as one about to perish in slavish ways. One calls Hecate, the other cruel Tisiphone; you might see snakes and infernal dogs wandering, and, through the reddening Moon, hiding behind great tombs, lest she be a witness to these things. <span class="lr">[37–39]</span> If I lie in anything, may my head be fouled with the white dung of ravens, and may Julius and brittle Pediatia and, by the thief Voranus, come to piss and shit on me. <span class="lr">[40–45]</span> Why should I recount each thing: how the shades, speaking in turns with Sagana, resounded sadly and shrill, and, by how they buried in secret in the earth a wolf&#x27;s beard with the tooth of a spotted snake, and the fire burned larger on the waxen image, and how I, no unavenged witness, shuddered at the voices of the Furies and the doings of the two: <span class="lr">[46–47]</span> for, as loud as a burst bladder sounds, I farted, my fig-wood buttock split; but they ran to the city; <span class="lr">[48–50]</span> and you could see Canidia&#x27;s teeth, Sagana&#x27;s tall wig fall out, and herbs and charms bound to their arms, by great laughter, through jest.</p>
+</div>
+<details class="readings"><summary>Readings and apparatus</summary><table><tr><th>line</th><th>reading in the Latin file</th><th>Vollmer / manuscripts</th><th>effect</th></tr><tr><td>46</td><td lang="la">pepidi (repaired to pepedi)</td><td lang="la">pepedi (Horace, Latin Library)</td><td>“I farted” (pedo, perfect pepedi)</td></tr><tr><td>1</td><td lang="la">—</td><td lang="la">= Horace, Satires 1.8; the rest agrees with the Latin Library text (spelling aside: adspectu / aspectu, inportunas / importunas)</td><td>text confirmed</td></tr></table><p>The supplied Vollmer file has neither text nor apparatus for this poem.</p><p>Corrupt forms in the Latin file, repaired: pepidi → pepedi.</p></details></section>
+</main>
+<section class="notes"><h2>Chapter notes</h2>
+<p><b>Range:</b> poems 71–95 of the supplied Latin text (25 poems, 271 lines of verse). This is the last book: the whole text now stands in three books, proem and poems 1–95.</p>
+<p><b>Numbering:</b> the Latin file's numbers are kept; the Vollmer number is in each heading where there is one. Concordance: Latin 71 = Vollmer LXX; 72 = LXXI; Latin 73 and 74 are the two halves of Vollmer LXXII (lines 1–2 and 3–4); 75 = LXXIII; 76 = LXXIV; 77 = LXXV; Latin 78 is Vollmer LXXVI and LXXVII joined; 79 = LXXVIII; 80 = LXXIX; 81 = LXXX; 82 = [LXXXI], which Vollmer prints in brackets as spurious; 83 = LXXXII; 84 = LXXXIII; Latin 85 is not in the supplied Vollmer file; Latin 86, 87 and 88 are Vollmer LXXXIV–LXXXVI, the three Vergilian Priapea in Ellis's Appendix Vergiliana (Catalepton, Priapea I*–III*), whose text and apparatus the Vollmer file reproduces from Ellis; Latin 89–95 are not in the Vollmer file. The sources, identified by reference check (the supplied files do not state them): 85 = Martial 8.40; 89 = a fragment of Catullus (quoted by Porphyrion on Horace, Odes 1.16.22); 90 = Martial 6.16; 91 = Martial 6.49; 92 = Martial 6.72; 93 = Martial 6.73; 94 = Martial 14.70 (Priapus siligineus); 95 = Horace, Satires 1.8.</p>
+<p><b>Lines:</b> the Latin file runs two verses onto one line in poems 71, 73, 78 and 80; they are divided as Vollmer divides them. Poem 74 keeps Vollmer's line numbers 3–4.</p>
+<p><b>Corruptions repaired in the Latin file</b> (the other texts have the right form): poem 87 unbera → ubera; poem 88 tscebitis → tacebitis, Vincinus → Vicinus, divers est → dives est, quontannis → quotannis; poem 89 ostrior → ostriosior; poem 95 pepidi → pepedi (Horace). Other differences from Ellis in 87–88 (for example crux / trux in 87, arma / aram in 88) are real variants and are left as supplied, with the other reading in the panel.</p>
+<p><b>Texts:</b> Vollmer prints cruces (†) in poems 78 (videtis), 81 (maius eo, line 4), 84 (imminente qui toro, line 22) and 88 (formitata, hoc), where the Latin file prints a reading or none (movetis in 78; fomitata and nunc in 88); he also marks lacunae before poem 78 (the beginning), at the end of 77 and at the end of 81. The Latin file prints Scaliger's “canisque saeva susque” in 84, as Vollmer's text does. The last line of poem 77 (mortales tibi Lampsacum dicarunt) is in the Latin file but absent from Vollmer's text, where editors of the later manuscripts are said to have supplied it. No marked gap exists in the Latin file in this range. Poems 85 and 89–95 have no apparatus in the supplied Vollmer file; they were compared with the editions of their authors: 85, 90–94 agree with Martial's text, 95 agrees with Horace's text (Latin Library) except for the corruptions repaired below, and 89 agrees with the Catullus fragment except cella and ostrior. The crux places and lacunae of poems 71–84 were confirmed against the Latin Library text of the Priapea; 86–88 against the Appendix Vergiliana (Wikisource, Ancient Library, MQDQ, Augustana), which print trux in 87 (the Latin file's crux “cross” is read in other editions), and formitata or fomitata in 88.</p>
+<p><b>The -que check:</b> 55 forms not on the exclusion list, each rendered with “by” or “through”, among them the finite verbs (84 abegimusque “by driving off”, 89 consecroque “by consecrating”, 95 vetatque “by forbidding”) and adverbs (78 superque, 89 quaque). Treated as ordinary words: usque (78, 84), quoque (78), neque (84, 85), namque (87), atque (95, eight times), and utrasque (95, a form of uterque, by analogy with the excluded utrisque). Everything the scan flagged was read in context; the -ve forms are ordinary.</p>
+<p><b>Uncertain:</b> 74 lines 3–4 (Vollmer: a jesting subscription to the inscription of 73); 79 line 6, “prae fossis” (pits, stones or figs, by the manuscripts' readings) and landicae; 83 line 6 “tento” (a stone inscription reads tento; supply fascino) and Perspectus (an adjective, or the man's name); 78 lines 17–18 “ut clusus citharoedus abstinentem”, read as a shut-up lyre-player abstaining, with the clasp of line 21 (fibula) in the sense of infibulation; 84 lines 26–30 (the old woman and her cave) are translated literally; 88 line 3 fomitata (Voss: from fomes “tinder”) is a conjecture where Vollmer prints a crux; 94 is Martial's epigram on a Priapus made of wheat-flour: esse means both “to be” and “to eat”, so the sense is “you can eat our Priapus”.</p>
+<p><b>Etymological analysis:</b> 73 rubricato “reddened” (rubrica “red ochre”), mutinio (Mutunus or Mutinus, a phallic god); 79 cunnilinge “cunt-licker” (cunnus + lingo “lick”), landicae “clitoris”; 80 sarcinosior “more burdensome” (sarcina “pack, bundle”), fascinosior (fascinum “charm, penis”); 83 perspectus “looked through, tried” (perspicio); 84 Triphalle “triple-phallus” (Greek τρι- + φαλλός), pantice “paunch” (pantex), araneosus “cobwebby” (aranea “spider”), Romluli “little Romulus”; 77 ostreosa “oyster-rich” (ostrea), Cyzicos; 87 trux “grim”; 88 fomitata (fomes, fomitis “tinder, touchwood”), hirculus “little goat” (hircus), cornipes “horn-footed” (cornu + pes), ostrior “oysterier” (ostrea), neglegens “careless” (nec + lego “gather”); 91 inserta “inserted” (in + sero); 95 ficulnus “of fig-wood” (ficus), cippus “boundary post”, Pantolabus “seize-all” (Greek πᾶν + λαβεῖν), pepidi “I farted” (pedo), caliendrum “wig, high head-dress”.</p><p><b>Further etymological analysis:</b> 71 libum “cake” (libo “pour, offer”), mola “sacrificial meal” (molo “grind”), nidor “smell of burning”, litat (litare “sacrifice with a good omen”); 78 aucupem “fowler” (avis + capio), situs “neglect, mould”, citharoedus (Greek κιθαρῳδός: κιθάρα + ᾠδή “song”), fibula “clasp” (figo “fix”); 83 vilicus “steward” (villa), aerarium “treasury” (aes “bronze”); 88 palustrem “marshy” (palus), tuguri “of a hut” (tego “cover”); 94 siligo “fine wheat”, satur (satis “enough”), purus “pure, clean”; 95 Priapus from Greek Πρίαπος, scurra “buffoon”, vesica “bladder”, pepedi (pedo, pepedi). In 78 the line “at vos, ne peream situ senili” plays on situs “neglect”, and “fibulam” on the clasp used to infibulate a singer.</p></section>
+<nav><a href="priapeia_ch02.html">← Previous</a><a href="../priapeia_index.html">Index</a></nav>
+</body>
+</html>
