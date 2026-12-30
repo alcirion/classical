@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classical Translations — Latin, Greek and Chinese</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Cormorant+Garamond:ital,wght@1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .verse { display: grid; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    body.mode-parallel .verse { grid-template-columns: 1fr 1fr; }
+    .latin { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english { font-size: 1.12rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    footer .pub { display: inline-block; width: 1.25em; height: 1.25em; line-height: 1.15em; border: 1px solid currentColor; border-radius: 50%; text-align: center; font-size: 0.85em; margin-right: 0.25em; vertical-align: middle; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    footer em { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.2rem; }
+    @media (max-width: 700px) { body.mode-parallel .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+      main.cards { display: block; max-width: 900px; margin: 0 auto; padding: 0 1rem; }
+    h2.lang { font-weight: 400; font-size: 1.4rem; margin: 2rem 0 0.8rem; border-bottom: 1px solid var(--line, #d9d2c0); padding-bottom: 0.3rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1rem; }
+    a.card { display: block; text-decoration: none; color: inherit; border: 1px solid var(--line, #d9d2c0); border-radius: 8px; padding: 1rem 1.1rem; }
+    a.card:hover { border-color: var(--accent, #7a2e1f); }
+    a.card h3 { margin: 0 0 0.2rem; font-weight: 400; font-size: 1.25rem; }
+    a.card .meta { font-size: 0.85rem; color: var(--muted, #6b6558); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    a.card p { margin: 0.5rem 0 0; font-size: 0.95rem; }
+  </style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%232f4a5a'/%3E%3Ctext%20x='32'%20y='46'%20font-size='40'%20font-family='Georgia,serif'%20text-anchor='middle'%20fill='%23f4ecd8'%3EC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header>
+    <h1>Classical Translations</h1>
+    <p class="subtitle">Parallel editions with literal English · Latin, Greek and Chinese</p>
+  </header>
+  <main class="cards">
+    <h2 class="lang">Latin</h2>
+    <div class="grid">
+      <a class="card" href="https://alcirion.github.io/lucretius/"><h3>De Rerum Natura</h3><div class="meta">Lucretius · Latin</div><p>Epicurean didactic poem on atoms, void, the soul, the senses and the cosmos, written to free readers from fear of gods and death. Composed c. 55 BC in Rome. Lucretius lived c. 99 – c. 55 BC, probably in Rome and Italy; his birthplace is unknown. About 7,400 hexameter lines in 6 books. Jerome's tale of a love-potion madness and suicide is doubtful.</p></a>
+      <a class="card" href="https://alcirion.github.io/classical/pliny/"><h3>Natural History, Book II</h3><div class="meta">Pliny the Elder · Latin</div><p>Pliny's survey of the cosmos: the world, the heavens, planets, comets, winds, weather, earth, seas and rivers. Published c. AD 77 in Rome. Pliny lived AD 23/24 – 79, born at Comum in northern Italy and killed at Stabiae on the Bay of Naples during the eruption of Vesuvius. Prose in 246 numbered sections; this is Book 2 of 37. Attribution secure, from his nephew's letters.</p></a>
+      <a class="card" href="https://alcirion.github.io/classical/manilius/"><h3>Astronomica</h3><div class="meta">Manilius · Latin</div><p>Didactic poem on the heavens: the zodiac, the decans, the planets, risings and astrological influence. Composed c. AD 10–20, probably in Italy, since it mentions the defeat of Varus (AD 9). Manilius's life dates and birthplace are unknown. About 4,275 hexameter lines in 5 books. His full name (Marcus Manilius or Manlius) is uncertain, and the fifth book looks unfinished.</p></a>
+      <a class="card" href="https://alcirion.github.io/classical/apuleius/"><h3>De Deo Socratis</h3><div class="meta">Apuleius · Latin</div><p>Apuleius's lecture on the god of Socrates: gods, men and the daemons between them, and the Socratic guiding spirit. Delivered c. AD 150–160 in Roman North Africa, probably Carthage. Apuleius lived c. AD 124 – c. 170, born at Madauros in Numidia and thought to have died at Carthage. Prose in 24 sections, 1 treatise. Attribution secure.</p></a>
+      <a class="card" href="https://alcirion.github.io/classical/apuleius2/"><h3>De Platone et eius Dogmate</h3><div class="meta">Apuleius · Latin</div><p>Summary of Plato's life and doctrine: his natural philosophy, then his ethics and politics. Written c. AD 150–170 in Roman North Africa. Apuleius lived c. AD 124 – c. 170, born at Madauros and active at Carthage. Prose in 3 sections, as numbered here; the standard text has 2 books. The manuscripts attribute it to Apuleius, though its authenticity has been questioned.</p></a>
+      <a class="card" href="https://alcirion.github.io/job/"><h3>Job</h3><div class="meta">Latin Vulgate</div><p>The suffering of the righteous Job, his debates with three friends, and God's answer from the whirlwind. Hebrew original c. 6th–4th century BC in Judah or Edom, by an anonymous poet. Jerome's Latin from the Hebrew c. AD 390s in Bethlehem. Jerome lived c. 347–420, born at Stridon in Dalmatia and died at Bethlehem. 42 chapters, about 1,070 verses, 1 book.</p></a>
+      <a class="card" href="https://alcirion.github.io/revelation/"><h3>Revelation</h3><div class="meta">Latin Vulgate</div><p>John's apocalyptic visions: the letters to seven churches, the seals and trumpets, the beast, and the new Jerusalem. Written c. AD 95 in Asia Minor, on Patmos or at Ephesus. John's life dates are unknown; tradition identifies him with the Apostle, which many scholars doubt. 22 chapters, about 404 verses, 1 book. Latin Vulgate text, descended from the Old Latin.</p></a>
+      <a class="card" href="https://alcirion.github.io/classical/metamorphoses/"><h3>Metamorphoses</h3><div class="meta">Ovid · Latin</div><p>Epic of mythic transformations, from chaos and the creation of the world to Julius Caesar and the age of Augustus. Completed AD 8 in Rome. Ovid lived 43 BC – AD 17/18, born at Sulmo in Italy and exiled by Augustus to Tomis on the Black Sea, where he died. About 12,000 hexameter lines in 15 books. Attribution secure; he left it unrevised.</p></a>
+      <a class="card" href="https://alcirion.github.io/classical/priapeia/"><h3>Priapeia</h3><div class="meta">Anonymous · Latin</div><p>Satirical and obscene verse collection in the voice of Priapus, the phallic garden god who threatens thieves and trespassers. Composed c. 1st century AD in Rome and Italy. Authors unknown. Conjectured authors include Virgil, Ovid, Tibullus, Martial, Petronius and Domitius Marsus; the book is probably by several hands. 80 poems, mostly elegiac couplets, in 1 book.</p></a>
+    </div>
+    <h2 class="lang">Chinese</h2>
+    <div class="grid">
+      <a class="card" href="https://alcirion.github.io/daodejing/"><h3>Dàodéjīng</h3><div class="meta">Laozi · Chinese</div><p>Short classic on the Dao, its Virtue (De), non-action and the rule of a sage. Compiled c. 4th century BC in the state of Chu, China. Laozi (Li Er, Lao Dan) is traditionally a 6th-century BC contemporary of Confucius, born in Chu, who left Zhou for the west and was never heard of again. 81 chapters in 2 parts, about 5,000 characters. A composite work, ascribed to Laozi.</p></a>
+    </div>
+    <h2 class="lang">Greek</h2>
+    <div class="grid">
+      <a class="card" href="https://alcirion.github.io/odyssey/"><h3>Odyssey</h3><div class="meta">Homer · Greek</div><p>Odysseus's ten-year journey home from Troy to Ithaca, his wanderings, and his revenge on the suitors. Composed c. 8th–7th century BC on the Ionian coast of Asia Minor. Homer's dates are unknown; tradition places his birth at Smyrna or Chios. 12,109 lines in 24 books. Edition: West's Teubner text with his 79 deleted verses restored. Attribution: Homer.</p></a>
+      <a class="card" href="https://alcirion.github.io/classical/iliad/"><h3>Iliad</h3><div class="meta">Homer · Greek</div><p>The wrath of Achilles and its consequences in the tenth year of the Trojan War. Composed c. 750–700 BC on the Ionian coast of Asia Minor. Homer's dates are unknown; tradition names Smyrna or Chios as his birthplace. 15,693 lines in 24 books. Edition: Monro and Allen (Oxford). Attribution: Homer, though the 'Homeric Question' disputes single authorship.</p></a>
+      <a class="card" href="https://alcirion.github.io/hesiod/chapters/hesiod_ch01.html"><h3>Works and Days</h3><div class="meta">Hesiod · Greek</div><p>Hesiod's poem on farming, justice and hard work, with the myths of Pandora, Prometheus and the five ages. Composed c. 700 BC in Boeotia, Greece. Hesiod lived c. 750 – c. 650 BC, born in Aeolian Cyme in Asia Minor and raised at Ascra in Boeotia; tradition places his death at Locris or Orchomenus. 828 lines in 1 book. Attribution: Hesiod; the opening hymn was doubted in antiquity.</p></a>
+      <a class="card" href="https://alcirion.github.io/classical/aesop/"><h3>Aesop's Fables</h3><div class="meta">Aesop · Greek</div><p>Short animal tales, each ending in a moral, told as the work of the legendary slave and storyteller Aesop. Collections date from c. 300 BC, in Athens, though the fables are older. Aesop is said to have lived c. 620 – c. 564 BC, born in Thrace or Phrygia and killed by the Delphians. Prose, counted by fable: from 358 (Chambry) to about 725 (Perry Index). Attribution: traditional.</p></a>
+      <a class="card" href="https://alcirion.github.io/classical/hercules/heracles-women-exhaustive.html"><h3>Hercules</h3><div class="meta">Hercules · Greek</div><p>Compilation of the wives, lovers and consorts of Heracles, from his legends in the Labours and his later life. Sources span c. 8th century BC to c. AD 2nd century, from Hesiod to Apollodorus, across Greece. Heracles is a mythical hero with no life dates. A reference list in 1 book, not line-numbered. Attribution: no single author; compiled from poets and mythographers.</p></a>
+      <a class="card" href="https://alcirion.github.io/classical/philogelos/"><h3>Philogelos</h3><div class="meta">Hierocles and Philagrius · Greek</div><p>The 'Laughter-Lover': the oldest surviving joke book, with jibes at pedants, misers, doctors, barbers and fools. Compiled c. 4th–5th century AD in the Greek-speaking Eastern Roman Empire. The compilers' lives are unknown. Prose, 265 jokes in 1 book. Attribution: manuscripts name Hierocles the scholastic and Philagrius the grammarian; Hierocles of Alexandria has been conjectured, without proof.</p></a>
+    </div>
+    <!-- To add a work: copy a card above into the right language section. Works inside this repo link to their folder (e.g. href="https://alcirion.github.io/classical/apuleius/"); works in other repos link to their GitHub Pages address. -->
+  </main>
+  <footer><em>published and prepared at the end of 2026</em></footer>
+</body>
+</html>
